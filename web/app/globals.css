@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-page: #07080a;
+  --color-surface: #0f1114;
+  --color-surface-2: #15181c;
+  --color-line: rgb(255 255 255 / 0.07);
+  --color-line-strong: rgb(255 255 255 / 0.12);
+  --color-ink: #eef0f2;
+  --color-ink-2: #9aa1a9;
+  --color-ink-3: #5f666e;
+  --color-brand: #19d3a2;
+  --color-brand-2: #3aa8ff;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background:
+    radial-gradient(1200px 500px at 15% -10%, rgb(25 211 162 / 0.07), transparent 60%),
+    radial-gradient(900px 400px at 95% -5%, rgb(58 168 255 / 0.06), transparent 60%),
+    var(--color-page);
+  background-attachment: fixed;
+}
+
+.card {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.025), rgb(255 255 255 / 0) 40%), var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 20px 40px -24px rgb(0 0 0 / 0.6);
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 rgb(25 211 162 / 0.5); }
+  100% { box-shadow: 0 0 0 8px rgb(25 211 162 / 0); }
+}
+.live-dot {
+  animation: pulse-ring 1.8s ease-out infinite;
+}

@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-03T00:36:48Z",
+ "obs_end": null,
+ "definitions": {
+  "birth": "pool_created_at of the token's first Solana pool",
+  "death_volume_usd": 1000.0,
+  "death_days": 3,
+  "skip_birth_day": true,
+  "sensitivity_thresholds_usd": [
+   500,
+   1000,
+   5000
+  ],
+  "min_group_n": 30
+ },
+ "sampling": {
+  "rates_by_first_dex": {
+   "pump-fun": 0.02
+  },
+  "default_rate": 0.1
+ },
+ "collection": {
+  "cohort_start": "2026-11-30T06:27:42Z",
+  "newest_pool_seen": "2026-12-03T00:25:21Z",
+  "pools_discovered": 16025,
+  "tokens_born_in_window": 15132,
+  "tokens_sampled": 491,
+  "tokens_with_lifecycle": 0,
+  "tokens_pre_cohort_excluded": 0,
+  "first_pool_dex_counts": [
+   {
+    "dex_id": "pump-fun",
+    "tokens": 12876,
+    "sampled": 265
+   },
+   {
+    "dex_id": "stonkfun",
+    "tokens": 741,
+    "sampled": 75
+   },
+   {
+    "dex_id": "meteora-dbc",
+    "tokens": 457,
+    "sampled": 43
+   },
+   {
+    "dex_id": "pumpswap",
+    "tokens": 442,
+    "sampled": 46
+   },
+   {
+    "dex_id": "meteora-damm-v2",
+    "tokens": 241,
+    "sampled": 21
+   },
+   {
+    "dex_id": "raydium-launchlab",
+    "tokens": 216,
+    "sampled": 20
+   },
+   {
+    "dex_id": "fluxbeam",
+    "tokens": 41,
+    "sampled": 6
+   },
+   {
+    "dex_id": "bags-fm",
+    "tokens": 34,
+    "sampled": 5
+   },
+   {
+    "dex_id": "letsbonk-fun",
+    "tokens": 26,
+    "sampled": 2
+   },
+   {
+    "dex_id": "raydium",
+    "tokens": 21,
+    "sampled": 3
+   },
+   {
+    "dex_id": "orca",
+    "tokens": 11,
+    "sampled": 3
+   },
+   {
+    "dex_id": "meteora",
+    "tokens": 8,
+    "sampled": 0
+   },
+   {
+    "dex_id": "raydium-clmm",
+    "tokens": 6,
+    "sampled": 1
+   },
+   {
+    "dex_id": "moonshot",
+    "tokens": 4,
+    "sampled": 0
+   },
+   {
+    "dex_id": "manifest",
+    "tokens": 4,
+    "sampled": 1
+   },
+   {
+    "dex_id": "moonit",
+    "tokens": 2,
+    "sampled": 0
+   },
+   {
+    "dex_id": "meteora-dlmm-pro",
+    "tokens": 1,
+    "sampled": 0
+   },
+   {
+    "dex_id": "hadron",
+    "tokens": 1,
+    "sampled": 0
+   }
+  ],
+  "collector_runs": 0,
+  "collector_late_arrivals": 0,
+  "last_run": null
+ },
+ "attribution": {
+  "text": "Data from CoinGecko",
+  "url": "https://www.coingecko.com/en/api"
+ }
+}

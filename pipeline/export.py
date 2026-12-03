@@ -11,6 +11,7 @@ from datetime import datetime, timezone
 
 from . import config, db
 from .config import LifecycleConfig
+from .ingest import SCHEMA as INGEST_SCHEMA
 from .models import MIN_GROUP_N, analyze
 
 log = logging.getLogger("halflife.export")
@@ -41,15 +42,59 @@ def collection_stats(conn) -> dict:
     }
 
 
+def launch_census(conn, top_n: int = 6) -> dict:
+    """Real-time census of tokens born on launchpad bonding curves, from discovery data
+    (every pool, not just the sample).
+    Only complete hours inside the collected range are reported."""
+    from .collect import is_launchpad_dex
+    from .models import launchpad_of
+
+    cohort_start = int(db.get_meta(conn, "cohort_start_ts", "0") or 0)
+    lo = conn.execute("SELECT MIN(created_ts), MAX(created_ts) FROM pools WHERE source='megafilter'").fetchone()
+    if not lo[0]:
+        return {"hours": [], "launchpads": [], "groups": []}
+    first_full = (max(lo[0], cohort_start) // 3600 + 1) * 3600
+    last_full = (int(db.get_meta(conn, "hwm_created_ts", "0")) // 3600) * 3600  # exclusive
+    rows = conn.execute(
+        "SELECT (birth_ts/3600)*3600 h, first_dex_id, COUNT(*) FROM tokens"
+        " WHERE birth_ts >= ? AND birth_ts < ? AND cohort_status != 'pre_cohort' GROUP BY 1, 2",
+        (first_full, last_full),
+    ).fetchall()
+    # Only launchpad-born tokens: a first-seen AMM pool can be an older token graduating.
+    rows = [r for r in rows if is_launchpad_dex(r[1])]
+    totals: dict[str, int] = {}
+    for _, dex, n in rows:
+        totals[launchpad_of(dex)] = totals.get(launchpad_of(dex), 0) + n
+    ranked = sorted(totals.items(), key=lambda kv: -kv[1])
+    groups = [g for g, _ in ranked if g != "Other"][:top_n]
+    hours: dict[int, dict] = {}
+    for h, dex, n in rows:
+        g = launchpad_of(dex)
+        g = g if g in groups else "Other"
+        hours.setdefault(h, {"t": iso(h), **{k: 0 for k in groups + ["Other"]}})[g] += n
+    span_h = max(1, (last_full - first_full) / 3600)
+    total = sum(totals.values())
+    return {
+        "from": iso(first_full),
+        "to": iso(last_full),
+        "hours_covered": int(span_h),
+        "tokens": total,
+        "tokens_per_day": round(total / span_h * 24) if span_h >= 1 else None,
+        "groups": groups + ["Other"],
+        "launchpads": [{"launchpad": g, "tokens": n, "share": round(n / total, 4)} for g, n in ranked],
+        "hours": [hours[h] for h in sorted(hours)],
+    }
+
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     conn = db.connect()
+    conn.executescript(INGEST_SCHEMA)
     out_dir = config.PUBLIC_DIR
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    has_lc = conn.execute("SELECT name FROM sqlite_master WHERE name='lifecycles'").fetchone()
-    results = {thr: analyze(conn, thr) if has_lc else None for thr in config.SENSITIVITY_THRESHOLDS_USD}
-    obs_end = conn.execute("SELECT MAX(obs_end) FROM lifecycles").fetchone()[0] if has_lc else None
+    results = {thr: analyze(conn, thr) for thr in config.SENSITIVITY_THRESHOLDS_USD}
+    obs_end = conn.execute("SELECT MAX(obs_end) FROM lifecycles").fetchone()[0]
 
     cfg = LifecycleConfig()
     meta = {
@@ -67,7 +112,10 @@ def main() -> None:
         "collection": collection_stats(conn),
         "attribution": {"text": "Data from CoinGecko", "url": "https://www.coingecko.com/en/api"},
     }
+    last_run = conn.execute("SELECT finished, mode, note FROM collector_runs ORDER BY finished DESC LIMIT 1").fetchone()
+    meta["collection"]["last_run"] = {"finished": iso(last_run[0]), "mode": last_run[1], "ok": not last_run[2]} if last_run else None
     (out_dir / "meta.json").write_text(json.dumps(meta, indent=1))
+    (out_dir / "census.json").write_text(json.dumps(launch_census(conn), indent=1))
     for thr, res in results.items():
         (out_dir / f"survival_{int(thr)}.json").write_text(json.dumps(res, indent=1))
     log.info("exported to %s (obs_end=%s)", out_dir, obs_end)

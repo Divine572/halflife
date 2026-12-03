@@ -1,0 +1,110 @@
+"use client";
+
+import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import type { Census } from "@/lib/data";
+import { colorFor, pct } from "@/lib/format";
+
+const GRID = "#1d2126";
+const AXIS = "#2a2f35";
+const INK2 = "#9aa1a9";
+const SURFACE = "#0f1114";
+
+const hourLabel = (iso: string) =>
+  new Date(iso).toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+const dayHourLabel = (iso: string) =>
+  new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+
+export function BirthsChart({ census, height = 280 }: { census: Census; height?: number }) {
+  const groups = census.groups;
+  return (
+    <div style={{ height }} role="img" aria-label="New launchpad tokens per hour, stacked by launchpad">
+      <ResponsiveContainer width="100%" height="100%">
+        <BarChart data={census.hours} margin={{ top: 4, right: 4, bottom: 0, left: -8 }} barCategoryGap={2} maxBarSize={28}>
+          <CartesianGrid stroke={GRID} vertical={false} />
+          <XAxis
+            dataKey="t"
+            tickFormatter={hourLabel}
+            stroke={AXIS}
+            tick={{ fill: INK2, fontSize: 11 }}
+            tickLine={false}
+            minTickGap={40}
+          />
+          <YAxis stroke={AXIS} tick={{ fill: INK2, fontSize: 11 }} tickLine={false} axisLine={false} width={48} tickFormatter={(v) => v.toLocaleString()} />
+          <Tooltip
+            cursor={{ fill: "rgba(255,255,255,0.04)" }}
+            content={({ active, payload }) => {
+              if (!active || !payload?.length) return null;
+              const row = payload[0].payload as Record<string, number | string>;
+              const total = groups.reduce((a, g) => a + (Number(row[g]) || 0), 0);
+              return (
+                <div className="min-w-48 rounded-xl border border-line-strong bg-[#0b0c0e]/95 px-3.5 py-2.5 text-xs shadow-2xl backdrop-blur">
+                  <div className="mb-1.5 flex justify-between gap-4 font-medium text-ink">
+                    <span>{dayHourLabel(String(row.t))} UTC</span>
+                    <span className="num">{total.toLocaleString()}</span>
+                  </div>
+                  {[...groups].reverse().map((g) => (
+                    <div key={g} className="flex items-center gap-2 py-0.5">
+                      <span className="h-2 w-2 rounded-sm" style={{ background: colorFor(g) }} />
+                      <span className="text-ink-2">{g}</span>
+                      <span className="num ml-auto text-ink">{Number(row[g] || 0).toLocaleString()}</span>
+                    </div>
+                  ))}
+                </div>
+              );
+            }}
+          />
+          {groups.map((g, i) => (
+            <Bar
+              key={g}
+              dataKey={g}
+              stackId="a"
+              fill={colorFor(g)}
+              stroke={SURFACE}
+              strokeWidth={1}
+              radius={i === groups.length - 1 ? [3, 3, 0, 0] : 0}
+              isAnimationActive={false}
+            />
+          ))}
+        </BarChart>
+      </ResponsiveContainer>
+    </div>
+  );
+}
+
+export function LaunchpadLeaderboard({ census }: { census: Census }) {
+  const max = Math.max(...census.launchpads.map((l) => l.share), 0.0001);
+  const perDay = (share: number) =>
+    census.tokens_per_day ? Math.round(share * census.tokens_per_day).toLocaleString() : "n/a";
+  return (
+    <table className="w-full text-sm">
+      <thead>
+        <tr className="text-left text-[11px] uppercase tracking-[0.1em] text-ink-3">
+          <th className="pb-2 font-medium">Launchpad</th>
+          <th className="pb-2 text-right font-medium">Per day</th>
+          <th className="w-[38%] pb-2 pl-4 text-right font-medium">Share</th>
+        </tr>
+      </thead>
+      <tbody>
+        {census.launchpads.map((l) => (
+          <tr key={l.launchpad} className="border-t border-line">
+            <td className="py-2.5">
+              <span className="flex items-center gap-2.5">
+                <span className="h-2.5 w-2.5 rounded-sm" style={{ background: colorFor(l.launchpad) }} />
+                <span className="text-ink">{l.launchpad}</span>
+              </span>
+            </td>
+            <td className="num py-2.5 text-right text-ink-2">{perDay(l.share)}</td>
+            <td className="py-2.5 pl-4">
+              <div className="flex items-center justify-end gap-2.5">
+                <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-white/[0.05]">
+                  <div className="h-full rounded-full" style={{ width: `${(l.share / max) * 100}%`, background: colorFor(l.launchpad) }} />
+                </div>
+                <span className="num w-12 text-right text-ink">{pct(l.share, l.share < 0.01 ? 1 : 0)}</span>
+              </div>
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  );
+}
