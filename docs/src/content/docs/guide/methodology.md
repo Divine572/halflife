@@ -3,7 +3,7 @@ title: Methodology page
 description: What's on the in-app Methodology page and how to read its tables.
 ---
 
-The Methodology page (`/methodology`) is the in-app technical reference. It's written to be checkable: every definition, choice and diagnostic behind the numbers is listed there. This guide summarises each section. For the ideas themselves, start with [Key concepts](/halflife/start/concepts/).
+The Methodology page (`/methodology`) is the in-app technical reference. It's written to be checkable: every definition, choice and diagnostic behind the numbers is listed there. This guide summarises each section. For the ideas themselves, start with [Key concepts](/start/concepts/).
 
 ![Methodology page with sample data](../../../assets/screens/sample-methodology.png)
 

@@ -4,7 +4,7 @@ description: Fixes for common problems.
 ---
 
 ### My token lookup fails
-Check the exact message against [Error messages](/halflife/reference/errors/). Most failures are a pool or wallet address pasted instead of the token mint, or a token too new for CoinGecko to have indexed yet.
+Check the exact message against [Error messages](/reference/errors/). Most failures are a pool or wallet address pasted instead of the token mint, or a token too new for CoinGecko to have indexed yet.
 
 ### The lookup result looks stale
 Results are cached for up to 5 minutes. Wait and press **Analyse token** again.

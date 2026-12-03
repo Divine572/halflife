@@ -45,6 +45,6 @@ The tiles show **-** in both cases.
 
 ![A launchpad page with real data, before the first deaths](../../../assets/screens/real-launchpad-detail.png)
 
-An address that isn't a known launchpad shows the not-found page. See [Error messages](/halflife/reference/errors/).
+An address that isn't a known launchpad shows the not-found page. See [Error messages](/reference/errors/).
 
-The list of launchpads, with the DEX ids behind them, is in [Launchpads covered](/halflife/reference/launchpads/).
+The list of launchpads, with the DEX ids behind them, is in [Launchpads covered](/reference/launchpads/).

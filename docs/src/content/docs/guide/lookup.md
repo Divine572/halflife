@@ -80,7 +80,7 @@ Bars for up to the last 7 complete UTC days since the launch day. **Blue** bars 
 
 ## When something goes wrong
 
-Errors appear as a red banner under the search box. The full list, with causes and fixes, is in [Error messages](/halflife/reference/errors/).
+Errors appear as a red banner under the search box. The full list, with causes and fixes, is in [Error messages](/reference/errors/).
 
 ![Invalid address error](../../../assets/screens/lookup-error-invalid.png)
 

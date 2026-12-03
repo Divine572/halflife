@@ -10,7 +10,7 @@ GET /api/lookup?address={solana_token_mint}
 ```
 
 - Responses can be cached for up to **5 minutes** (`cache-control: public, s-maxage=300`).
-- Errors return a non-200 status with `{ "error": "message" }`. The messages are listed in [Error messages](/halflife/reference/errors/).
+- Errors return a non-200 status with `{ "error": "message" }`. The messages are listed in [Error messages](/reference/errors/).
 - Please be gentle: each call makes several CoinGecko requests.
 
 ## Example
@@ -50,7 +50,7 @@ curl "https://<halflife-site>/api/lookup?address=GyPqGvsdY6LzfZW3MEeNJX3yMBsEPnW
 | `address` | string | The token mint you asked for. |
 | `name`, `symbol` | string | From CoinGecko. |
 | `image` | string or null | Token image URL, or null if there's none. |
-| `launchpad` | string | Display name of the first pool's platform (see [Launchpads covered](/halflife/reference/launchpads/)), or `Other`. |
+| `launchpad` | string | Display name of the first pool's platform (see [Launchpads covered](/reference/launchpads/)), or `Other`. |
 | `launchpad_kind` | string | `launchpad`, `amm` or `unknown`. |
 | `dex_id` | string | CoinGecko DEX id of the first pool. |
 | `birth` | ISO time | Creation time of the earliest known pool. |

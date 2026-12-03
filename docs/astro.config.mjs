@@ -2,12 +2,13 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 
-// The app this guide documents. CI sets APP_URL from the repo variable of the same name.
+// The app this guide documents: set APP_URL on the docs' Vercel project.
 const APP_URL = process.env.APP_URL || "http://localhost:3000";
+// Vercel exposes the production domain at build time; canonical URLs and the sitemap use it.
+const SITE = process.env.DOCS_SITE || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : undefined);
 
 export default defineConfig({
-  site: "https://divine572.github.io",
-  base: "/halflife",
+  site: SITE,
   integrations: [
     starlight({
       title: "halflife docs",

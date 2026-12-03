@@ -37,4 +37,4 @@ halflife writes one report per **ISO week** (Monday to Sunday, UTC) of launches.
 
 Reports update every hour along with the rest of the data. A finished week keeps changing slightly as its tokens' follow-up gets longer, because longer follow-up reveals more deaths.
 
-For the files behind reports, see [Report files](/halflife/reference/report-files/).
+For the files behind reports, see [Report files](/reference/report-files/).

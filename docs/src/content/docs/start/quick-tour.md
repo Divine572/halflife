@@ -15,7 +15,7 @@ halflife has five pages, all reachable from the top bar.
 | **Reports** | A short note per launch week. |
 | **Methodology** | Exactly how every number is defined and estimated. |
 
-On the right of the bar, **Updated … UTC** is when the data behind the pages was last rebuilt (see [Data freshness](/halflife/start/freshness/)). The Solana mark is a reminder that halflife covers Solana only.
+On the right of the bar, **Updated … UTC** is when the data behind the pages was last rebuilt (see [Data freshness](/start/freshness/)). The Solana mark is a reminder that halflife covers Solana only.
 
 ## 1. Read the headline
 
@@ -23,7 +23,7 @@ Open the **Dashboard**. The four tiles at the top answer the main questions: the
 
 ![Dashboard headline tiles, with sample data](../../../assets/screens/sample-kpis.png)
 
-A tile shows **-** and a note such as *Unlocks 4 Dec* when that number can't be measured yet. That's expected early on; see [Empty, locked and loading states](/halflife/reference/states/).
+A tile shows **-** and a note such as *Unlocks 4 Dec* when that number can't be measured yet. That's expected early on; see [Empty, locked and loading states](/reference/states/).
 
 ## 2. Compare launchpads
 
@@ -39,8 +39,8 @@ Go to **Lookup**, paste a Solana token address and press **Analyse token**. You'
 
 ## 4. Share a chart
 
-Every chart has an **Embed** button. Copy the snippet into any web page and the chart stays live. See [Embedding charts](/halflife/guide/embeds/).
+Every chart has an **Embed** button. Copy the snippet into any web page and the chart stays live. See [Embedding charts](/guide/embeds/).
 
 ## 5. Learn the vocabulary
 
-Before reading too much into a number, skim [Key concepts](/halflife/start/concepts/). It explains birth, death, censoring, survival and hazard in plain language.
+Before reading too much into a number, skim [Key concepts](/start/concepts/). It explains birth, death, censoring, survival and hazard in plain language.

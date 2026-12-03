@@ -13,7 +13,7 @@ Screenshots marked **SAMPLE DATA · illustration only** were rendered with simul
 
 ## Header
 
-The eyebrow reads **Solana | Token launch mortality**, followed by the title and a one-paragraph summary. The line underneath gives four facts about the data (see [Data freshness](/halflife/start/freshness/)):
+The eyebrow reads **Solana | Token launch mortality**, followed by the title and a one-paragraph summary. The line underneath gives four facts about the data (see [Data freshness](/start/freshness/)):
 
 | Label | Meaning |
 |---|---|
@@ -92,7 +92,7 @@ Stacked bars, one colour per launchpad, with logos in the legend. Hover a bar fo
 
 ### Launchpad share
 
-A ranked table: tokens per day and share of launches for each launchpad, with a bar for scale. Click a name to open its [launchpad page](/halflife/guide/launchpads/). The takeaway compares the leader with the runner-up.
+A ranked table: tokens per day and share of launches for each launchpad, with a bar for scale. Click a name to open its [launchpad page](/guide/launchpads/). The takeaway compares the leader with the runner-up.
 
 ![Launchpad share](../../../assets/screens/real-share.png)
 
@@ -100,7 +100,7 @@ If the collector hasn't produced a complete hour yet, the section shows **No cen
 
 ## Embed buttons
 
-Every chart card has an **Embed** button in its top-right corner. See [Embedding charts](/halflife/guide/embeds/).
+Every chart card has an **Embed** button in its top-right corner. See [Embedding charts](/guide/embeds/).
 
 ## Full page with sample data
 

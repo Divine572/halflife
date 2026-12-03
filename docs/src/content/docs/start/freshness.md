@@ -33,4 +33,4 @@ The hourly launch charts count tokens whose first pool was on a **launchpad** (a
 
 ## Why there is no history before 30 Nov
 
-CoinGecko's pool index keeps fewer and fewer old pools as they age: about 2,000 pools per hour of creation at up to 3 days old, about 200 at 7 days and about 30 at 14 to 90 days. A historical backfill would mostly contain survivors and make tokens look far longer-lived than they are. So halflife records tokens at birth and builds its history forward from there. The [Methodology page](/halflife/guide/methodology/) has the details.
+CoinGecko's pool index keeps fewer and fewer old pools as they age: about 2,000 pools per hour of creation at up to 3 days old, about 200 at 7 days and about 30 at 14 to 90 days. A historical backfill would mostly contain survivors and make tokens look far longer-lived than they are. So halflife records tokens at birth and builds its history forward from there. The [Methodology page](/guide/methodology/) has the details.

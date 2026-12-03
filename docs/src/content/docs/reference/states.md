@@ -49,7 +49,7 @@ halflife would rather show nothing than show a number it can't stand behind. Thi
 |---|---|
 | Empty | The search box and introduction only. The **Analyse token** button is disabled until you type something. |
 | Loading | The button reads **Analysing…** and grey placeholder cards appear. |
-| Error | A red banner. See [Error messages](/halflife/reference/errors/). |
+| Error | A red banner. See [Error messages](/reference/errors/). |
 | No estimate | *No estimate yet.* in the estimate panel; the launch profile and status are still live. |
 | Launchpad fallback | The observed curve of the token's launchpad, with no drivers. |
 | Launch day in progress | *· launch day in progress* in the profile title, and a note that the estimate will change. |
@@ -70,7 +70,7 @@ halflife would rather show nothing than show a number it can't stand behind. Thi
 
 ### Embeds
 
-Embeds show the same locked states as the Dashboard, so a published embed fills in by itself. See [Embedding charts](/halflife/guide/embeds/).
+Embeds show the same locked states as the Dashboard, so a published embed fills in by itself. See [Embedding charts](/guide/embeds/).
 
 ### Methodology
 

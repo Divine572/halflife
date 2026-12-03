@@ -4,7 +4,7 @@ description: Common questions about halflife.
 ---
 
 ### Why are the survival charts locked?
-A death needs 3 full days of low volume after the launch day, and halflife only follows tokens born after collection started (30 Nov 2026). The first death can be confirmed on 4 Dec. Before that, any survival number would be a guess. See [Data freshness](/halflife/start/freshness/).
+A death needs 3 full days of low volume after the launch day, and halflife only follows tokens born after collection started (30 Nov 2026). The first death can be confirmed on 4 Dec. Before that, any survival number would be a guess. See [Data freshness](/start/freshness/).
 
 ### Why does it say "not reached" for the median?
 Fewer than half of the tokens have died so far, so the 50% point hasn't been reached. It's a real result: median lifespan is longer than the follow-up.

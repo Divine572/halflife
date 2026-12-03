@@ -11,12 +11,12 @@ These are bonding-curve launch venues. Tokens born here are counted in the launc
 
 | | Launchpad | CoinGecko DEX id | Colour on charts |
 |---|---|---|---|
-| <img src="/halflife/logos/pump-fun.jpg" width="24" alt="" /> | **pump.fun** | `pump-fun` | Blue |
-| <img src="/halflife/logos/meteora.jpg" width="24" alt="" /> | **Meteora DBC** (Dynamic Bonding Curve) | `meteora-dbc` | Teal |
-| <img src="/halflife/logos/stonkfun.png" width="24" alt="" /> | **stonk.fun** | `stonkfun` | Orange |
-| <img src="/halflife/logos/letsbonk.png" width="24" alt="" /> | **letsbonk.fun** | `letsbonk-fun` | Green |
-| <img src="/halflife/logos/raydium.jpg" width="24" alt="" /> | **LaunchLab** (Raydium) | `raydium-launchlab` | Amber |
-| <img src="/halflife/logos/bags.png" width="24" alt="" /> | **Bags** | `bags-fm` | Pink |
+| <img src="/logos/pump-fun.jpg" width="24" alt="" /> | **pump.fun** | `pump-fun` | Blue |
+| <img src="/logos/meteora.jpg" width="24" alt="" /> | **Meteora DBC** (Dynamic Bonding Curve) | `meteora-dbc` | Teal |
+| <img src="/logos/stonkfun.png" width="24" alt="" /> | **stonk.fun** | `stonkfun` | Orange |
+| <img src="/logos/letsbonk.png" width="24" alt="" /> | **letsbonk.fun** | `letsbonk-fun` | Green |
+| <img src="/logos/raydium.jpg" width="24" alt="" /> | **LaunchLab** (Raydium) | `raydium-launchlab` | Amber |
+| <img src="/logos/bags.png" width="24" alt="" /> | **Bags** | `bags-fm` | Pink |
 
 Colours are fixed per launchpad, so a launchpad keeps its colour on every chart and when other lines are hidden.
 
@@ -26,10 +26,10 @@ These are regular DEXes, where bonding-curve tokens usually move ("graduate") on
 
 | | Venue | CoinGecko DEX ids |
 |---|---|---|
-| <img src="/halflife/logos/pumpswap.jpg" width="24" alt="" /> | PumpSwap | `pumpswap` |
-| <img src="/halflife/logos/raydium.jpg" width="24" alt="" /> | Raydium | `raydium`, `raydium-clmm` |
-| <img src="/halflife/logos/meteora.jpg" width="24" alt="" /> | Meteora | `meteora`, `meteora-damm-v2` |
-| <img src="/halflife/logos/orca.png" width="24" alt="" /> | Orca | `orca` |
+| <img src="/logos/pumpswap.jpg" width="24" alt="" /> | PumpSwap | `pumpswap` |
+| <img src="/logos/raydium.jpg" width="24" alt="" /> | Raydium | `raydium`, `raydium-clmm` |
+| <img src="/logos/meteora.jpg" width="24" alt="" /> | Meteora | `meteora`, `meteora-damm-v2` |
+| <img src="/logos/orca.png" width="24" alt="" /> | Orca | `orca` |
 
 ## Other
 

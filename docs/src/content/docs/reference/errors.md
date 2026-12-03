@@ -37,7 +37,7 @@ An unknown embed (`/embed/…`) shows a compact message listing the available ch
 
 ## Not errors
 
-These are expected states, not failures. See [Empty, locked and loading states](/halflife/reference/states/).
+These are expected states, not failures. See [Empty, locked and loading states](/reference/states/).
 
 - **-** in a tile or table cell.
 - *not reached* for a median lifespan.
