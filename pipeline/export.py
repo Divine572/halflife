@@ -12,6 +12,8 @@ from datetime import datetime, timezone
 from . import config, db
 from .config import LifecycleConfig
 from .ingest import SCHEMA as INGEST_SCHEMA
+from .cox import fit_cox
+from .features import build_feature_frame
 from .models import MIN_GROUP_N, analyze
 
 log = logging.getLogger("halflife.export")
@@ -116,6 +118,13 @@ def main() -> None:
     meta["collection"]["last_run"] = {"finished": iso(last_run[0]), "mode": last_run[1], "ok": not last_run[2]} if last_run else None
     (out_dir / "meta.json").write_text(json.dumps(meta, indent=1))
     (out_dir / "census.json").write_text(json.dumps(launch_census(conn), indent=1))
+    try:
+        model = fit_cox(build_feature_frame(conn, cfg.death_volume_usd))
+    except Exception as e:  # never publish a half-fitted model
+        log.exception("cox fit failed")
+        model = {"available": False, "reason": f"fit failed: {e!r}"[:300]}
+    model["death_volume_usd"] = cfg.death_volume_usd
+    (out_dir / "cox.json").write_text(json.dumps(model, indent=1))
     for thr, res in results.items():
         (out_dir / f"survival_{int(thr)}.json").write_text(json.dumps(res, indent=1))
     log.info("exported to %s (obs_end=%s)", out_dir, obs_end)

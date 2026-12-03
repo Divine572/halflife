@@ -1,5 +1,8 @@
-"""Follow-up ingest for sampled cohort tokens: daily OHLCV (lifecycle) and first-25h hourly OHLCV
-(launch covariates), then lifecycle computation for every sensitivity threshold.
+"""Follow-up ingest for sampled cohort tokens: daily OHLCV (lifecycle) and 15-minute OHLCV over the
+birth UTC day (launch covariates), then lifecycle computation for every sensitivity threshold.
+
+Launch covariates use only the birth UTC day. Day 0 can never start a death run, so everything
+measured on day 0 is known before the earliest possible death: no lookahead.
 
     uv run python -m pipeline.ingest
 
@@ -28,7 +31,7 @@ CREATE TABLE IF NOT EXISTS pool_daily (
   pool TEXT, day TEXT, open REAL, high REAL, low REAL, close REAL, volume_usd REAL,
   PRIMARY KEY (pool, day)
 );
-CREATE TABLE IF NOT EXISTS pool_hourly (
+CREATE TABLE IF NOT EXISTS pool_m15 (
   pool TEXT, ts INTEGER, open REAL, high REAL, low REAL, close REAL, volume_usd REAL,
   PRIMARY KEY (pool, ts)
 );
@@ -92,7 +95,7 @@ def main() -> None:
     log.info("cohort tokens: %d, obs_end=%s", len(tokens), obs_end)
 
     # ---- which pool fetches are needed ----
-    daily_jobs, hourly_jobs = [], []
+    daily_jobs, m15_jobs = [], []
     for t in tokens:
         if dead_at_lowest_threshold(conn, t["address"]):
             continue
@@ -101,12 +104,13 @@ def main() -> None:
             st = conn.execute("SELECT fetched_through FROM fetch_state WHERE pool=? AND kind='daily'", (p["address"],)).fetchone()
             if not st or st["fetched_through"] < obs_end.isoformat():
                 daily_jobs.append((p["address"], t["address"]))
-            # first-25h hourly candles, only for pools created within the token's first 24h
-            if p["created_ts"] - t["birth_ts"] <= 86400 and now - t["birth_ts"] >= 25 * 3600:
-                st = conn.execute("SELECT 1 FROM fetch_state WHERE pool=? AND kind='hourly25'", (p["address"],)).fetchone()
+            # 15-minute candles over the birth UTC day, for pools created that day, once the day is over
+            bday_end = day_end_ts(datetime.fromtimestamp(t["birth_ts"], tz=timezone.utc).date())
+            if p["created_ts"] <= bday_end < now:
+                st = conn.execute("SELECT 1 FROM fetch_state WHERE pool=? AND kind='m15_birthday' AND fetched_through='done'", (p["address"],)).fetchone()
                 if not st:
-                    hourly_jobs.append((p["address"], t["address"], t["birth_ts"] + 25 * 3600))
-    log.info("fetch jobs: %d daily, %d hourly", len(daily_jobs), len(hourly_jobs))
+                    m15_jobs.append((p["address"], t["address"], bday_end))
+    log.info("fetch jobs: %d daily, %d birth-day 15m", len(daily_jobs), len(m15_jobs))
 
     with CoinGeckoClient(label="ingest") as cg:
 
@@ -118,10 +122,10 @@ def main() -> None:
             except CoinGeckoError as e:
                 return job, None, f"{e.status}"
 
-        def fetch_hourly(job):
+        def fetch_m15(job):
             pool, token, until = job
             try:
-                r = cg.pool_ohlcv(pool, "hour", limit=30, before_timestamp=until, token=token)
+                r = cg.pool_ohlcv(pool, "minute", aggregate=15, limit=100, before_timestamp=until, token=token)
                 return job, r["data"]["attributes"]["ohlcv_list"], None
             except CoinGeckoError as e:
                 return job, None, f"{e.status}"
@@ -140,13 +144,13 @@ def main() -> None:
                     conn.commit()
                     log.info("daily %d/%d", i, len(daily_jobs))
             conn.commit()
-            for job, rows, err in ex.map(fetch_hourly, hourly_jobs):
+            for job, rows, err in ex.map(fetch_m15, m15_jobs):
                 pool = job[0]
                 if rows is not None:
-                    conn.executemany("INSERT OR REPLACE INTO pool_hourly VALUES (?,?,?,?,?,?,?)",
+                    conn.executemany("INSERT OR REPLACE INTO pool_m15 VALUES (?,?,?,?,?,?,?)",
                                      [(pool, int(r[0]), *r[1:6]) for r in rows])
-                    conn.execute("INSERT OR REPLACE INTO fetch_state VALUES (?,?,?,?,?)",
-                                 (pool, "hourly25", "done", None, int(time.time())))
+                conn.execute("INSERT OR REPLACE INTO fetch_state VALUES (?,?,?,?,?)",
+                             (pool, "m15_birthday", "done" if rows is not None else "", err, int(time.time())))
             conn.commit()
 
     compute_all_lifecycles(conn, tokens, obs_end)
