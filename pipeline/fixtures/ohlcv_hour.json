@@ -1,0 +1,32 @@
+{
+  "data": {
+    "id": "b6c3cf2f-c9db-4171-9334-cc122047a7d9",
+    "type": "ohlcv_request_response",
+    "attributes": {
+      "ohlcv_list": [
+        [
+          1795996800,
+          3.010687878567599e-06,
+          4.37984523532839e-06,
+          2.0043252422148045e-06,
+          2.0043252422148045e-06,
+          3514.028177764718
+        ]
+      ]
+    }
+  },
+  "meta": {
+    "base": {
+      "name": "Porncoin",
+      "symbol": "PNC",
+      "coingecko_coin_id": null,
+      "address": "3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB"
+    },
+    "quote": {
+      "name": "Wrapped SOL",
+      "symbol": "SOL",
+      "coingecko_coin_id": "wrapped-solana",
+      "address": "So11111111111111111111111111111111111111112"
+    }
+  }
+}

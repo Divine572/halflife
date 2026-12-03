@@ -1,0 +1,18 @@
+{
+  "_note": "Maps CoinGecko onchain dex ids (seen in live megafilter responses, 3 Dec 2026) to launchpad groups. kind: 'launchpad' = bonding-curve launch venue, 'amm' = regular DEX / graduation destination.",
+  "dexes": {
+    "pump-fun":          {"launchpad": "pump.fun",     "kind": "launchpad"},
+    "pumpswap":          {"launchpad": "pump.fun",     "kind": "amm"},
+    "letsbonk-fun":      {"launchpad": "letsbonk.fun", "kind": "launchpad"},
+    "raydium-launchlab": {"launchpad": "LaunchLab",    "kind": "launchpad"},
+    "meteora-dbc":       {"launchpad": "Meteora DBC",  "kind": "launchpad"},
+    "bags-fm":           {"launchpad": "Bags",         "kind": "launchpad"},
+    "stonkfun":          {"launchpad": "stonk.fun",    "kind": "launchpad"},
+    "raydium":           {"launchpad": "Raydium",      "kind": "amm"},
+    "raydium-clmm":      {"launchpad": "Raydium",      "kind": "amm"},
+    "meteora":           {"launchpad": "Meteora",      "kind": "amm"},
+    "meteora-damm-v2":   {"launchpad": "Meteora",      "kind": "amm"},
+    "orca":              {"launchpad": "Orca",         "kind": "amm"}
+  },
+  "unmapped_label": "Other"
+}

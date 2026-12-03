@@ -1,0 +1,136 @@
+{
+  "data": [
+    {
+      "id": "solana_79FRqatGPAKdc2vTAKArQxXXrigZiu5hDwguzUupfbPd",
+      "type": "pool",
+      "attributes": {
+        "base_token_price_usd": "0.000002004325242",
+        "base_token_price_native_currency": "0.0000000280968519268361",
+        "quote_token_price_usd": "71.3362923161",
+        "quote_token_price_native_currency": "1.0",
+        "base_token_price_quote_token": "0.00000002809685193",
+        "quote_token_price_base_token": "35591175.9297443",
+        "address": "79FRqatGPAKdc2vTAKArQxXXrigZiu5hDwguzUupfbPd",
+        "name": "PNC / SOL",
+        "pool_created_at": "2026-11-30T00:00:57Z",
+        "token_price_usd": "0.000002004325242",
+        "fdv_usd": "2004.325242",
+        "market_cap_usd": null,
+        "price_change_percentage": {
+          "m5": "0",
+          "m15": "0",
+          "m30": "0",
+          "h1": "0",
+          "h6": "0",
+          "h24": "0"
+        },
+        "transactions": {
+          "m5": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "m15": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "m30": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h1": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h6": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          },
+          "h24": {
+            "buys": 0,
+            "sells": 0,
+            "buyers": 0,
+            "sellers": 0,
+            "unique_traders": 0
+          }
+        },
+        "volume_usd": {
+          "m5": "0.0",
+          "m15": "0.0",
+          "m30": "0.0",
+          "h1": "0.0",
+          "h6": "0.0",
+          "h24": "0.0"
+        },
+        "reserve_in_usd": "1614.6263"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "solana_3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB",
+            "type": "token"
+          }
+        },
+        "quote_token": {
+          "data": {
+            "id": "solana_So11111111111111111111111111111111111111112",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "pump-fun",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "solana_3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB",
+      "type": "token",
+      "attributes": {
+        "address": "3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB",
+        "name": "Porncoin",
+        "symbol": "PNC",
+        "decimals": 6,
+        "image_url": "https://assets.geckoterminal.com/9kw8w3tpi77emvxjpuwu8jb8elw1",
+        "coingecko_coin_id": null
+      }
+    },
+    {
+      "id": "solana_So11111111111111111111111111111111111111112",
+      "type": "token",
+      "attributes": {
+        "address": "So11111111111111111111111111111111111111112",
+        "name": "Wrapped SOL",
+        "symbol": "SOL",
+        "decimals": 9,
+        "image_url": "https://coin-images.coingecko.com/coins/images/21629/large/solana.jpg?1696520989",
+        "coingecko_coin_id": "wrapped-solana"
+      }
+    },
+    {
+      "id": "pump-fun",
+      "type": "dex",
+      "attributes": {
+        "name": "Pump.fun"
+      }
+    }
+  ]
+}

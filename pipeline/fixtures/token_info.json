@@ -1,0 +1,62 @@
+{
+  "data": {
+    "id": "solana_3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB",
+    "type": "token",
+    "attributes": {
+      "address": "3jDfJWSrkhoXJ2VRyfvhuJe6UNVR7cnSW3MdyoUYUnjB",
+      "name": "Porncoin",
+      "symbol": "PNC",
+      "decimals": 6,
+      "image_url": "https://assets.geckoterminal.com/9kw8w3tpi77emvxjpuwu8jb8elw1",
+      "image": {
+        "thumb": "https://assets.geckoterminal.com/ojz7u71km3doijtbi5rfpbftcttf",
+        "small": "https://assets.geckoterminal.com/fuf0rxmk1oik8lkutpr870nvw5h0",
+        "large": "https://assets.geckoterminal.com/9kw8w3tpi77emvxjpuwu8jb8elw1"
+      },
+      "banner_image_url": null,
+      "coingecko_coin_id": null,
+      "websites": [
+        "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/460"
+      ],
+      "discord_url": null,
+      "farcaster_url": null,
+      "zora_url": null,
+      "telegram_handle": null,
+      "twitter_handle": "K1rajj/status/2127191111353479205",
+      "description": "Created on https://rapidlaunch.io",
+      "gt_score": 23.896103896103895,
+      "gt_score_details": {
+        "pool": 28.571,
+        "transaction": 0.0,
+        "creation": 0.0,
+        "info": 60.0,
+        "holders": 37.5
+      },
+      "gt_verified": false,
+      "categories": [],
+      "gt_category_ids": [],
+      "holders": {
+        "count": null,
+        "distribution_percentage": {
+          "top_10": "100.0",
+          "11_20": null,
+          "21_40": null,
+          "rest": "0.0"
+        },
+        "last_updated": "2026-11-30T08:34:33Z"
+      },
+      "mint_authority": "no",
+      "freeze_authority": "no",
+      "is_honeypot": "unknown",
+      "is_nsfw": true,
+      "developer_address": "7K1ygpyD3EXtyfnQ1X8Vsk5tn2PR7Whah96dCZoR7uZ",
+      "developer_holding_percentage": "0.0",
+      "launchpad_details": {
+        "graduation_percentage": 0.0,
+        "completed": false,
+        "completed_at": null,
+        "migrated_destination_pool_address": null
+      }
+    }
+  }
+}
