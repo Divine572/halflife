@@ -1,0 +1,49 @@
+---
+title: halflife user guide
+description: How to read and use halflife, the survival-analysis dashboard for new Solana tokens.
+template: splash
+hero:
+  tagline: How long do new Solana tokens actually live? This guide walks through every screen, every number and every state you can run into in halflife.
+  image:
+    file: ../../assets/logo.svg
+  actions:
+    - text: Take the quick tour
+      link: /halflife/start/quick-tour/
+      icon: right-arrow
+    - text: Key concepts
+      link: /halflife/start/concepts/
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from "@astrojs/starlight/components";
+
+## What halflife is
+
+halflife treats token launches the way an actuary treats a population. Each Solana token is followed from its first pool, and halflife measures how many are still trading one day, one week and one month later. It shows that as **survival curves**, **daily death rates** and **median lifespans**, broken down by launchpad.
+
+A token that is still alive has an unknown lifespan, not an infinite one, and halflife never counts it as dead or as a permanent survivor. That's what makes the numbers trustworthy, and it's why some panels stay locked until there is enough data to say something true.
+
+<CardGrid>
+  <Card title="Dashboard" icon="seti:graphql">
+    The headline numbers, survival curves by launchpad and the live launch census. [Read the guide](/halflife/guide/dashboard/).
+  </Card>
+  <Card title="Token lookup" icon="magnifier">
+    Paste any Solana token address and get its launch profile, current status and survival estimate. [Read the guide](/halflife/guide/lookup/).
+  </Card>
+  <Card title="Launchpads" icon="list-format">
+    pump.fun, Meteora DBC, stonk.fun, letsbonk.fun, LaunchLab and Bags, compared. [Read the guide](/halflife/guide/launchpads/).
+  </Card>
+  <Card title="Weekly reports" icon="document">
+    One data-only note per launch week, downloadable as Markdown. [Read the guide](/halflife/guide/reports/).
+  </Card>
+</CardGrid>
+
+## Who this guide is for
+
+- **Traders and researchers** who want to know what normally happens to a new token, and how a specific token compares.
+- **Writers and newsletter authors** who want to embed live charts. See [Embedding charts](/halflife/guide/embeds/).
+- **Builders** who want the data behind the pages. See the [Lookup API](/halflife/reference/lookup-api/) and [Report files](/halflife/reference/report-files/).
+
+<LinkCard title="New here? Start with the five-minute quick tour" href="/halflife/start/quick-tour/" />
+
+All data comes from [CoinGecko](https://www.coingecko.com/en/api) onchain data.

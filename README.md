@@ -6,6 +6,8 @@ Built for the CoinGecko x Superteam **Long Tail** hackathon (Analytics, Data & M
 
 ![Dashboard](.github/assets/dashboard.png)
 
+**User guide:** [divine572.github.io/halflife](https://divine572.github.io/halflife/): every screen, data point, empty state and error message, with screenshots.
+
 ## What's in it
 
 | Page | What it shows |
@@ -120,6 +122,7 @@ config/              launchpad mapping
 scripts/publish.sh   hourly ingest -> export -> push
 web/                 Next.js 16 site (App Router, Tailwind v4, Recharts)
 web/data/            exported model outputs and weekly reports (committed)
+docs/                user guide (Starlight), deployed to GitHub Pages by .github/workflows/docs.yml
 web/public/logos/    launchpad logos (from CoinGecko listings and the launchpads' own sites)
 ```
 

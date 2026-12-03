@@ -1,0 +1,41 @@
+/* Match the halflife app: near-black surfaces, teal brand, Geist-like system type. */
+:root,
+:root[data-theme="dark"] {
+  --sl-color-accent-low: #0b2f27;
+  --sl-color-accent: #19d3a2;
+  --sl-color-accent-high: #b4f5e3;
+  --sl-color-white: #eef0f2;
+  --sl-color-gray-1: #e2e5e8;
+  --sl-color-gray-2: #c3c8cd;
+  --sl-color-gray-3: #9aa1a9;
+  --sl-color-gray-4: #5f666e;
+  --sl-color-gray-5: #2a2f35;
+  --sl-color-gray-6: #15181c;
+  --sl-color-black: #07080a;
+  --sl-color-bg-nav: #0b0c0f;
+  --sl-color-bg-sidebar: #0b0c0f;
+  --sl-color-hairline: rgb(255 255 255 / 0.07);
+  --sl-color-hairline-light: rgb(255 255 255 / 0.12);
+}
+:root[data-theme="light"] {
+  --sl-color-accent-low: #d4f7ec;
+  --sl-color-accent: #0a8f6c;
+  --sl-color-accent-high: #064d3b;
+}
+.sl-markdown-content img {
+  border: 1px solid var(--sl-color-hairline-light);
+  border-radius: 12px;
+}
+.sl-markdown-content table {
+  font-variant-numeric: tabular-nums;
+}
+.sl-markdown-content figure figcaption {
+  color: var(--sl-color-gray-3);
+  font-size: var(--sl-text-sm);
+  margin-top: 0.4rem;
+}
+.hero > img,
+.hero .hero-html {
+  max-width: 220px;
+  justify-self: center;
+}

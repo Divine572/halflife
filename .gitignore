@@ -21,3 +21,5 @@ data/*.db-shm
 data/*.db-journal
 data/*.log
 data/.vultr_instance
+docs/dist/
+docs/.astro/
