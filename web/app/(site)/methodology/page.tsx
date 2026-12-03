@@ -120,7 +120,7 @@ export default function Methodology() {
                 return (
                   <tr key={other} className="border-b border-line last:border-0">
                     <td className="py-2.5"><span className="flex items-center gap-2.5"><LaunchpadLogo label={other} size={18} />{other}</span></td>
-                    <td className="py-2.5 text-right text-ink-2">{x.p < 0.01 ? "Different" : "No clear difference"}</td>
+                    <td className="py-2.5 text-right text-ink-2">{x.p < 0.05 ? "Different (p < 0.05)" : "No clear difference"}</td>
                     <td className="num py-2.5 text-right text-ink-2">{x.statistic.toFixed(1)}</td>
                     <td className="num py-2.5 text-right">{fmtP(x.p)}</td>
                   </tr>

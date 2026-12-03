@@ -33,7 +33,8 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
 
   const group = entry.survival && !entry.survival.insufficient ? entry.survival : null;
   const overall = survival?.overall && !survival.overall.insufficient ? survival.overall : null;
-  const lr = survival?.logrank?.available ? survival.logrank.pairwise.find((p) => p.b === entry.label || p.a === entry.label) : null;
+  const isReference = survival?.logrank?.available && survival.logrank.reference === entry.label;
+  const lr = survival?.logrank?.available && !isReference ? survival.logrank.pairwise.find((p) => p.b === entry.label) ?? null : null;
   const ownCensus: Census | null =
     census && census.hours.length ? { ...census, groups: [entry.label], hours: census.hours.map((h) => ({ t: h.t, [entry.label]: Number(h[entry.label] ?? 0) })) } : null;
   const inCensusGroups = census?.groups.includes(entry.label);
@@ -78,15 +79,17 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
           />
           <div className="grid gap-6 lg:grid-cols-2">
             <HazardPanel group={group} minN={meta?.definitions.min_group_n} />
-            <ChartFrame eyebrow="Is the difference real?" takeaway={lr ? (lr.p < 0.05 ? "Yes: the survival difference against the largest launchpad is statistically significant." : "Not detectably: the curves can't be told apart at this sample size.") : "Not testable yet."}>
+            <ChartFrame eyebrow="Is the difference real?" takeaway={isReference ? "This is the reference launchpad." : lr ? (lr.p < 0.05 ? "Yes: the survival difference against the largest launchpad is statistically significant." : "Not detectably: the curves can't be told apart at this sample size.") : "Not testable yet."}>
               <div className="space-y-2 text-sm text-ink-2">
                 {lr ? (
                   <p>
                     Weighted log-rank test, {lr.a} vs {lr.b}: χ² = <span className="num text-ink">{lr.statistic.toFixed(2)}</span>, p ={" "}
                     <span className="num text-ink">{lr.p < 0.0001 ? lr.p.toExponential(1) : lr.p.toFixed(4)}</span>.
                   </p>
+                ) : isReference ? (
+                  <p>{entry.label} is the largest launchpad, so every other launchpad is tested against it. See their pages, or the methodology page for all results.</p>
                 ) : (
-                  <p>Needs at least {meta?.definitions.min_group_n ?? 30} followed tokens in this and the reference launchpad.</p>
+                  <p>Needs at least {meta?.definitions.min_group_n ?? 30} followed tokens in this and the reference launchpad, and at least 10 confirmed deaths.</p>
                 )}
                 <p className="text-xs text-ink-3">See the methodology page for how the test is weighted for sampling.</p>
               </div>

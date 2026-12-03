@@ -4,6 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { SolanaMark, Wordmark } from "./brand";
 
+const DOCS_URL = process.env.NEXT_PUBLIC_DOCS_URL || "https://divine572.github.io/halflife/";
+
 const LINKS = [
   { href: "/", label: "Dashboard" },
   { href: "/launchpads", label: "Launchpads" },
@@ -34,6 +36,9 @@ export function NavBar({ dataAsOf }: { dataAsOf: string | null }) {
             );
           })}
         </div>
+        <a href={DOCS_URL} target="_blank" rel="noopener noreferrer" className="-ml-6 rounded-lg px-3 py-1.5 text-sm text-ink-2 transition-colors hover:text-ink">
+          Docs ↗
+        </a>
         <div className="ml-auto hidden items-center gap-5 text-xs text-ink-2 sm:flex">
           {dataAsOf && (
             <span className="num">

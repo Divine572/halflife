@@ -21,6 +21,8 @@ type Result = {
     | { kind: "none"; survival: Record<string, never>; drivers: []; note: string };
 };
 
+// A model estimate is never certain: don't print 0% or 100%.
+const deadPct = (s: number) => (1 - s >= 0.995 ? ">99%" : 1 - s <= 0.005 ? "<1%" : pct(1 - s));
 const usd0 = (x: number) => `$${Math.round(x).toLocaleString("en-US")}`;
 const short = (a: string) => `${a.slice(0, 4)}…${a.slice(-4)}`;
 
@@ -138,7 +140,7 @@ function ResultView({ r }: { r: Result }) {
               <p className="mt-2 text-2xl leading-snug tracking-tight text-ink">
                 {headlineS != null ? (
                   <>
-                    Tokens like this one had a <span className="font-semibold">{pct(1 - headlineS)}</span> chance of being dead by day {headlineDay}.
+                    Tokens like this one had a <span className="font-semibold">{deadPct(headlineS)}</span> chance of being dead by day {headlineDay}.
                   </>
                 ) : (
                   "Not enough follow-up yet for a headline estimate."
@@ -150,7 +152,7 @@ function ResultView({ r }: { r: Result }) {
                   return (
                     <div key={d} className="rounded-xl border border-line bg-surface-2/50 p-3">
                       <div className="text-[11px] text-ink-3">Dead by day {d}</div>
-                      <div className={`num mt-1 text-xl font-medium ${v == null ? "text-ink-3" : "text-ink"}`}>{v == null ? "-" : pct(1 - v)}</div>
+                      <div className={`num mt-1 text-xl font-medium ${v == null ? "text-ink-3" : "text-ink"}`}>{v == null ? "-" : deadPct(v)}</div>
                       <div className="mt-2 h-1 overflow-hidden rounded-full bg-white/[0.06]">
                         {v != null && <div className="h-full rounded-full bg-[#eb6263]" style={{ width: `${(1 - v) * 100}%` }} />}
                       </div>

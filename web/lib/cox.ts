@@ -127,10 +127,11 @@ export function predict(model: Extract<CoxModel, { available: true }>, x: Record
   const base = model.baseline[key] ?? model.baseline["all"] ?? [];
   const survival = Object.fromEntries(base.map((p) => [String(p.t), p.s0 === null ? null : Math.pow(p.s0, Math.exp(lin))]));
 
-  // Hour-of-day enters as sin+cos: report it as one driver.
+  // Hour-of-day enters as sin+cos, and the launchpad as centred indicators (a 0 still contributes):
+  // report each as one driver, so the text names the token's own launchpad.
   const merged = new Map<string, number>();
   for (const c of contribs) {
-    const k = c.name === "hour_sin" || c.name === "hour_cos" ? "launch_hour" : c.name;
+    const k = c.name === "hour_sin" || c.name === "hour_cos" ? "launch_hour" : c.name.startsWith("lp_") ? "launchpad" : c.name;
     merged.set(k, (merged.get(k) ?? 0) + c.contribution);
   }
   const drivers = [...merged.entries()]
@@ -140,7 +141,7 @@ export function predict(model: Extract<CoxModel, { available: true }>, x: Record
       const worse = contribution > 0;
       let text: string;
       if (name === "launch_hour") text = `Launch hour (${x.hour_sin !== undefined ? hourFrom(x) : "?"}:00 UTC)`;
-      else if (name.startsWith("lp_")) text = `Launched on ${name.slice(3)}`;
+      else if (name === "launchpad") text = lp === "Other" ? `Launched outside the main launchpads (${launchpad})` : `Launched on ${lp}`;
       else text = (LABELS[name] ?? ((v: number) => `${name} = ${v.toFixed(2)}`))(row[name] ?? 0, worse);
       return { name, contribution, text: `${text}: ${worse ? "raises" : "lowers"} death risk` };
     });
