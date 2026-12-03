@@ -1,0 +1,48 @@
+import pandas as pd
+import pytest
+
+from pipeline.models import MIN_GROUP_N, daily_hazard, km_summary
+
+
+def frame(durations, events, weight=1.0):
+    return pd.DataFrame({"duration": durations, "event": events, "weight": weight})
+
+
+def test_unweighted_km_matches_hand_calculation():
+    # 40 tokens: 20 die on day 1, 10 censored at day 2, 10 die on day 3.
+    df = frame([1] * 20 + [2] * 10 + [3] * 10, [1] * 20 + [0] * 10 + [1] * 10)
+    s = km_summary(df, "x")
+    assert s["s_at"]["1"] == pytest.approx(0.5)
+    # day 3: 10 at risk, 10 die -> S(3) = 0.5 * 0 = 0
+    curve = {p["t"]: p["s"] for p in s["curve"]}
+    assert curve[3] == pytest.approx(0.0)
+    assert s["median_days"] == pytest.approx(1.0)
+
+
+def test_survival_not_reported_beyond_followup():
+    df = frame([2] * 40, [0] * 40)
+    s = km_summary(df, "x")
+    assert s["s_at"]["1"] == pytest.approx(1.0)
+    assert s["s_at"]["7"] is None and s["s_at"]["30"] is None
+    assert s["median_days"] is None  # never crossed 0.5
+
+
+def test_weights_reweight_strata():
+    # Group A (sampled at 10%, weight 10): all die day 1. Group B (weight 1): all censored.
+    a = frame([1] * 30, [1] * 30, weight=10.0)
+    b = frame([5] * 30, [0] * 30, weight=1.0)
+    s = km_summary(pd.concat([a, b]), "x")
+    # Weighted share dying on day 1 = 300 / 330
+    assert s["s_at"]["1"] == pytest.approx(30 / 330)
+
+
+def test_small_groups_are_not_estimated():
+    s = km_summary(frame([1] * (MIN_GROUP_N - 1), [1] * (MIN_GROUP_N - 1)), "x")
+    assert s["insufficient"] is True and "s_at" not in s
+
+
+def test_daily_hazard():
+    df = frame([1] * 20 + [2] * 40, [1] * 20 + [1] * 10 + [0] * 30)
+    h = {p["t"]: p for p in daily_hazard(df)}
+    assert h[1]["h"] == pytest.approx(20 / 60)
+    assert h[2]["h"] == pytest.approx(10 / 40)

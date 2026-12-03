@@ -15,3 +15,4 @@ node_modules/
 # Private planning docs
 halflife-spec.md
 coingecko-instructions.md
+data/collector.log

@@ -177,7 +177,7 @@ class CoinGeckoClient:
                 retry_after = resp.headers.get("retry-after")
                 if status == 200:
                     data = resp.json()
-                    if self.cache:
+                    if self.cache and use_cache:
                         self.cache.put(key, path, params, data)
                     return data
                 if status not in RETRY_STATUS:
@@ -218,20 +218,21 @@ class CoinGeckoClient:
         self.close()
 
     # ---- endpoints ----------------------------------------------------------
-    def megafilter(self, page: int = 1, *, ttl: float | None = 3600, **filters) -> dict:
+    def megafilter(self, page: int = 1, *, ttl: float | None = 3600, use_cache: bool = True, **filters) -> dict:
         params = {"networks": config.NETWORK, "sort": "pool_created_at_desc", "page": page,
                   "include": "base_token,quote_token,dex", **filters}
-        return self.get("/onchain/pools/megafilter", params, ttl=ttl)
+        return self.get("/onchain/pools/megafilter", params, ttl=ttl, use_cache=use_cache)
 
     def new_pools(self, page: int = 1, *, ttl: float | None = 300) -> dict:
         return self.get(f"/onchain/networks/{config.NETWORK}/new_pools",
                         {"page": page, "include": "base_token,quote_token,dex"}, ttl=ttl)
 
     def pool_ohlcv(self, pool: str, timeframe: str = "day", *, aggregate: int = 1, limit: int = 1000,
-                   before_timestamp: int | None = None, ttl: float | None = None) -> dict:
+                   before_timestamp: int | None = None, token: str = "base",
+                   ttl: float | None = None) -> dict:
         return self.get(
             f"/onchain/networks/{config.NETWORK}/pools/{pool}/ohlcv/{timeframe}",
-            {"aggregate": aggregate, "limit": limit, "currency": "usd", "token": "base",
+            {"aggregate": aggregate, "limit": limit, "currency": "usd", "token": token,
              "include_empty_intervals": "true", "before_timestamp": before_timestamp},
             ttl=ttl,
         )
