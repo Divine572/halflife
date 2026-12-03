@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 143236,
-  "hours_covered": 80.7,
+  "tokens": 145719,
+  "hours_covered": 81.7,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 132281,
-    "share": 0.9235178307129492
+    "tokens": 134508,
+    "share": 0.9230642538035534
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 4821,
-    "share": 0.033657739674383534
+    "tokens": 4895,
+    "share": 0.03359205045326965
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 3100,
-    "share": 0.02164260381468346
+    "tokens": 3246,
+    "share": 0.022275749902209045
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 1441,
-    "share": 0.010060320031277053
+    "tokens": 1460,
+    "share": 0.010019283689841407
    },
    {
     "launchpad": "letsbonk.fun",
-    "tokens": 1259,
-    "share": 0.008789689742802089
+    "tokens": 1261,
+    "share": 0.008653641597869874
    },
    {
     "launchpad": "Bags",
-    "tokens": 334,
-    "share": 0.002331816023904605
+    "tokens": 349,
+    "share": 0.0023950205532566105
    }
   ],
   "peak_hour": {
@@ -54,5 +54,5 @@
  },
  "by_launchpad": [],
  "changes": [],
- "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **143,236** tokens launched on Solana launchpads (81 hours observed).\n- pump.fun launched 92% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- 4,036 tokens are being followed; none has a confirmed death yet (a death needs 3 full days of low volume).\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **145,719** tokens launched on Solana launchpads (82 hours observed).\n- pump.fun launched 92% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- 4,036 tokens are being followed; none has a confirmed death yet (a death needs 3 full days of low volume).\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
