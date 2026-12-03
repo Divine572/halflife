@@ -106,7 +106,7 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
       )}
 
       {ownCensus && inCensusGroups && (
-        <ChartFrame eyebrow={`${entry.label} launches per hour`} takeaway={null} note="Every token born on this launchpad · UTC">
+        <ChartFrame eyebrow={`${entry.label} launches per hour`} takeaway={hourlyTakeaway(ownCensus, entry.label)} note="Every token born on this launchpad · UTC">
           <BirthsChart census={ownCensus} height={220} />
         </ChartFrame>
       )}
@@ -121,4 +121,13 @@ function Stat({ label, value }: { label: string; value: string | null }) {
       <div className={`num mt-3 text-3xl font-medium ${value ? "text-ink" : "text-ink-3"}`}>{value ?? "-"}</div>
     </div>
   );
+}
+
+function hourlyTakeaway(c: Census | null, label: string): string | null {
+  const v = c?.hours.map((h) => Number(h[label] ?? 0)) ?? [];
+  if (v.length < 6 || !v.some((x) => x > 0)) return null;
+  const peakIdx = v.indexOf(Math.max(...v));
+  const lowIdx = v.indexOf(Math.min(...v));
+  const hr = (i: number) => c!.hours[i].t.slice(11, 16);
+  return `Busiest at ${hr(peakIdx)} UTC with ${v[peakIdx].toLocaleString()} launches, quietest at ${hr(lowIdx)} UTC with ${v[lowIdx].toLocaleString()}.`;
 }
