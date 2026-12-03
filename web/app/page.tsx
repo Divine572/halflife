@@ -1,3 +1,4 @@
+import { SolanaMark } from "@/components/brand";
 import { Dashboard } from "@/components/Dashboard";
 import { firstDeathObservable, getAllSurvival, getCensus, getMeta } from "@/lib/data";
 import { fmtDate } from "@/lib/format";
@@ -10,13 +11,16 @@ export default function Home() {
   return (
     <div className="space-y-10">
       <header className="max-w-3xl space-y-4">
-        <div className="inline-flex items-center gap-2 rounded-full border border-line bg-surface px-3 py-1 text-xs text-ink-2">
-          <span className="h-1.5 w-1.5 rounded-full bg-brand" />
-          Survival analysis · Solana token launches
+        <div className="flex items-center gap-3 text-[13px] text-ink-2">
+          <span className="flex items-center gap-2 font-medium text-ink">
+            <SolanaMark size={16} />
+            Solana
+          </span>
+          <span className="h-3.5 w-px bg-line-strong" />
+          <span>Token launch mortality</span>
         </div>
-        <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight sm:text-6xl">
-          How long do new Solana tokens{" "}
-          <span className="bg-gradient-to-r from-brand to-brand-2 bg-clip-text text-transparent">actually live?</span>
+        <h1 className="text-4xl font-semibold leading-[1.05] tracking-[-0.035em] sm:text-[56px]">
+          How long do new Solana tokens actually live?
         </h1>
         <p className="text-base leading-relaxed text-ink-2 sm:text-lg">
           Actuarial life tables for token launches. Every token is followed from its first pool, still-alive tokens are

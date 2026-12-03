@@ -21,11 +21,7 @@
 }
 
 body {
-  background:
-    radial-gradient(1200px 500px at 15% -10%, rgb(25 211 162 / 0.07), transparent 60%),
-    radial-gradient(900px 400px at 95% -5%, rgb(58 168 255 / 0.06), transparent 60%),
-    var(--color-page);
-  background-attachment: fixed;
+  background: var(--color-page);
 }
 
 .card {
