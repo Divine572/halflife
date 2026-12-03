@@ -1,7 +1,7 @@
 {
  "available": false,
  "reason": "needs at least 50 observed deaths with launch covariates",
- "n": 0,
+ "n": 2077,
  "events": 0,
  "death_volume_usd": 1000.0
 }
