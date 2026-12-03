@@ -119,6 +119,8 @@ def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
     groups = df.groupby(group_col).filter(lambda g: len(g) >= MIN_GROUP_N).reset_index(drop=True)
     if groups[group_col].nunique() < 2:
         return {"available": False, "reason": "fewer than two groups with enough tokens"}
+    if groups["event"].sum() < MIN_LOGRANK_EVENTS:
+        return {"available": False, "reason": f"needs at least {MIN_LOGRANK_EVENTS} confirmed deaths"}
     mv = multivariate_logrank_test(groups["duration"], groups[group_col], groups["event"], weights=groups["weight"])
     names = sorted(groups[group_col].unique())
     ref = groups[group_col].value_counts().idxmax()
@@ -134,10 +136,30 @@ def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
             "df": int(mv.degrees_of_freedom), "p": _clean(mv.p_value), "reference": ref, "pairwise": pairwise}
 
 
+MIN_LOGRANK_EVENTS = 10
+NO_DEATHS = "no confirmed deaths yet: a death needs {d} full days of low volume after launch day"
+
+
 def analyze(conn, death_volume_usd: float) -> dict:
-    df = load_lifecycles(conn, death_volume_usd)
+    return analyze_frame(load_lifecycles(conn, death_volume_usd), death_volume_usd)
+
+
+def analyze_frame(df: pd.DataFrame, death_volume_usd: float) -> dict:
     if df.empty:
         return {"death_volume_usd": death_volume_usd, "n": 0, "overall": None, "by_launchpad": [], "by_week": []}
+    events = int(df["event"].sum())
+    if events == 0:
+        # Before the first confirmed death every curve is trivially 100%: report nothing rather than "0% dead".
+        reason = NO_DEATHS.format(d=config.LifecycleConfig().death_days)
+        blank = lambda g, label: {"label": label, "n": len(g), "events": 0, "insufficient": True, "reason": reason}
+        return {
+            "death_volume_usd": death_volume_usd,
+            "n": len(df),
+            "overall": blank(df, "All tokens"),
+            "by_launchpad": sorted((blank(g, k) for k, g in df.groupby("launchpad")), key=lambda x: -x["n"]),
+            "by_week": sorted((blank(g, k) for k, g in df.groupby("birth_week")), key=lambda x: x["label"]),
+            "logrank": {"available": False, "reason": reason},
+        }
     by_lp = [km_summary(g, name) for name, g in df.groupby("launchpad")]
     by_week = [km_summary(g, wk) for wk, g in df.groupby("birth_week")]
     return {

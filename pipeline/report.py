@@ -90,8 +90,11 @@ def build_reports(conn, death_volume_usd: float | None = None) -> list[dict]:
         start, end = week_bounds(w)
         cen = census_for(conn, start, end, cohort_start)
         sub = df[df["week"] == w] if not df.empty else pd.DataFrame()
-        overall = km_summary(sub, f"Week {w}") if len(sub) else {"label": w, "n": 0, "events": 0, "insufficient": True}
-        by_lp = [km_summary(g, lp) for lp, g in sub.groupby("launchpad")] if len(sub) else []
+        if len(sub) and sub["event"].sum() > 0:
+            overall = km_summary(sub, f"Week {w}")
+            by_lp = [km_summary(g, lp) for lp, g in sub.groupby("launchpad")]
+        else:  # no confirmed deaths yet: every curve would be a trivial 100%
+            overall, by_lp = {"label": w, "n": int(len(sub)), "events": 0, "insufficient": True}, []
         rep = {
             "week": w,
             "from": datetime.fromtimestamp(start, tz=timezone.utc).date().isoformat(),
@@ -150,7 +153,10 @@ def to_markdown(r: dict) -> str:
         lines.append("- No launches observed in the collected window.")
     lines += ["", f"## Mortality (death = daily volume under ${r['death_volume_usd']:,.0f} for 3 days)", ""]
     if m.get("insufficient") or not m.get("n"):
-        lines.append(f"- Not enough followed tokens with observable outcomes yet (n={m.get('n') or 0}; minimum {MIN_GROUP_N}).")
+        if m.get("n") and not m.get("events"):
+            lines.append(f"- {m['n']:,} tokens are being followed; none has a confirmed death yet (a death needs 3 full days of low volume).")
+        else:
+            lines.append(f"- Not enough followed tokens with observable outcomes yet (n={m.get('n') or 0}; minimum {MIN_GROUP_N}).")
     else:
         s1, s7 = _s(m, "1"), _s(m, "7")
         lines.append(f"- Followed sample: {m['n']:,} tokens, {m['events']:,} confirmed deaths, up to {m['max_followup_days']} days of follow-up.")

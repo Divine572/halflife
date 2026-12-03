@@ -63,3 +63,13 @@ def test_logrank_with_filtered_small_group_and_weights():
     assert r["reference"] == "pump.fun"
     assert len(r["pairwise"]) == 2
     assert r["p"] < 0.05
+
+
+def test_no_estimates_before_first_confirmed_death():
+    from pipeline.models import analyze_frame
+    df = frame([1, 2, 1, 2] * 20, [0] * 80)
+    df["launchpad"], df["birth_week"] = "pump.fun", "2026-11-30"
+    r = analyze_frame(df, 1000)
+    assert r["overall"]["insufficient"] and "s_at" not in r["overall"]
+    assert all(g["insufficient"] for g in r["by_launchpad"] + r["by_week"])
+    assert r["logrank"]["available"] is False

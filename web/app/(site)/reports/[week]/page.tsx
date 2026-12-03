@@ -129,8 +129,8 @@ async function Report({ params }: Pick<PageProps<"/reports/[week]">, "params">) 
         ) : (
           <div className="mt-4">
             <LockedState title="Not observable yet">
-              A death is confirmed only after 3 full days of low volume, and a group needs at least 30 followed tokens. This week has{" "}
-              {m.n || "no"} followed tokens with an observable outcome so far.
+              A death is confirmed only after 3 full days of low volume, and a group needs at least 30 followed tokens.{" "}
+              {m.n ? `${m.n.toLocaleString()} of this week's tokens are being followed; none has a confirmed death yet.` : "No tokens from this week are being followed yet."}
             </LockedState>
           </div>
         )}
