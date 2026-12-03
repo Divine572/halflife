@@ -1,58 +1,298 @@
 {
- "from": "2026-12-01T09:00:00Z",
- "to": "2026-12-03T01:00:00Z",
- "hours_covered": 40,
- "tokens": 75173,
- "tokens_per_day": 45104,
+ "from": "2026-11-30T09:00:00Z",
+ "to": "2026-12-03T03:00:00Z",
+ "hours_covered": 66,
+ "tokens": 120525,
+ "tokens_per_day": 43827,
  "groups": [
   "pump.fun",
   "Meteora DBC",
   "stonk.fun",
-  "letsbonk.fun",
   "LaunchLab",
+  "letsbonk.fun",
   "Bags",
   "Other"
  ],
  "launchpads": [
   {
    "launchpad": "pump.fun",
-   "tokens": 68519,
-   "share": 0.9115
+   "tokens": 111460,
+   "share": 0.9248
   },
   {
    "launchpad": "Meteora DBC",
-   "tokens": 2599,
-   "share": 0.0346
+   "tokens": 3993,
+   "share": 0.0331
   },
   {
    "launchpad": "stonk.fun",
-   "tokens": 1971,
-   "share": 0.0262
-  },
-  {
-   "launchpad": "letsbonk.fun",
-   "tokens": 1172,
-   "share": 0.0156
+   "tokens": 2365,
+   "share": 0.0196
   },
   {
    "launchpad": "LaunchLab",
-   "tokens": 812,
-   "share": 0.0108
+   "tokens": 1277,
+   "share": 0.0106
+  },
+  {
+   "launchpad": "letsbonk.fun",
+   "tokens": 1200,
+   "share": 0.01
   },
   {
    "launchpad": "Bags",
-   "tokens": 100,
-   "share": 0.0013
+   "tokens": 230,
+   "share": 0.0019
   }
  ],
  "hours": [
+  {
+   "t": "2026-11-30T09:00:00Z",
+   "pump.fun": 1016,
+   "Meteora DBC": 43,
+   "stonk.fun": 0,
+   "LaunchLab": 3,
+   "letsbonk.fun": 0,
+   "Bags": 5,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T10:00:00Z",
+   "pump.fun": 1371,
+   "Meteora DBC": 51,
+   "stonk.fun": 0,
+   "LaunchLab": 12,
+   "letsbonk.fun": 5,
+   "Bags": 1,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T11:00:00Z",
+   "pump.fun": 1450,
+   "Meteora DBC": 41,
+   "stonk.fun": 0,
+   "LaunchLab": 8,
+   "letsbonk.fun": 0,
+   "Bags": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T12:00:00Z",
+   "pump.fun": 1413,
+   "Meteora DBC": 38,
+   "stonk.fun": 2,
+   "LaunchLab": 16,
+   "letsbonk.fun": 1,
+   "Bags": 3,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T13:00:00Z",
+   "pump.fun": 1524,
+   "Meteora DBC": 57,
+   "stonk.fun": 3,
+   "LaunchLab": 12,
+   "letsbonk.fun": 2,
+   "Bags": 5,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T14:00:00Z",
+   "pump.fun": 1790,
+   "Meteora DBC": 55,
+   "stonk.fun": 5,
+   "LaunchLab": 25,
+   "letsbonk.fun": 0,
+   "Bags": 3,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T15:00:00Z",
+   "pump.fun": 1832,
+   "Meteora DBC": 50,
+   "stonk.fun": 10,
+   "LaunchLab": 38,
+   "letsbonk.fun": 6,
+   "Bags": 5,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T16:00:00Z",
+   "pump.fun": 2106,
+   "Meteora DBC": 82,
+   "stonk.fun": 8,
+   "LaunchLab": 44,
+   "letsbonk.fun": 4,
+   "Bags": 3,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T17:00:00Z",
+   "pump.fun": 2034,
+   "Meteora DBC": 78,
+   "stonk.fun": 6,
+   "LaunchLab": 28,
+   "letsbonk.fun": 0,
+   "Bags": 4,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T18:00:00Z",
+   "pump.fun": 2139,
+   "Meteora DBC": 65,
+   "stonk.fun": 2,
+   "LaunchLab": 24,
+   "letsbonk.fun": 0,
+   "Bags": 7,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T19:00:00Z",
+   "pump.fun": 2095,
+   "Meteora DBC": 74,
+   "stonk.fun": 2,
+   "LaunchLab": 30,
+   "letsbonk.fun": 1,
+   "Bags": 7,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T20:00:00Z",
+   "pump.fun": 2115,
+   "Meteora DBC": 64,
+   "stonk.fun": 1,
+   "LaunchLab": 15,
+   "letsbonk.fun": 0,
+   "Bags": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T21:00:00Z",
+   "pump.fun": 2186,
+   "Meteora DBC": 58,
+   "stonk.fun": 8,
+   "LaunchLab": 15,
+   "letsbonk.fun": 0,
+   "Bags": 3,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T22:00:00Z",
+   "pump.fun": 2157,
+   "Meteora DBC": 47,
+   "stonk.fun": 8,
+   "LaunchLab": 16,
+   "letsbonk.fun": 2,
+   "Bags": 1,
+   "Other": 0
+  },
+  {
+   "t": "2026-11-30T23:00:00Z",
+   "pump.fun": 2264,
+   "Meteora DBC": 55,
+   "stonk.fun": 3,
+   "LaunchLab": 9,
+   "letsbonk.fun": 0,
+   "Bags": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T00:00:00Z",
+   "pump.fun": 2139,
+   "Meteora DBC": 46,
+   "stonk.fun": 1,
+   "LaunchLab": 19,
+   "letsbonk.fun": 0,
+   "Bags": 12,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T01:00:00Z",
+   "pump.fun": 1734,
+   "Meteora DBC": 48,
+   "stonk.fun": 2,
+   "LaunchLab": 43,
+   "letsbonk.fun": 2,
+   "Bags": 10,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T02:00:00Z",
+   "pump.fun": 1423,
+   "Meteora DBC": 48,
+   "stonk.fun": 2,
+   "LaunchLab": 20,
+   "letsbonk.fun": 1,
+   "Bags": 6,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T03:00:00Z",
+   "pump.fun": 1281,
+   "Meteora DBC": 56,
+   "stonk.fun": 4,
+   "LaunchLab": 8,
+   "letsbonk.fun": 0,
+   "Bags": 12,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T04:00:00Z",
+   "pump.fun": 1383,
+   "Meteora DBC": 45,
+   "stonk.fun": 0,
+   "LaunchLab": 2,
+   "letsbonk.fun": 0,
+   "Bags": 10,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T05:00:00Z",
+   "pump.fun": 1578,
+   "Meteora DBC": 50,
+   "stonk.fun": 2,
+   "LaunchLab": 2,
+   "letsbonk.fun": 0,
+   "Bags": 9,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T06:00:00Z",
+   "pump.fun": 1091,
+   "Meteora DBC": 30,
+   "stonk.fun": 1,
+   "LaunchLab": 1,
+   "letsbonk.fun": 1,
+   "Bags": 7,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T07:00:00Z",
+   "pump.fun": 1042,
+   "Meteora DBC": 41,
+   "stonk.fun": 0,
+   "LaunchLab": 2,
+   "letsbonk.fun": 0,
+   "Bags": 4,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-01T08:00:00Z",
+   "pump.fun": 900,
+   "Meteora DBC": 49,
+   "stonk.fun": 3,
+   "LaunchLab": 10,
+   "letsbonk.fun": 0,
+   "Bags": 7,
+   "Other": 0
+  },
   {
    "t": "2026-12-01T09:00:00Z",
    "pump.fun": 1061,
    "Meteora DBC": 55,
    "stonk.fun": 2,
-   "letsbonk.fun": 0,
    "LaunchLab": 12,
+   "letsbonk.fun": 0,
    "Bags": 7,
    "Other": 0
   },
@@ -61,8 +301,8 @@
    "pump.fun": 1184,
    "Meteora DBC": 53,
    "stonk.fun": 2,
-   "letsbonk.fun": 0,
    "LaunchLab": 8,
+   "letsbonk.fun": 0,
    "Bags": 3,
    "Other": 0
   },
@@ -71,8 +311,8 @@
    "pump.fun": 1181,
    "Meteora DBC": 48,
    "stonk.fun": 1,
-   "letsbonk.fun": 0,
    "LaunchLab": 6,
+   "letsbonk.fun": 0,
    "Bags": 0,
    "Other": 0
   },
@@ -81,8 +321,8 @@
    "pump.fun": 1719,
    "Meteora DBC": 42,
    "stonk.fun": 2,
-   "letsbonk.fun": 2,
    "LaunchLab": 13,
+   "letsbonk.fun": 2,
    "Bags": 0,
    "Other": 0
   },
@@ -91,8 +331,8 @@
    "pump.fun": 1519,
    "Meteora DBC": 56,
    "stonk.fun": 1,
-   "letsbonk.fun": 1,
    "LaunchLab": 13,
+   "letsbonk.fun": 1,
    "Bags": 0,
    "Other": 0
   },
@@ -101,8 +341,8 @@
    "pump.fun": 3185,
    "Meteora DBC": 66,
    "stonk.fun": 0,
-   "letsbonk.fun": 6,
    "LaunchLab": 26,
+   "letsbonk.fun": 6,
    "Bags": 1,
    "Other": 0
   },
@@ -111,8 +351,8 @@
    "pump.fun": 1786,
    "Meteora DBC": 65,
    "stonk.fun": 154,
-   "letsbonk.fun": 27,
    "LaunchLab": 39,
+   "letsbonk.fun": 27,
    "Bags": 2,
    "Other": 0
   },
@@ -121,8 +361,8 @@
    "pump.fun": 1718,
    "Meteora DBC": 47,
    "stonk.fun": 33,
-   "letsbonk.fun": 1,
    "LaunchLab": 29,
+   "letsbonk.fun": 1,
    "Bags": 0,
    "Other": 0
   },
@@ -131,8 +371,8 @@
    "pump.fun": 2049,
    "Meteora DBC": 65,
    "stonk.fun": 36,
-   "letsbonk.fun": 5,
    "LaunchLab": 13,
+   "letsbonk.fun": 5,
    "Bags": 0,
    "Other": 0
   },
@@ -141,8 +381,8 @@
    "pump.fun": 2388,
    "Meteora DBC": 60,
    "stonk.fun": 28,
-   "letsbonk.fun": 0,
    "LaunchLab": 38,
+   "letsbonk.fun": 0,
    "Bags": 17,
    "Other": 0
   },
@@ -151,8 +391,8 @@
    "pump.fun": 1824,
    "Meteora DBC": 80,
    "stonk.fun": 24,
-   "letsbonk.fun": 1,
    "LaunchLab": 43,
+   "letsbonk.fun": 1,
    "Bags": 3,
    "Other": 0
   },
@@ -161,8 +401,8 @@
    "pump.fun": 1706,
    "Meteora DBC": 88,
    "stonk.fun": 141,
-   "letsbonk.fun": 1,
    "LaunchLab": 20,
+   "letsbonk.fun": 1,
    "Bags": 1,
    "Other": 0
   },
@@ -171,8 +411,8 @@
    "pump.fun": 1871,
    "Meteora DBC": 94,
    "stonk.fun": 212,
-   "letsbonk.fun": 2,
    "LaunchLab": 47,
+   "letsbonk.fun": 2,
    "Bags": 0,
    "Other": 0
   },
@@ -181,8 +421,8 @@
    "pump.fun": 1822,
    "Meteora DBC": 100,
    "stonk.fun": 68,
-   "letsbonk.fun": 1,
    "LaunchLab": 37,
+   "letsbonk.fun": 1,
    "Bags": 0,
    "Other": 0
   },
@@ -191,8 +431,8 @@
    "pump.fun": 2547,
    "Meteora DBC": 77,
    "stonk.fun": 182,
-   "letsbonk.fun": 17,
    "LaunchLab": 28,
+   "letsbonk.fun": 17,
    "Bags": 1,
    "Other": 0
   },
@@ -201,8 +441,8 @@
    "pump.fun": 1966,
    "Meteora DBC": 66,
    "stonk.fun": 40,
-   "letsbonk.fun": 90,
    "LaunchLab": 11,
+   "letsbonk.fun": 90,
    "Bags": 5,
    "Other": 0
   },
@@ -211,8 +451,8 @@
    "pump.fun": 1462,
    "Meteora DBC": 81,
    "stonk.fun": 16,
-   "letsbonk.fun": 26,
    "LaunchLab": 10,
+   "letsbonk.fun": 26,
    "Bags": 0,
    "Other": 0
   },
@@ -221,8 +461,8 @@
    "pump.fun": 1298,
    "Meteora DBC": 82,
    "stonk.fun": 9,
-   "letsbonk.fun": 121,
    "LaunchLab": 15,
+   "letsbonk.fun": 121,
    "Bags": 2,
    "Other": 0
   },
@@ -231,8 +471,8 @@
    "pump.fun": 1038,
    "Meteora DBC": 54,
    "stonk.fun": 4,
-   "letsbonk.fun": 346,
    "LaunchLab": 6,
+   "letsbonk.fun": 346,
    "Bags": 0,
    "Other": 0
   },
@@ -241,8 +481,8 @@
    "pump.fun": 1183,
    "Meteora DBC": 54,
    "stonk.fun": 6,
-   "letsbonk.fun": 239,
    "LaunchLab": 12,
+   "letsbonk.fun": 239,
    "Bags": 0,
    "Other": 0
   },
@@ -251,8 +491,8 @@
    "pump.fun": 1047,
    "Meteora DBC": 57,
    "stonk.fun": 7,
-   "letsbonk.fun": 98,
    "LaunchLab": 5,
+   "letsbonk.fun": 98,
    "Bags": 0,
    "Other": 0
   },
@@ -261,8 +501,8 @@
    "pump.fun": 1074,
    "Meteora DBC": 33,
    "stonk.fun": 7,
-   "letsbonk.fun": 30,
    "LaunchLab": 2,
+   "letsbonk.fun": 30,
    "Bags": 2,
    "Other": 0
   },
@@ -271,8 +511,8 @@
    "pump.fun": 1014,
    "Meteora DBC": 41,
    "stonk.fun": 3,
-   "letsbonk.fun": 7,
    "LaunchLab": 1,
+   "letsbonk.fun": 7,
    "Bags": 1,
    "Other": 0
   },
@@ -281,8 +521,8 @@
    "pump.fun": 994,
    "Meteora DBC": 57,
    "stonk.fun": 7,
-   "letsbonk.fun": 8,
    "LaunchLab": 3,
+   "letsbonk.fun": 8,
    "Bags": 0,
    "Other": 0
   },
@@ -291,8 +531,8 @@
    "pump.fun": 1044,
    "Meteora DBC": 65,
    "stonk.fun": 2,
-   "letsbonk.fun": 7,
    "LaunchLab": 6,
+   "letsbonk.fun": 7,
    "Bags": 1,
    "Other": 0
   },
@@ -301,8 +541,8 @@
    "pump.fun": 1048,
    "Meteora DBC": 55,
    "stonk.fun": 3,
-   "letsbonk.fun": 2,
    "LaunchLab": 12,
+   "letsbonk.fun": 2,
    "Bags": 0,
    "Other": 0
   },
@@ -311,8 +551,8 @@
    "pump.fun": 1055,
    "Meteora DBC": 57,
    "stonk.fun": 1,
-   "letsbonk.fun": 7,
    "LaunchLab": 8,
+   "letsbonk.fun": 7,
    "Bags": 0,
    "Other": 0
   },
@@ -321,8 +561,8 @@
    "pump.fun": 1305,
    "Meteora DBC": 39,
    "stonk.fun": 3,
-   "letsbonk.fun": 6,
    "LaunchLab": 13,
+   "letsbonk.fun": 6,
    "Bags": 0,
    "Other": 0
   },
@@ -331,8 +571,8 @@
    "pump.fun": 1669,
    "Meteora DBC": 63,
    "stonk.fun": 3,
-   "letsbonk.fun": 14,
    "LaunchLab": 15,
+   "letsbonk.fun": 14,
    "Bags": 4,
    "Other": 0
   },
@@ -341,8 +581,8 @@
    "pump.fun": 1987,
    "Meteora DBC": 65,
    "stonk.fun": 8,
-   "letsbonk.fun": 3,
    "LaunchLab": 15,
+   "letsbonk.fun": 3,
    "Bags": 4,
    "Other": 0
   },
@@ -351,8 +591,8 @@
    "pump.fun": 1697,
    "Meteora DBC": 58,
    "stonk.fun": 90,
-   "letsbonk.fun": 13,
    "LaunchLab": 25,
+   "letsbonk.fun": 13,
    "Bags": 1,
    "Other": 0
   },
@@ -361,8 +601,8 @@
    "pump.fun": 2200,
    "Meteora DBC": 70,
    "stonk.fun": 16,
-   "letsbonk.fun": 22,
    "LaunchLab": 14,
+   "letsbonk.fun": 22,
    "Bags": 1,
    "Other": 0
   },
@@ -371,8 +611,8 @@
    "pump.fun": 2074,
    "Meteora DBC": 67,
    "stonk.fun": 12,
-   "letsbonk.fun": 23,
    "LaunchLab": 17,
+   "letsbonk.fun": 23,
    "Bags": 2,
    "Other": 0
   },
@@ -381,8 +621,8 @@
    "pump.fun": 2109,
    "Meteora DBC": 60,
    "stonk.fun": 27,
-   "letsbonk.fun": 20,
    "LaunchLab": 23,
+   "letsbonk.fun": 20,
    "Bags": 6,
    "Other": 0
   },
@@ -391,8 +631,8 @@
    "pump.fun": 1986,
    "Meteora DBC": 85,
    "stonk.fun": 9,
-   "letsbonk.fun": 3,
    "LaunchLab": 14,
+   "letsbonk.fun": 3,
    "Bags": 3,
    "Other": 0
   },
@@ -401,8 +641,8 @@
    "pump.fun": 2171,
    "Meteora DBC": 86,
    "stonk.fun": 214,
-   "letsbonk.fun": 13,
    "LaunchLab": 73,
+   "letsbonk.fun": 13,
    "Bags": 2,
    "Other": 0
   },
@@ -411,8 +651,8 @@
    "pump.fun": 2364,
    "Meteora DBC": 105,
    "stonk.fun": 229,
-   "letsbonk.fun": 3,
    "LaunchLab": 71,
+   "letsbonk.fun": 3,
    "Bags": 2,
    "Other": 0
   },
@@ -421,8 +661,8 @@
    "pump.fun": 3182,
    "Meteora DBC": 89,
    "stonk.fun": 113,
-   "letsbonk.fun": 2,
    "LaunchLab": 22,
+   "letsbonk.fun": 2,
    "Bags": 23,
    "Other": 0
   },
@@ -431,8 +671,8 @@
    "pump.fun": 1805,
    "Meteora DBC": 68,
    "stonk.fun": 124,
-   "letsbonk.fun": 3,
    "LaunchLab": 25,
+   "letsbonk.fun": 3,
    "Bags": 3,
    "Other": 0
   },
@@ -441,9 +681,29 @@
    "pump.fun": 2187,
    "Meteora DBC": 46,
    "stonk.fun": 132,
-   "letsbonk.fun": 2,
    "LaunchLab": 22,
+   "letsbonk.fun": 2,
    "Bags": 3,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-03T01:00:00Z",
+   "pump.fun": 1406,
+   "Meteora DBC": 54,
+   "stonk.fun": 155,
+   "LaunchLab": 50,
+   "letsbonk.fun": 1,
+   "Bags": 2,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-03T02:00:00Z",
+   "pump.fun": 1472,
+   "Meteora DBC": 69,
+   "stonk.fun": 166,
+   "LaunchLab": 13,
+   "letsbonk.fun": 2,
+   "Bags": 4,
    "Other": 0
   }
  ]

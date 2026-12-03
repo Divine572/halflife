@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 5000,
- "n": 2077,
+ "n": 4036,
  "overall": {
   "label": "All tokens",
-  "n": 2077,
+  "n": 4036,
   "events": 0,
   "insufficient": true,
   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
@@ -11,42 +11,77 @@
  "by_launchpad": [
   {
    "label": "pump.fun",
-   "n": 1396,
+   "n": 2236,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "PumpSwap",
+   "n": 491,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
   },
   {
    "label": "Meteora DBC",
-   "n": 268,
+   "n": 410,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "Meteora",
+   "n": 312,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
   },
   {
    "label": "stonk.fun",
-   "n": 199,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
-  },
-  {
-   "label": "letsbonk.fun",
-   "n": 121,
+   "n": 209,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
   },
   {
    "label": "LaunchLab",
-   "n": 80,
+   "n": 138,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "letsbonk.fun",
+   "n": 124,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "Raydium",
+   "n": 41,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "Other",
+   "n": 32,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
   },
   {
    "label": "Bags",
-   "n": 13,
+   "n": 26,
+   "events": 0,
+   "insufficient": true,
+   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  },
+  {
+   "label": "Orca",
+   "n": 17,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
@@ -55,7 +90,7 @@
  "by_week": [
   {
    "label": "2026-11-30",
-   "n": 2077,
+   "n": 4036,
    "events": 0,
    "insufficient": true,
    "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
