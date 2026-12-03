@@ -169,6 +169,7 @@ class Collector:
             h = hi
         if set_cohort:
             db.set_meta(self.conn, "cohort_start_ts", start)
+            db.set_meta(self.conn, "backfill_complete_ts", int(time.time()))
             self.conn.commit()
             log.info("cohort start set to %s", datetime.utcfromtimestamp(start).isoformat())
 
@@ -273,6 +274,8 @@ def run_once(backfill_hours: float | None, skip_info: bool = False) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--backfill-hours", type=float)
+    ap.add_argument("--ensure-backfill", type=float, metavar="HOURS",
+                    help="backfill HOURS once, only if no backfill has completed yet (safe for service restarts)")
     ap.add_argument("--loop", action="store_true")
     ap.add_argument("--interval", type=int, default=900, help="seconds between passes in --loop mode")
     ap.add_argument("--skip-info", action="store_true")
@@ -280,6 +283,14 @@ def main() -> None:
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)
 
+    if args.ensure_backfill and not args.backfill_hours:
+        conn = db.connect()
+        done = db.get_meta(conn, "backfill_complete_ts")
+        conn.close()
+        if not done:
+            args.backfill_hours = args.ensure_backfill
+        else:
+            log.info("backfill already complete; skipping")
     if args.backfill_hours:
         run_once(args.backfill_hours, args.skip_info)
     if args.loop:
@@ -292,7 +303,7 @@ def main() -> None:
             except Exception:
                 log.exception("collector pass failed; retrying next interval")
             time.sleep(max(30, args.interval - (time.time() - t0)))
-    elif not args.backfill_hours:
+    elif not args.backfill_hours and not args.ensure_backfill:
         run_once(None, args.skip_info)
 
 
