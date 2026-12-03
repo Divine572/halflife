@@ -13,14 +13,34 @@ import {
   YAxis,
 } from "recharts";
 import type { GroupSummary } from "@/lib/data";
-import { pct } from "@/lib/format";
+import { colorFor, pct } from "@/lib/format";
+import { initialFor, logoFor } from "@/lib/logos";
+import { LaunchpadLogo } from "./LaunchpadLogo";
 
 const GRID = "#1d2126";
 const AXIS = "#2a2f35";
 const INK2 = "#9aa1a9";
 const SURFACE = "#0f1114";
 
-export type Series = { key: string; label: string; color: string; group: GroupSummary };
+export type Series = { key: string; label: string; color: string; group: GroupSummary; logo?: boolean };
+
+/** Direct label at the end of a curve: the launchpad's logo (or lettered tile). */
+function EndLogo({ x, y, label, dy = 0 }: { x?: number; y?: number; label: string; dy?: number }) {
+  if (x == null || y == null || Number.isNaN(x) || Number.isNaN(y)) return null;
+  y += dy;
+  const src = logoFor(label);
+  const s = 18;
+  return (
+    <g transform={`translate(${x + 6}, ${y - s / 2})`} pointerEvents="none">
+      <rect width={s} height={s} rx={5} fill={src ? SURFACE : colorFor(label)} stroke="rgba(255,255,255,0.18)" />
+      {src ? (
+        <image href={src} width={s - 2} height={s - 2} x={1} y={1} clipPath="inset(0 round 4px)" preserveAspectRatio="xMidYMid slice" />
+      ) : (
+        <text x={s / 2} y={s / 2 + 4} textAnchor="middle" fontSize={10} fontWeight={600} fill="#fff">{initialFor(label)}</text>
+      )}
+    </g>
+  );
+}
 
 /** KM curves are step functions: carry each series' value forward between event times,
  *  but never past that series' own follow-up. */
@@ -55,6 +75,7 @@ function SurvivalTooltip({ active, payload, label, series }: { active?: boolean;
         .map((s) => (
           <div key={s.key} className="flex items-center gap-2 text-[#efefef]">
             <span className="inline-block h-0.5 w-3" style={{ background: s.color }} />
+            {s.logo && <LaunchpadLogo label={s.label} size={14} />}
             <span className="text-[#9c9c9c]">{s.label}</span>
             <span className="ml-auto tabular-nums">{pct(row[s.key] as number, 1)} alive</span>
             {row[`${s.key}__n`] != null && <span className="tabular-nums text-[#9c9c9c]">n={String(row[`${s.key}__n`])}</span>}
@@ -64,13 +85,38 @@ function SurvivalTooltip({ active, payload, label, series }: { active?: boolean;
   );
 }
 
+/** Vertical offsets (px) so end-of-line logos that finish on the same day never overlap. */
+function logoOffsets(series: Series[], rows: Record<string, unknown>[], plotH: number) {
+  const gap = 22 / plotH;
+  const ends = series
+    .filter((s) => s.logo)
+    .map((s) => {
+      const idx = Math.min(rows.length - 1, s.group.max_followup_days ?? 0);
+      return { key: s.key, idx, s: Number(rows[idx]?.[s.key] ?? 0) };
+    });
+  const out: Record<string, number> = {};
+  const byIdx = new Map<number, typeof ends>();
+  for (const e of ends) byIdx.set(e.idx, [...(byIdx.get(e.idx) ?? []), e]);
+  for (const group of byIdx.values()) {
+    group.sort((a, b) => b.s - a.s);
+    let prev = Infinity;
+    for (const e of group) {
+      const adj = Math.min(e.s, prev - gap);
+      out[e.key] = (e.s - adj) * plotH;
+      prev = adj;
+    }
+  }
+  return out;
+}
+
 export function SurvivalChart({ series, height = 320 }: { series: Series[]; height?: number }) {
   const showBand = series.length === 1;
   const rows = toRows(series, showBand);
+  const offsets = logoOffsets(series, rows, height - 64);
   return (
     <div style={{ height }} role="img" aria-label={`Survival curves: ${series.map((s) => s.label).join(", ")}`}>
       <ResponsiveContainer width="100%" height="100%">
-        <ComposedChart data={rows} margin={{ top: 8, right: 16, bottom: 20, left: 0 }}>
+        <ComposedChart data={rows} margin={{ top: 12, right: series.some((s) => s.logo) ? 34 : 16, bottom: 20, left: 0 }}>
           <CartesianGrid stroke={GRID} strokeDasharray="0" vertical={false} />
           <XAxis
             dataKey="t"
@@ -111,6 +157,16 @@ export function SurvivalChart({ series, height = 320 }: { series: Series[]; heig
               activeDot={{ r: 4, stroke: SURFACE, strokeWidth: 2 }}
               isAnimationActive={false}
               connectNulls={false}
+              label={
+                s.logo
+                  ? (props: { x?: number | string; y?: number | string; index?: number }) =>
+                      props.index === Math.min(rows.length - 1, s.group.max_followup_days ?? 0) ? (
+                        <EndLogo key={`end-${s.key}`} x={Number(props.x)} y={Number(props.y)} dy={offsets[s.key]} label={s.label} />
+                      ) : (
+                        <g key={`n-${s.key}-${props.index}`} />
+                      )
+                  : undefined
+              }
             />
           ))}
         </ComposedChart>
@@ -158,12 +214,21 @@ export function HazardChart({ group, color, height = 260 }: { group: GroupSummar
   );
 }
 
-export function Legend({ series, shape = "line" }: { series: { label: string; color: string; n?: number }[]; shape?: "line" | "square" }) {
+export function Legend({
+  series,
+  shape = "line",
+  logos = false,
+}: {
+  series: { label: string; color: string; n?: number }[];
+  shape?: "line" | "square";
+  logos?: boolean;
+}) {
   return (
     <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-xs text-ink-2">
       {series.map((s) => (
         <li key={s.label} className="flex items-center gap-1.5">
           <span className={shape === "square" ? "inline-block h-2.5 w-2.5 rounded-sm" : "inline-block h-0.5 w-4"} style={{ background: s.color }} />
+          {logos && s.label !== "Other" && <LaunchpadLogo label={s.label} size={14} />}
           {s.label}
           {s.n !== undefined && <span className="tabular-nums">(n={s.n.toLocaleString()})</span>}
         </li>

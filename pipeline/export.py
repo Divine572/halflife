@@ -16,6 +16,7 @@ from .cox import fit_cox
 from .features import build_feature_frame
 from .collect import LAUNCHPADS
 from .models import MIN_GROUP_N, analyze
+from .report import write_reports
 
 log = logging.getLogger("halflife.export")
 
@@ -127,6 +128,7 @@ def main() -> None:
         model = {"available": False, "reason": f"fit failed: {e!r}"[:300]}
     model["death_volume_usd"] = cfg.death_volume_usd
     (out_dir / "cox.json").write_text(json.dumps(model, indent=1))
+    write_reports(conn)
     for thr, res in results.items():
         (out_dir / f"survival_{int(thr)}.json").write_text(json.dumps(res, indent=1))
     log.info("exported to %s (obs_end=%s)", out_dir, obs_end)

@@ -34,7 +34,7 @@ export function SurvivalPanel({
   const series: Series[] = useMemo(
     () => [
       { key: "all", label: compareLabel, color: OVERALL_COLOR, group: overall },
-      ...groups.filter((g) => !hidden.has(g.label)).map((g) => ({ key: `lp_${g.label}`, label: g.label, color: colorFor(g.label), group: g })),
+      ...groups.filter((g) => !hidden.has(g.label)).map((g) => ({ key: `lp_${g.label}`, label: g.label, color: colorFor(g.label), group: g, logo: true })),
     ],
     [overall, groups, hidden, compareLabel],
   );
@@ -119,7 +119,7 @@ export function BirthsPanel({ census, embed, className }: { census: Census; embe
       embed={embed}
     >
       <BirthsChart census={census} />
-      <Legend shape="square" series={census.groups.map((g) => ({ label: g, color: colorFor(g) }))} />
+      <Legend shape="square" logos series={census.groups.map((g) => ({ label: g, color: colorFor(g) }))} />
     </ChartFrame>
   );
 }

@@ -47,6 +47,7 @@ export function BirthsChart({ census, height = 280 }: { census: Census; height?:
                   {[...groups].reverse().map((g) => (
                     <div key={g} className="flex items-center gap-2 py-0.5">
                       <span className="h-2 w-2 rounded-sm" style={{ background: colorFor(g) }} />
+                      {g !== "Other" && <LaunchpadLogo label={g} size={14} />}
                       <span className="text-ink-2">{g}</span>
                       <span className="num ml-auto text-ink">{Number(row[g] || 0).toLocaleString()}</span>
                     </div>

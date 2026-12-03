@@ -21,12 +21,12 @@ export function ChartFrame({
 }) {
   return (
     <figure className={`card flex flex-col p-5 sm:p-6 ${className}`}>
-      <figcaption className="mb-5 flex flex-wrap items-start justify-between gap-4">
-        <div className="min-w-0">
+      <figcaption className="mb-5 flex items-start justify-between gap-4">
+        <div className="min-w-0 flex-1">
           <div className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-3">{eyebrow}</div>
           <p className="mt-1.5 text-[17px] leading-snug text-ink">{takeaway ?? "Not enough data yet to draw a conclusion."}</p>
         </div>
-        {action ?? (embed ? <EmbedButton path={embed} /> : null)}
+        <div className="shrink-0">{action ?? (embed ? <EmbedButton path={embed} /> : null)}</div>
       </figcaption>
       <div className="flex-1">{children}</div>
       <ChartFooter note={note} />
