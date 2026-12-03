@@ -2,7 +2,8 @@
 
 import { useEffect, useState, type FormEvent, type ReactNode } from "react";
 import { Attribution } from "./ChartFrame";
-import { colorFor, pct } from "@/lib/format";
+import { LaunchpadLogo } from "./LaunchpadLogo";
+import { pct } from "@/lib/format";
 
 type Result = {
   token: {
@@ -106,7 +107,7 @@ function ResultView({ r }: { r: Result }) {
           </div>
           <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1 text-xs text-ink-2">
             <span className="flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-sm" style={{ background: colorFor(t.launchpad) }} />
+              <LaunchpadLogo label={t.launchpad} size={16} />
               {t.launchpad}
             </span>
             <span className="num">Born {new Date(t.birth).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" })} UTC</span>

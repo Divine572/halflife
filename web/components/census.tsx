@@ -2,7 +2,9 @@
 
 import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
 import type { Census } from "@/lib/data";
-import { colorFor, pct } from "@/lib/format";
+import { colorFor, pct, slugify } from "@/lib/format";
+import Link from "next/link";
+import { LaunchpadLogo } from "./LaunchpadLogo";
 
 const GRID = "#1d2126";
 const AXIS = "#2a2f35";
@@ -88,10 +90,10 @@ export function LaunchpadLeaderboard({ census }: { census: Census }) {
         {census.launchpads.map((l) => (
           <tr key={l.launchpad} className="border-t border-line">
             <td className="py-2.5">
-              <span className="flex items-center gap-2.5">
-                <span className="h-2.5 w-2.5 rounded-sm" style={{ background: colorFor(l.launchpad) }} />
+              <Link href={`/launchpads/${slugify(l.launchpad)}`} className="flex items-center gap-2.5 hover:underline">
+                <LaunchpadLogo label={l.launchpad} />
                 <span className="text-ink">{l.launchpad}</span>
-              </span>
+              </Link>
             </td>
             <td className="num py-2.5 text-right text-ink-2">{perDay(l.share)}</td>
             <td className="py-2.5 pl-4">

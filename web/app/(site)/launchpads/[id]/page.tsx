@@ -5,8 +5,9 @@ import { ChartFrame, LockedState } from "@/components/ChartFrame";
 import { BirthsChart } from "@/components/census";
 import { HazardPanel, SurvivalLocked, SurvivalPanel } from "@/components/panels";
 import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census } from "@/lib/data";
-import { colorFor, days, pct } from "@/lib/format";
+import { days, pct } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
+import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 
 export function generateStaticParams() {
   const meta = getMeta();
@@ -42,7 +43,7 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
       <header className="space-y-4">
         <Link href="/launchpads" className="text-xs text-ink-2 hover:text-ink">← All launchpads</Link>
         <div className="flex flex-wrap items-center gap-3">
-          <span className="h-4 w-4 rounded" style={{ background: colorFor(entry.label) }} />
+          <LaunchpadLogo label={entry.label} size={40} />
           <h1 className="text-4xl font-semibold tracking-[-0.035em]">{entry.label}</h1>
         </div>
         {entry.census && (

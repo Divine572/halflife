@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import type { Census, GroupSummary, Meta } from "@/lib/data";
 import { colorFor, OVERALL_COLOR, pct } from "@/lib/format";
 import { ChartFrame, LockedState } from "./ChartFrame";
+import { LaunchpadLogo } from "./LaunchpadLogo";
 import { BirthsChart, LaunchpadLeaderboard } from "./census";
 import { HazardChart, Legend, SurvivalChart, type Series } from "./charts";
 
@@ -64,6 +65,9 @@ export function SurvivalPanel({
                 className={`flex items-center gap-2 rounded-full border px-3 py-1 text-xs transition-colors ${off ? "border-line text-ink-3" : "border-line-strong bg-white/[0.03] text-ink"}`}
               >
                 <span className="h-2 w-2 rounded-full" style={{ background: off ? "#2a2f35" : colorFor(g.label) }} />
+                <span className={off ? "opacity-40 grayscale" : ""}>
+                  <LaunchpadLogo label={g.label} size={16} />
+                </span>
                 {g.label}
                 <span className="num text-ink-3">{g.n.toLocaleString()}</span>
               </button>

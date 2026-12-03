@@ -1,8 +1,9 @@
 import Link from "next/link";
 import { Attribution } from "@/components/ChartFrame";
 import { getCensus, getMeta, getSurvival } from "@/lib/data";
-import { colorFor, days, pct } from "@/lib/format";
+import { days, pct } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
+import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 
 export const metadata = { title: "Launchpads · halflife" };
 
@@ -38,7 +39,7 @@ export default function LaunchpadsPage() {
                 <tr key={r.slug} className="border-b border-line last:border-0 hover:bg-white/[0.02]">
                   <td className="px-5 py-3">
                     <Link href={`/launchpads/${r.slug}`} className="flex items-center gap-2.5 text-ink hover:underline">
-                      <span className="h-2.5 w-2.5 rounded-sm" style={{ background: colorFor(r.label) }} />
+                      <LaunchpadLogo label={r.label} size={24} />
                       {r.label}
                     </Link>
                   </td>
