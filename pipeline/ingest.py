@@ -158,6 +158,9 @@ def main() -> None:
 
 
 def compute_all_lifecycles(conn, tokens, obs_end: date) -> None:
+    # Rebuild from scratch: the cohort can change (e.g. cohort start set when a backfill completes),
+    # and a token that left the cohort must not keep a stale lifecycle row.
+    conn.execute("DELETE FROM lifecycles")
     n = 0
     for t in tokens:
         pools = [p["address"] for p in conn.execute("SELECT address FROM pools WHERE token_address=?", (t["address"],))]
