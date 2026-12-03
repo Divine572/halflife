@@ -16,3 +16,6 @@ node_modules/
 halflife-spec.md
 coingecko-instructions.md
 data/collector.log
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
