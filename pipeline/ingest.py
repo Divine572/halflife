@@ -140,11 +140,16 @@ def main() -> None:
                     )
                 conn.execute("INSERT OR REPLACE INTO fetch_state VALUES (?,?,?,?,?)",
                              (pool, "daily", obs_end.isoformat() if rows is not None else "", err, int(time.time())))
+                if i % 25 == 0:
+                    conn.commit()  # keep write locks short: the collector shares this database
                 if i % 500 == 0:
-                    conn.commit()
                     log.info("daily %d/%d", i, len(daily_jobs))
             conn.commit()
-            for job, rows, err in ex.map(fetch_m15, m15_jobs):
+            for i, (job, rows, err) in enumerate(ex.map(fetch_m15, m15_jobs)):
+                if i % 25 == 0:
+                    conn.commit()
+                if i % 500 == 0:
+                    log.info("birth-day 15m %d/%d", i, len(m15_jobs))
                 pool = job[0]
                 if rows is not None:
                     conn.executemany("INSERT OR REPLACE INTO pool_m15 VALUES (?,?,?,?,?,?,?)",

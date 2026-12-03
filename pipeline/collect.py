@@ -155,23 +155,44 @@ class Collector:
         log.error("incremental pass hit max_pages=%d without reaching the previous high-water mark", max_pages)
 
     def backfill(self, hours: float, set_cohort: bool = True) -> None:
-        """Sweep 1h creation windows from now back `hours`. An explicit backfill defines the cohort
-        start as exactly how far back it reaches; a catch-up after downtime (set_cohort=False) never
-        moves it. The cohort start is written only after the sweep completes."""
+        """Sweep 1h creation windows from now back `hours`.
+
+        An explicit backfill (set_cohort=True) is anchored: the anchor time and the oldest creation
+        time swept so far are stored, so a restart resumes instead of starting over, and the cohort
+        start is exactly anchor - hours. It is written when the sweep completes. A catch-up after
+        downtime (set_cohort=False) never moves the cohort start."""
         hours = min(hours, config.MAX_BACKFILL_HOURS)
-        start = int(time.time() - hours * 3600)
+        now = time.time()
+        if set_cohort:
+            anchor = int(db.get_meta(self.conn, "backfill_anchor_ts", "0") or 0)
+            if not anchor:
+                anchor = int(now)
+                db.set_meta(self.conn, "backfill_anchor_ts", anchor)
+                db.set_meta(self.conn, "backfill_swept_to_ts", anchor)
+                self.conn.commit()
+            target = anchor - int(hours * 3600)
+            swept_to = int(db.get_meta(self.conn, "backfill_swept_to_ts", str(anchor)))
+            h = max(0.0, (now - swept_to) / 3600 - 0.02)  # resume just above the swept boundary
+            end_h = (now - target) / 3600
+            if h > 0:
+                log.info("resuming backfill at %.1fh of %.1fh", h, end_h)
+        else:
+            h, end_h, target = 0.0, hours, None
+
         # Newest window first. Windows overlap slightly because the age filter is relative to request time.
-        h = 0.0
-        while h < hours:
-            hi = min(h + 1.0, hours)
+        while h < end_h:
+            hi = min(h + 1.0, end_h)
             self.sweep_window(h, hi + 0.02)
+            if set_cohort:
+                db.set_meta(self.conn, "backfill_swept_to_ts", int(time.time() - hi * 3600))
+                self.conn.commit()
             log.info("backfill window %.0f-%.0fh done (pools_new=%d)", h, hi, self.stats["pools_new"])
             h = hi
         if set_cohort:
-            db.set_meta(self.conn, "cohort_start_ts", start)
+            db.set_meta(self.conn, "cohort_start_ts", target)
             db.set_meta(self.conn, "backfill_complete_ts", int(time.time()))
             self.conn.commit()
-            log.info("cohort start set to %s", datetime.utcfromtimestamp(start).isoformat())
+            log.info("cohort start set to %s", datetime.utcfromtimestamp(target).isoformat())
 
     def sweep_window(self, hmin: float, hmax: float, max_pages: int = 500) -> None:
         for page in range(1, max_pages + 1):
@@ -211,8 +232,10 @@ class Collector:
             return out
 
         with ThreadPoolExecutor(workers) as ex:
-            for out in ex.map(work, todo):
+            for i, out in enumerate(ex.map(work, todo)):
                 self.apply_followup(out, cohort_start)
+                if i % 25 == 0:
+                    self.conn.commit()
         self.conn.commit()
 
     def apply_followup(self, out: dict, cohort_start: int) -> None:

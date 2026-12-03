@@ -1,0 +1,123 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ChartFrame, LockedState } from "@/components/ChartFrame";
+import { BirthsChart } from "@/components/census";
+import { HazardPanel, SurvivalLocked, SurvivalPanel } from "@/components/panels";
+import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census } from "@/lib/data";
+import { colorFor, days, pct } from "@/lib/format";
+import { launchpadIndex } from "@/lib/launchpads";
+
+export function generateStaticParams() {
+  const meta = getMeta();
+  return launchpadIndex(getCensus(), getSurvival(meta?.definitions.death_volume_usd ?? 1000)).map((r) => ({ id: r.slug }));
+}
+
+export default function LaunchpadPage({ params }: PageProps<"/launchpads/[id]">) {
+  return (
+    <Suspense fallback={<div className="card h-96 animate-pulse" />}>
+      <Launchpad params={params} />
+    </Suspense>
+  );
+}
+
+async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params">) {
+  const { id } = await params;
+  const meta = getMeta();
+  const census = getCensus();
+  const survival = getSurvival(meta?.definitions.death_volume_usd ?? 1000);
+  const all = launchpadIndex(census, survival);
+  const entry = all.find((r) => r.slug === id);
+  if (!entry) notFound();
+
+  const group = entry.survival && !entry.survival.insufficient ? entry.survival : null;
+  const overall = survival?.overall && !survival.overall.insufficient ? survival.overall : null;
+  const lr = survival?.logrank?.available ? survival.logrank.pairwise.find((p) => p.b === entry.label || p.a === entry.label) : null;
+  const ownCensus: Census | null =
+    census && census.hours.length ? { ...census, groups: [entry.label], hours: census.hours.map((h) => ({ t: h.t, [entry.label]: Number(h[entry.label] ?? 0) })) } : null;
+  const inCensusGroups = census?.groups.includes(entry.label);
+
+  return (
+    <div className="space-y-10">
+      <header className="space-y-4">
+        <Link href="/launchpads" className="text-xs text-ink-2 hover:text-ink">← All launchpads</Link>
+        <div className="flex flex-wrap items-center gap-3">
+          <span className="h-4 w-4 rounded" style={{ background: colorFor(entry.label) }} />
+          <h1 className="text-4xl font-semibold tracking-[-0.035em]">{entry.label}</h1>
+        </div>
+        {entry.census && (
+          <p className="text-ink-2">
+            <span className="num text-ink">{entry.census.per_day?.toLocaleString() ?? "-"}</span> new tokens a day ·{" "}
+            <span className="num text-ink">{pct(entry.census.share, entry.census.share < 0.01 ? 1 : 0)}</span> of all Solana launchpad launches
+          </p>
+        )}
+      </header>
+
+      <section className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
+        <Stat label="Median lifespan" value={group ? days(group.median_days ?? null) : null} />
+        <Stat label="Dead by day 1" value={group?.s_at?.["1"] != null ? pct(1 - group.s_at["1"]!) : null} />
+        <Stat label="Dead by day 7" value={group?.s_at?.["7"] != null ? pct(1 - group.s_at["7"]!) : null} />
+        <Stat label="Tokens followed" value={(entry.survival?.n ?? 0).toLocaleString()} />
+      </section>
+
+      {group && overall ? (
+        <>
+          <SurvivalPanel
+            overall={overall}
+            groups={[group]}
+            embed={undefined}
+            takeawayFor={() => {
+              const a = group.s_at?.["7"] ?? group.s_at?.["1"];
+              const b = overall.s_at?.["7"] ?? overall.s_at?.["1"];
+              const d = group.s_at?.["7"] != null ? 7 : 1;
+              if (a == null || b == null) return null;
+              const diff = (1 - a) - (1 - b);
+              return `${pct(1 - a)} of ${entry.label} tokens are dead by day ${d}, ${Math.abs(diff) < 0.01 ? "in line with" : `${pct(Math.abs(diff))} ${diff > 0 ? "more" : "fewer"} than`} all launches.`;
+            }}
+          />
+          <div className="grid gap-6 lg:grid-cols-2">
+            <HazardPanel group={group} minN={meta?.definitions.min_group_n} />
+            <ChartFrame eyebrow="Is the difference real?" takeaway={lr ? (lr.p < 0.05 ? "Yes: the survival difference against the largest launchpad is statistically significant." : "Not detectably: the curves can't be told apart at this sample size.") : "Not testable yet."}>
+              <div className="space-y-2 text-sm text-ink-2">
+                {lr ? (
+                  <p>
+                    Weighted log-rank test, {lr.a} vs {lr.b}: χ² = <span className="num text-ink">{lr.statistic.toFixed(2)}</span>, p ={" "}
+                    <span className="num text-ink">{lr.p < 0.0001 ? lr.p.toExponential(1) : lr.p.toFixed(4)}</span>.
+                  </p>
+                ) : (
+                  <p>Needs at least {meta?.definitions.min_group_n ?? 30} followed tokens in this and the reference launchpad.</p>
+                )}
+                <p className="text-xs text-ink-3">See the methodology page for how the test is weighted for sampling.</p>
+              </div>
+            </ChartFrame>
+          </div>
+        </>
+      ) : (
+        <div className="card p-2">
+          {entry.survival && entry.survival.n < (meta?.definitions.min_group_n ?? 30) && overall ? (
+            <LockedState title="Too few followed tokens for a reliable curve">
+              {entry.survival.n} followed so far; estimates start at {meta?.definitions.min_group_n ?? 30}. The sample grows every hour.
+            </LockedState>
+          ) : (
+            <SurvivalLocked meta={meta} unlockDate={firstDeathObservable(meta)} />
+          )}
+        </div>
+      )}
+
+      {ownCensus && inCensusGroups && (
+        <ChartFrame eyebrow={`${entry.label} launches per hour`} takeaway={null} note="Every token born on this launchpad · UTC">
+          <BirthsChart census={ownCensus} height={220} />
+        </ChartFrame>
+      )}
+    </div>
+  );
+}
+
+function Stat({ label, value }: { label: string; value: string | null }) {
+  return (
+    <div className="bg-surface p-5 sm:p-6">
+      <div className="text-xs text-ink-2">{label}</div>
+      <div className={`num mt-3 text-3xl font-medium ${value ? "text-ink" : "text-ink-3"}`}>{value ?? "-"}</div>
+    </div>
+  );
+}

@@ -62,9 +62,11 @@ CREATE TABLE IF NOT EXISTS collector_runs (
 
 def connect(path: Path = config.DB_PATH) -> sqlite3.Connection:
     path.parent.mkdir(parents=True, exist_ok=True)
-    conn = sqlite3.connect(path, timeout=60)
+    # Collector, ingest and export share this file: wait for locks instead of failing.
+    conn = sqlite3.connect(path, timeout=300)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA journal_mode=WAL")
+    conn.execute("PRAGMA busy_timeout=300000")
     conn.executescript(SCHEMA)
     return conn
 

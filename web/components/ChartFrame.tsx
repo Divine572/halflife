@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { EmbedButton } from "./EmbedButton";
 
 /** Every chart goes in a ChartFrame, so every chart carries a takeaway and CoinGecko attribution. */
 export function ChartFrame({
@@ -7,6 +8,7 @@ export function ChartFrame({
   children,
   note,
   action,
+  embed,
   className = "",
 }: {
   eyebrow: string;
@@ -14,6 +16,7 @@ export function ChartFrame({
   children: ReactNode;
   note?: ReactNode;
   action?: ReactNode;
+  embed?: string;
   className?: string;
 }) {
   return (
@@ -23,7 +26,7 @@ export function ChartFrame({
           <div className="text-[11px] font-medium uppercase tracking-[0.12em] text-ink-3">{eyebrow}</div>
           <p className="mt-1.5 text-[17px] leading-snug text-ink">{takeaway ?? "Not enough data yet to draw a conclusion."}</p>
         </div>
-        {action}
+        {action ?? (embed ? <EmbedButton path={embed} /> : null)}
       </figcaption>
       <div className="flex-1">{children}</div>
       <ChartFooter note={note} />

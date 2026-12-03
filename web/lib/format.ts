@@ -33,3 +33,5 @@ export function fmtDate(iso: string | null | undefined): string {
   if (!iso) return "n/a";
   return new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 }
+
+export const slugify = (label: string) => label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
