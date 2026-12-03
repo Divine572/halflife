@@ -188,7 +188,7 @@ function ResultView({ r }: { r: Result }) {
             <Row k="First-hour volume" v={usd0(l.first_hour_volume)} />
             <Row k="Rest of launch day" v={usd0(l.birthday_volume)} />
             <Row k="Launch-day drawdown" v={l.birthday_drawdown == null ? "no trades" : pct(l.birthday_drawdown)} />
-            <Row k="Launched at" v={`${String(l.launch_hour_utc).padStart(2, "0")}:00 UTC · ${l.birthday_hours.toFixed(1)}h left in day`} />
+            <Row k="Launched at" v={`${t.birth.slice(11, 16)} UTC · ${l.birthday_hours < 1 ? `${Math.round(l.birthday_hours * 60)}m` : `${l.birthday_hours.toFixed(1)}h`} left in day`} />
             <Row k="Mint authority" v={authority(l.mint_live)} />
             <Row k="Freeze authority" v={authority(l.freeze_live)} />
           </dl>
@@ -226,7 +226,7 @@ function StatusBadge({ dead, threshold, days }: { dead: boolean; threshold: numb
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
         {dead ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M5 12l5 5L19 7" />}
       </svg>
-      {dead ? "Dead by Halflife's definition" : "Not dead (yet)"}
+      {dead ? "Dead by halflife's definition" : "Not dead (yet)"}
     </div>
   );
 }

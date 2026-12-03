@@ -9,7 +9,7 @@ export default function LookupPage({ searchParams }: PageProps<"/lookup">) {
       <header className="max-w-2xl space-y-3">
         <h1 className="text-4xl font-semibold tracking-[-0.035em]">Token survival lookup</h1>
         <p className="leading-relaxed text-ink-2">
-          Paste any Solana token address. Halflife reads its launch from CoinGecko onchain data (launchpad, first-hour volume,
+          Paste any Solana token address. halflife reads its launch from CoinGecko onchain data (launchpad, first-hour volume,
           launch-day drawdown, mint and freeze authority) and estimates how likely tokens with that profile were to die.
         </p>
       </header>

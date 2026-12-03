@@ -47,13 +47,13 @@ async function lookup(address: string) {
     cg<Info>(`/tokens/${address}/info`),
     cg<{ data: PoolObj[] }>(`/tokens/${address}/pools`, { include: "dex" }),
   ]);
-  const pools = poolsResp.data
-    .map((p) => ({
+  // The API returns a token's top pools by liquidity; keep that order for volume, sort by age for birth.
+  const byLiquidity = poolsResp.data.map((p) => ({
       address: p.attributes.address,
       created: Math.floor(Date.parse(p.attributes.pool_created_at) / 1000),
       dex: p.relationships.dex.data.id,
-    }))
-    .sort((a, b) => a.created - b.created);
+    }));
+  const pools = [...byLiquidity].sort((a, b) => a.created - b.created);
   if (!pools.length) throw new CgError(404, "No Solana pools found for this token.");
 
   const birthPool = pools[0];
@@ -82,11 +82,11 @@ async function lookup(address: string) {
     freeze_live: launchDayOpen ? authorityFlag(a.freeze_authority) : null,
   };
 
-  // Recent daily volume (all pools, capped) for current status.
+  // Recent daily volume (most liquid pools, capped) for current status.
   const threshold = meta.definitions.death_volume_usd;
   const D = meta.definitions.death_days;
   const daily = await Promise.all(
-    pools.slice(-MAX_POOLS).map((p) =>
+    byLiquidity.slice(0, MAX_POOLS).map((p) =>
       cg<Ohlcv>(`/pools/${p.address}/ohlcv/day`, { limit: 10, currency: "usd", token: address, include_empty_intervals: "true" })
         .then((r) => r.data.attributes.ohlcv_list)
         .catch(() => [] as Candle[]),
