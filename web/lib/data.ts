@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 
 // Exported by pipeline/export.py. Read at build time; the site is static.
-const PUBLIC_DIR = path.join(process.cwd(), "..", "data", "public");
+const PUBLIC_DIR = path.join(process.cwd(), "data");
 
 export type CurvePoint = { t: number; s: number | null; lo: number | null; hi: number | null; at_risk: number; deaths: number };
 export type HazardPoint = { t: number; h: number | null; at_risk: number; deaths: number };

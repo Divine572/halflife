@@ -26,6 +26,11 @@ def test_birthday_features_use_only_the_birth_day():
     assert f["launch_hour_utc"] == 22
 
 
+def test_drawdown_inside_a_single_candle():
+    f = birthday_features(BIRTH, {"p": [(BIRTH - 600, 3.0, 4.0, 2.0, 2.0, 100)]}, "p")
+    assert f["birthday_drawdown"] == pytest.approx(0.5)
+
+
 def test_volume_sums_across_pools():
     t0 = BIRTH - 600
     f = birthday_features(BIRTH, {"a": [c(t0, 1, 100)], "b": [c(t0 + 900, 1, 40)]}, "a")

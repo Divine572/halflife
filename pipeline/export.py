@@ -1,4 +1,4 @@
-"""Write model outputs as static JSON for the web app (data/public/, committed as the judge sample).
+"""Write model outputs as static JSON for the web app (web/data/, committed so the site runs without an API key).
 
     uv run python -m pipeline.export
 """
@@ -14,6 +14,7 @@ from .config import LifecycleConfig
 from .ingest import SCHEMA as INGEST_SCHEMA
 from .cox import fit_cox
 from .features import build_feature_frame
+from .collect import LAUNCHPADS
 from .models import MIN_GROUP_N, analyze
 
 log = logging.getLogger("halflife.export")
@@ -113,6 +114,7 @@ def main() -> None:
         "sampling": {"rates_by_first_dex": config.SAMPLE_RATES, "default_rate": config.SAMPLE_RATE_DEFAULT},
         "collection": collection_stats(conn),
         "attribution": {"text": "Data from CoinGecko", "url": "https://www.coingecko.com/en/api"},
+        "launchpad_map": {k: {"label": v["launchpad"], "kind": v["kind"]} for k, v in LAUNCHPADS.items()},
     }
     last_run = conn.execute("SELECT finished, mode, note FROM collector_runs ORDER BY finished DESC LIMIT 1").fetchone()
     meta["collection"]["last_run"] = {"finished": iso(last_run[0]), "mode": last_run[1], "ok": not last_run[2]} if last_run else None

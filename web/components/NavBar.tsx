@@ -6,6 +6,7 @@ import { SolanaMark, Wordmark } from "./brand";
 
 const LINKS = [
   { href: "/", label: "Dashboard" },
+  { href: "/lookup", label: "Lookup" },
   { href: "/methodology", label: "Methodology" },
 ];
 

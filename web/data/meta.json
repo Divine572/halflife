@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:08:06Z",
+ "generated_at": "2026-12-03T01:10:09Z",
  "obs_end": null,
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -126,5 +126,55 @@
  "attribution": {
   "text": "Data from CoinGecko",
   "url": "https://www.coingecko.com/en/api"
+ },
+ "launchpad_map": {
+  "pump-fun": {
+   "label": "pump.fun",
+   "kind": "launchpad"
+  },
+  "pumpswap": {
+   "label": "PumpSwap",
+   "kind": "amm"
+  },
+  "letsbonk-fun": {
+   "label": "letsbonk.fun",
+   "kind": "launchpad"
+  },
+  "raydium-launchlab": {
+   "label": "LaunchLab",
+   "kind": "launchpad"
+  },
+  "meteora-dbc": {
+   "label": "Meteora DBC",
+   "kind": "launchpad"
+  },
+  "bags-fm": {
+   "label": "Bags",
+   "kind": "launchpad"
+  },
+  "stonkfun": {
+   "label": "stonk.fun",
+   "kind": "launchpad"
+  },
+  "raydium": {
+   "label": "Raydium",
+   "kind": "amm"
+  },
+  "raydium-clmm": {
+   "label": "Raydium",
+   "kind": "amm"
+  },
+  "meteora": {
+   "label": "Meteora",
+   "kind": "amm"
+  },
+  "meteora-damm-v2": {
+   "label": "Meteora",
+   "kind": "amm"
+  },
+  "orca": {
+   "label": "Orca",
+   "kind": "amm"
+  }
  }
 }

@@ -4,7 +4,7 @@ earliest possible death: no lookahead.
 
     first_hour_volume    USD volume (all pools) in 15m candles starting within 1h of birth, capped at day end
     birthday_volume      USD volume (all pools) over the rest of the birth day
-    birthday_drawdown    max fall from the running peak close, birth pool, over the birth day (0..1)
+    birthday_drawdown    max fall from the running peak (candle highs) to a close, birth pool, birth day (0..1)
     birthday_hours       hours between birth and the end of the birth day (exposure for the two above)
     mint_live/freeze_live  authority still set, from Token Info fetched before day 1; else unknown
     launch_hour_utc, weekend
@@ -47,10 +47,13 @@ def birthday_features(birth_ts: int, candles_by_pool: dict[str, list[tuple]], bi
             else:
                 vrest += v or 0.0
     peak, dd = None, 0.0
-    for ts, _o, _h, _l, c, _v in sorted(candles_by_pool.get(birth_pool, [])):
+    # Running peak uses candle highs (a candle's high always precedes or equals its close),
+    # so a pump-and-dump inside one 15m candle still registers.
+    for ts, _o, h, _l, c, _v in sorted(candles_by_pool.get(birth_pool, [])):
         if ts >= day_end or not c:
             continue
-        peak = c if peak is None else max(peak, c)
+        top = max(h or c, c)
+        peak = top if peak is None else max(peak, top)
         dd = max(dd, 1 - c / peak)
     birth = datetime.fromtimestamp(birth_ts, tz=timezone.utc)
     return {

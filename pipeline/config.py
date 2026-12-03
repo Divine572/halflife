@@ -13,7 +13,8 @@ load_dotenv(ROOT / ".env")
 DATA_DIR = ROOT / "data"
 DB_PATH = DATA_DIR / "halflife.db"
 CACHE_PATH = DATA_DIR / "cache.db"
-PUBLIC_DIR = DATA_DIR / "public"
+# Exported JSON lives inside the web app so pages and the lookup API can bundle it.
+PUBLIC_DIR = ROOT / "web" / "data"
 FIXTURES_DIR = ROOT / "pipeline" / "fixtures"
 CONFIG_DIR = ROOT / "config"
 

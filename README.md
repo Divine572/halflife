@@ -80,7 +80,7 @@ uv run python -m pipeline.smoke_test   # live: hits each endpoint, saves samples
 pipeline/     Python data pipeline (client, discovery, ingest, lifecycle, models, export)
 pipeline/fixtures/  sample API responses captured by the smoke test
 config/       launchpad mapping
-data/public/  exported model outputs (committed sample so the site runs without a key)
+web/data/     exported model outputs (committed, so the site runs without a key)
 web/          Next.js dashboard (coming)
 ```
 
