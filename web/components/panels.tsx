@@ -2,7 +2,9 @@
 
 import { useMemo, useState } from "react";
 import type { Census, GroupSummary, Meta } from "@/lib/data";
-import { colorFor, OVERALL_COLOR, pct } from "@/lib/format";
+import { colorFor, fmtDay, OVERALL_COLOR, pct } from "@/lib/format";
+
+export { fmtDay };
 import { ChartFrame, LockedState } from "./ChartFrame";
 import { LaunchpadLogo } from "./LaunchpadLogo";
 import { BirthsChart, LaunchpadLeaderboard } from "./census";
@@ -10,8 +12,6 @@ import { HazardChart, Legend, SurvivalChart, type Series } from "./charts";
 
 const WEEK_COLORS = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"];
 
-export const fmtDay = (iso: string) =>
-  new Date(iso.slice(0, 10) + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
 
 /** One chart = one panel = one embed. Each panel owns its takeaway, built only from the data. */
 

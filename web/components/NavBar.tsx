@@ -8,6 +8,7 @@ const LINKS = [
   { href: "/", label: "Dashboard" },
   { href: "/launchpads", label: "Launchpads" },
   { href: "/lookup", label: "Lookup" },
+  { href: "/reports", label: "Reports" },
   { href: "/methodology", label: "Methodology" },
 ];
 

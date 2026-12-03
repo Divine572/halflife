@@ -112,3 +112,32 @@ export function firstDeathObservable(meta: Meta | null): string | null {
   d.setUTCDate(d.getUTCDate() + skip + meta.definitions.death_days);
   return d.toISOString().slice(0, 10);
 }
+
+export type ReportIndexEntry = { week: string; from: string; to: string; complete: boolean; tokens: number; followed: number };
+type ReportGroup = { label: string; n: number; events: number; insufficient?: boolean; s_at?: Record<string, number | null> | null; median_days?: number | null };
+export type WeeklyReport = {
+  week: string;
+  from: string;
+  to: string;
+  complete: boolean;
+  death_volume_usd: number;
+  census: {
+    tokens: number;
+    hours_covered: number;
+    launchpads: { launchpad: string; tokens: number; share: number }[];
+    peak_hour?: { t: string; tokens: number } | null;
+  };
+  mortality: ReportGroup & { max_followup_days?: number | null };
+  by_launchpad: ReportGroup[];
+  changes: string[];
+  markdown: string;
+};
+
+export function getReportIndex(): ReportIndexEntry[] {
+  return readJson<ReportIndexEntry[]>("reports/index.json") ?? [];
+}
+
+const WEEK_RE = /^\d{4}-W\d{2}$/;
+export function getReport(week: string): WeeklyReport | null {
+  return WEEK_RE.test(week) ? readJson<WeeklyReport>(`reports/${week}.json`) : null;
+}
