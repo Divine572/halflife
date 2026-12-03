@@ -6,7 +6,7 @@ Built for the CoinGecko x Superteam **Long Tail** hackathon (Analytics, Data & M
 
 ![Dashboard](.github/assets/dashboard.png)
 
-**User guide:** [divine572.github.io/halflife](https://divine572.github.io/halflife/): every screen, data point, empty state and error message, with screenshots.
+**Live app:** [halflife-rosy.vercel.app](https://halflife-rosy.vercel.app) · **User guide:** [halflife-docs.vercel.app](https://halflife-docs.vercel.app/): every screen, data point, empty state and error message, with screenshots.
 
 ## What's in it
 
