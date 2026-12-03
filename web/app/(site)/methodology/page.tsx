@@ -112,7 +112,7 @@ export default function Methodology() {
           <>
             <p>
               Multivariate log-rank across {lr.groups.length} launchpads: χ² = {lr.statistic.toFixed(1)}, df = {lr.df}, p = {fmtP(lr.p)}. Pairwise tests compare each
-              launchpad with the largest, {lr.reference}. These are unweighted tests on the followed sample.
+              launchpad with the largest, {lr.reference}. Tests are weighted for sampling.
             </p>
             <Table head={["Launchpad", `vs ${lr.reference}`, "χ²", "p"]}>
               {lr.pairwise.map((x) => {

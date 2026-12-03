@@ -1,7 +1,7 @@
 import pandas as pd
 import pytest
 
-from pipeline.models import MIN_GROUP_N, daily_hazard, km_summary
+from pipeline.models import MIN_GROUP_N, daily_hazard, km_summary, logrank
 
 
 def frame(durations, events, weight=1.0):
@@ -46,3 +46,20 @@ def test_daily_hazard():
     h = {p["t"]: p for p in daily_hazard(df)}
     assert h[1]["h"] == pytest.approx(20 / 60)
     assert h[2]["h"] == pytest.approx(10 / 40)
+
+
+def test_logrank_with_filtered_small_group_and_weights():
+    """Regression: a small group filtered out leaves a non-contiguous index; weights must still align."""
+    import numpy as np
+    rng = np.random.default_rng(1)
+    rows = []
+    for lp, n, scale, w in [("Bags", 5, 2.0, 10.0), ("pump.fun", 200, 1.0, 50.0), ("Meteora DBC", 80, 4.0, 10.0), ("stonk.fun", 60, 2.0, 10.0)]:
+        for _ in range(n):
+            rows.append({"launchpad": lp, "duration": int(rng.exponential(scale)) + 1, "event": int(rng.random() < 0.8), "weight": w})
+    df = pd.DataFrame(rows).sample(frac=1, random_state=0)  # shuffled, so groups interleave in the index
+    r = logrank(df)
+    assert r["available"]
+    assert "Bags" not in r["groups"]
+    assert r["reference"] == "pump.fun"
+    assert len(r["pairwise"]) == 2
+    assert r["p"] < 0.05

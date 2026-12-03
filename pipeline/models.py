@@ -115,7 +115,8 @@ def daily_hazard(df: pd.DataFrame) -> list[dict]:
 
 
 def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
-    groups = df.groupby(group_col).filter(lambda g: len(g) >= MIN_GROUP_N)
+    # lifelines indexes weights positionally: a filtered frame must get a fresh index.
+    groups = df.groupby(group_col).filter(lambda g: len(g) >= MIN_GROUP_N).reset_index(drop=True)
     if groups[group_col].nunique() < 2:
         return {"available": False, "reason": "fewer than two groups with enough tokens"}
     mv = multivariate_logrank_test(groups["duration"], groups[group_col], groups["event"], weights=groups["weight"])
@@ -125,7 +126,8 @@ def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
     for g in names:
         if g == ref:
             continue
-        a, b = groups[groups[group_col] == ref], groups[groups[group_col] == g]
+        a = groups[groups[group_col] == ref].reset_index(drop=True)
+        b = groups[groups[group_col] == g].reset_index(drop=True)
         r = logrank_test(a["duration"], b["duration"], a["event"], b["event"], weights_A=a["weight"], weights_B=b["weight"])
         pairwise.append({"a": ref, "b": g, "statistic": _clean(r.test_statistic), "p": _clean(r.p_value)})
     return {"available": True, "groups": names, "statistic": _clean(mv.test_statistic),
