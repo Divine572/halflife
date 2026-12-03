@@ -38,14 +38,21 @@ async function fetchLookup(a: string): Promise<LookupState> {
   }
 }
 
-export function Lookup({ initialAddress = "" }: { initialAddress?: string }) {
-  const [address, setAddress] = useState(initialAddress);
-  const [state, setState] = useState<LookupState>({ loading: Boolean(initialAddress) });
+export function Lookup() {
+  const [address, setAddress] = useState("");
+  const [state, setState] = useState<LookupState>({ loading: false });
 
-  // Shareable links: /lookup?address=...
+  // Shareable links: /lookup?address=... The URL is read once after hydration (not via a Suspense
+  // swap), so text typed while the page loads is never thrown away.
   useEffect(() => {
-    if (initialAddress) fetchLookup(initialAddress).then(setState);
-  }, [initialAddress]);
+    const a = new URLSearchParams(window.location.search).get("address")?.trim();
+    if (!a) return;
+    /* eslint-disable react-hooks/set-state-in-effect -- one-time sync from the URL, an external source */
+    setAddress(a);
+    setState({ loading: true });
+    /* eslint-enable react-hooks/set-state-in-effect */
+    fetchLookup(a).then(setState);
+  }, []);
 
   function submit(e: FormEvent) {
     e.preventDefault();

@@ -1,9 +1,8 @@
-import { Suspense } from "react";
 import { Lookup } from "@/components/Lookup";
 
 export const metadata = { title: "Token lookup · halflife" };
 
-export default function LookupPage({ searchParams }: PageProps<"/lookup">) {
+export default function LookupPage() {
   return (
     <div className="mx-auto max-w-5xl space-y-8">
       <header className="max-w-2xl space-y-3">
@@ -13,14 +12,9 @@ export default function LookupPage({ searchParams }: PageProps<"/lookup">) {
           launch-day drawdown, mint and freeze authority) and estimates how likely tokens with that profile were to die.
         </p>
       </header>
-      <Suspense fallback={<Lookup />}>
-        <LookupWithParams searchParams={searchParams} />
-      </Suspense>
+      {/* Reads ?address= on the client, so the form is never swapped out while someone types. */}
+      <Lookup />
     </div>
   );
 }
 
-async function LookupWithParams({ searchParams }: { searchParams: PageProps<"/lookup">["searchParams"] }) {
-  const a = (await searchParams).address;
-  return <Lookup initialAddress={typeof a === "string" ? a : ""} />;
-}
