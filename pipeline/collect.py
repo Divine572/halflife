@@ -143,7 +143,7 @@ class Collector:
         gap_h = (time.time() - hwm) / 3600
         if gap_h > 1.5:
             log.warning("collector was behind by %.1fh: sweeping hour windows", gap_h)
-            self.backfill(min(gap_h + 0.25, config.MAX_BACKFILL_HOURS))
+            self.backfill(min(gap_h + 0.25, config.MAX_BACKFILL_HOURS), set_cohort=False)
             return
         stop_before = hwm - config.DISCOVERY_OVERLAP_S
         for page in range(1, max_pages + 1):
@@ -154,12 +154,12 @@ class Collector:
                 return
         log.error("incremental pass hit max_pages=%d without reaching the previous high-water mark", max_pages)
 
-    def backfill(self, hours: float) -> None:
+    def backfill(self, hours: float, set_cohort: bool = True) -> None:
+        """Sweep 1h creation windows from now back `hours`. An explicit backfill defines the cohort
+        start as exactly how far back it reaches; a catch-up after downtime (set_cohort=False) never
+        moves it. The cohort start is written only after the sweep completes."""
         hours = min(hours, config.MAX_BACKFILL_HOURS)
         start = int(time.time() - hours * 3600)
-        cohort_start = int(db.get_meta(self.conn, "cohort_start_ts", "0") or 0)
-        if not cohort_start or start < cohort_start:
-            db.set_meta(self.conn, "cohort_start_ts", start)
         # Newest window first. Windows overlap slightly because the age filter is relative to request time.
         h = 0.0
         while h < hours:
@@ -167,6 +167,10 @@ class Collector:
             self.sweep_window(h, hi + 0.02)
             log.info("backfill window %.0f-%.0fh done (pools_new=%d)", h, hi, self.stats["pools_new"])
             h = hi
+        if set_cohort:
+            db.set_meta(self.conn, "cohort_start_ts", start)
+            self.conn.commit()
+            log.info("cohort start set to %s", datetime.utcfromtimestamp(start).isoformat())
 
     def sweep_window(self, hmin: float, hmax: float, max_pages: int = 500) -> None:
         for page in range(1, max_pages + 1):
