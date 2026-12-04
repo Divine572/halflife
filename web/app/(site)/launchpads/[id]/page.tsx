@@ -5,7 +5,7 @@ import { ChartFrame, LockedState } from "@/components/ChartFrame";
 import { BirthsChart } from "@/components/census";
 import { HazardPanel, SurvivalLocked, SurvivalPanel } from "@/components/panels";
 import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census, type GroupSummary } from "@/lib/data";
-import { days, pct } from "@/lib/format";
+import { medianText, pct, pEq } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
 import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 
@@ -56,7 +56,7 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
       </header>
 
       <section className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
-        <Stat label="Median lifespan" value={group ? days(group.median_days ?? null) : null} />
+        <Stat label="Median lifespan" value={medianText(group)} />
         <Stat label="Dead by day 1" value={group?.s_at?.["1"] != null ? pct(1 - group.s_at["1"]!) : null} />
         <Stat label="Dead by day 7" value={group?.s_at?.["7"] != null ? pct(1 - group.s_at["7"]!) : null} />
         <Stat label="Tokens followed" value={(entry.survival?.n ?? 0).toLocaleString()} />
@@ -76,15 +76,15 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
               <div className="space-y-2 text-sm text-ink-2">
                 {lr ? (
                   <p>
-                    Weighted log-rank test, {lr.a} vs {lr.b}: χ² = <span className="num text-ink">{lr.statistic.toFixed(2)}</span>, p ={" "}
-                    <span className="num text-ink">{lr.p < 0.0001 ? lr.p.toExponential(1) : lr.p.toFixed(4)}</span>.
+                    Log-rank test, {lr.a} vs {lr.b}: χ² = <span className="num text-ink">{lr.statistic.toFixed(2)}</span>,{" "}
+                    <span className="num text-ink">{pEq(lr.p)}</span>.
                   </p>
                 ) : isReference ? (
                   <p>{entry.label} is the largest launchpad, so every other launchpad is tested against it. See their pages, or the methodology page for all results.</p>
                 ) : (
                   <p>Needs at least {meta?.definitions.min_group_n ?? 30} followed tokens in this and the reference launchpad, and at least 10 confirmed deaths.</p>
                 )}
-                <p className="text-xs text-ink-3">See the methodology page for how the test is weighted for sampling.</p>
+                <p className="text-xs text-ink-3">Compares real token counts. See the methodology page for details.</p>
               </div>
             </ChartFrame>
           </div>
@@ -132,6 +132,7 @@ function vsAllTakeaway(group: GroupSummary, overall: GroupSummary, label: string
   const a = group.s_at?.["7"] ?? group.s_at?.["1"];
   const b = overall.s_at?.["7"] ?? overall.s_at?.["1"];
   const d = group.s_at?.["7"] != null ? 7 : 1;
+  if (a == null && b != null) return `Too few ${label} tokens are old enough yet for a reliable curve. The grey line shows all launches.`;
   if (a == null || b == null) return null;
   const diff = 1 - a - (1 - b);
   return `${pct(1 - a)} of ${label} tokens are dead by day ${d}, ${Math.abs(diff) < 0.01 ? "in line with" : `${pct(Math.abs(diff))} ${diff > 0 ? "more" : "fewer"} than`} all launches.`;

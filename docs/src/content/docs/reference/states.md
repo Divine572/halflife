@@ -10,7 +10,7 @@ halflife would rather show nothing than show a number it can't stand behind. Thi
 | You see | It means |
 |---|---|
 | **-** | The value can't be measured yet: no confirmed deaths, too few tokens in the group, or that horizon (say, day 30) is longer than the follow-up so far. |
-| *not reached* | Median lifespan: fewer than half the tokens have died, so the 50% point hasn't been reached. This is a real result, not missing data. |
+| *not reached* | Median lifespan: the curve has been measured and is still above 50%, so the median is longer than the follow-up. This is a real result, not missing data. When there's no reliable curve yet, the median shows **-** instead. |
 | *n/a* | A percentage that can't be computed. |
 | *Not observable yet* | The specific horizon needs longer follow-up. |
 | *unknown at launch* | Lookup: authority status can't be known for a past launch day. |
@@ -25,6 +25,8 @@ halflife would rather show nothing than show a number it can't stand behind. Thi
 | Mortality tiles | **-** with *Unlocks {date}* | No confirmed deaths in the cohort | The first deaths are confirmed |
 | Mortality section | Locked panel with progress bar | No confirmed deaths | The first deaths are confirmed |
 | Survival curve | Launchpad missing from the chart | That launchpad has fewer than 30 followed tokens | It reaches 30 |
+| Survival curve | Chip greyed out, reading *too few yet* | Fewer than 30 of that launchpad's tokens are old enough to measure day 1 | Enough of its tokens age past day 1 |
+| Survival curve | Lines end early, with a dot on each day | The curve stops at the first day with fewer than 30 tokens still at risk | Follow-up grows |
 | Hazard | Bars stop early | Fewer than 30 tokens at risk on later days | Follow-up grows |
 | Hazard | *Not enough tokens at risk yet* | Fewer than 30 at risk on any day | Follow-up grows |
 | Cohorts | *One cohort so far* | Fewer than two launch weeks with 30+ followed tokens | The second week fills |

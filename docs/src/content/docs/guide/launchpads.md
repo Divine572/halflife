@@ -31,7 +31,7 @@ A **-** means the value isn't observable yet, or the launchpad has fewer than 30
 2. **Tiles**: median lifespan, dead by day 1, dead by day 7 and tokens followed.
 3. **Survival curve**: this launchpad (in its colour) against all tokens (white). The takeaway says how its day-7 (or day-1) mortality compares with all launches.
 4. **Daily hazard** for this launchpad.
-5. **Is the difference real?**: a weighted log-rank test of this launchpad against the largest one. *Yes* means the difference is statistically significant (p < 0.05). *Not detectably* means the curves can't be told apart at the current sample size. *Not testable yet* means there aren't enough followed tokens or confirmed deaths (at least 30 tokens and 10 deaths). The largest launchpad's own page says it is the reference.
+5. **Is the difference real?**: a log-rank test of this launchpad against the largest one, on real token counts. *Yes* means the difference is statistically significant (p < 0.05). *Not detectably* means the curves can't be told apart at the current sample size. *Not testable yet* means there aren't enough followed tokens or confirmed deaths (at least 30 tokens and 10 deaths). The largest launchpad's own page says it is the reference.
 6. **Launches per hour** for this launchpad alone, with its busiest and quietest hours.
 
 ![A launchpad page with sample data](../../../assets/screens/sample-launchpad-detail.png)

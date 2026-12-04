@@ -7,7 +7,10 @@ description: Common questions about halflife.
 A death needs 3 full days of low volume after the launch day, and halflife only follows tokens born after collection started (30 Nov 2026). The first death can be confirmed on 4 Dec. Before that, any survival number would be a guess. See [Data freshness](/start/freshness/).
 
 ### Why does it say "not reached" for the median?
-Fewer than half of the tokens have died so far, so the 50% point hasn't been reached. It's a real result: median lifespan is longer than the follow-up.
+The survival curve has been measured and is still above 50%, so the median is longer than the follow-up so far. It's a real result. If a launchpad shows **-** instead, too few of its tokens are old enough yet for a reliable curve.
+
+### Why does a launchpad say "too few yet"?
+Every day on a curve needs at least 30 tokens still at risk that day. A launchpad can have hundreds of followed tokens but only a handful old enough to measure day 1. A figure like "100% dead" from three tokens would be noise, so halflife waits.
 
 ### Why doesn't halflife use the last 90 days of launches?
 CoinGecko's index keeps mostly survivors for older launch dates, so a backfill would make tokens look far longer-lived than they are. halflife records tokens as they are born instead.

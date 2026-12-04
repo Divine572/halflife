@@ -41,7 +41,7 @@ The **survival curve** answers: *of the tokens born, what share is still alive N
 
 ## Median lifespan
 
-The day at which the survival curve crosses **50%**: half of tokens are dead by then. If fewer than half have died so far, it reads **not reached**.
+The day at which the survival curve crosses **50%**: half of tokens are dead by then. If the curve has been measured and stays above half, it reads **not reached**. If there isn't a reliable curve yet, it shows **-**.
 
 ## Daily hazard
 
@@ -60,6 +60,7 @@ Solana sees tens of thousands of launches a day. halflife counts **every** launc
 | What | Minimum before it's shown |
 |---|---|
 | Any survival curve or table row | 30 followed tokens in the group |
+| A day on a survival curve, or a *dead by day N* figure | 30 tokens still at risk on that day (old enough, and not yet dead) |
 | A day on the hazard chart | 30 tokens at risk that day |
 | Any survival number at all | 1 confirmed death in the cohort |
 | Launchpad comparison tests (log-rank) | 10 confirmed deaths |

@@ -44,14 +44,21 @@ function EndLogo({ x, y, label, dy = 0 }: { x?: number; y?: number; label: strin
 
 /** KM curves are step functions: carry each series' value forward between event times,
  *  but never past that series' own follow-up. */
+/** Last day with a reliable estimate. The pipeline stops a curve once too few tokens remain at
+ *  risk, so a line must end there, not run on to the longest follow-up. -1 = nothing to draw. */
+export function lastDay(g: GroupSummary): number {
+  const c = g.curve ?? [];
+  return c.length ? c[c.length - 1].t : -1;
+}
+
 function toRows(series: Series[], showBand: boolean) {
-  const maxT = Math.max(0, ...series.map((s) => s.group.max_followup_days ?? 0));
+  const maxT = Math.max(0, ...series.map((s) => lastDay(s.group)));
   const rows: Record<string, number | number[] | null>[] = [];
   for (let t = 0; t <= maxT; t++) {
     const row: Record<string, number | number[] | null> = { t };
     for (const s of series) {
       const curve = s.group.curve ?? [];
-      if (t > (s.group.max_followup_days ?? -1)) continue;
+      if (t > lastDay(s.group)) continue;
       const pt = [...curve].reverse().find((p) => p.t <= t);
       row[s.key] = pt ? pt.s : 1;
       row[`${s.key}__n`] = curve.find((p) => p.t >= t)?.at_risk ?? null;
@@ -91,7 +98,7 @@ function logoOffsets(series: Series[], rows: Record<string, unknown>[], plotH: n
   const ends = series
     .filter((s) => s.logo)
     .map((s) => {
-      const idx = Math.min(rows.length - 1, s.group.max_followup_days ?? 0);
+      const idx = Math.min(rows.length - 1, Math.max(0, lastDay(s.group)));
       return { key: s.key, idx, s: Number(rows[idx]?.[s.key] ?? 0) };
     });
   const out: Record<string, number> = {};
@@ -109,7 +116,9 @@ function logoOffsets(series: Series[], rows: Record<string, unknown>[], plotH: n
   return out;
 }
 
-export function SurvivalChart({ series, height = 320 }: { series: Series[]; height?: number }) {
+export function SurvivalChart({ series: all, height = 320 }: { series: Series[]; height?: number }) {
+  // A group whose estimate stops at day 0 has nothing to show yet: a flat line at 100% would read as "all survive".
+  const series = all.filter((s) => lastDay(s.group) > 0);
   const showBand = series.length === 1;
   const rows = toRows(series, showBand);
   const offsets = logoOffsets(series, rows, height - 64);
@@ -153,14 +162,15 @@ export function SurvivalChart({ series, height = 320 }: { series: Series[]; heig
               type="stepAfter"
               stroke={s.color}
               strokeWidth={2}
-              dot={false}
+              // While follow-up is only a few days long, mark each day's value so it can be read.
+              dot={rows.length <= 4 ? { r: 3, fill: s.color, stroke: SURFACE, strokeWidth: 1.5 } : false}
               activeDot={{ r: 4, stroke: SURFACE, strokeWidth: 2 }}
               isAnimationActive={false}
               connectNulls={false}
               label={
                 s.logo
                   ? (props: { x?: number | string; y?: number | string; index?: number }) =>
-                      props.index === Math.min(rows.length - 1, s.group.max_followup_days ?? 0) ? (
+                      props.index === Math.min(rows.length - 1, Math.max(0, lastDay(s.group))) ? (
                         <EndLogo key={`end-${s.key}`} x={Number(props.x)} y={Number(props.y)} dy={offsets[s.key]} label={s.label} />
                       ) : (
                         <g key={`n-${s.key}-${props.index}`} />

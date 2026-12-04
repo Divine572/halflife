@@ -52,7 +52,8 @@ The main chart. The horizontal axis is **days since launch**, the vertical axis 
 - The **white line** is all tokens (weighted for sampling). Each **coloured line** is a launchpad, ending in that launchpad's logo.
 - Lines are **step-shaped** because deaths are counted per day.
 - **Hover** anywhere to see each line's survival on that day.
-- The **chips** below the chart list each launchpad with its logo and sample size. Click one to hide its line, and again to show it. Colours stay the same when you hide lines, so pump.fun is always blue.
+- The **chips** below the chart list each launchpad with its logo and sample size. Click one to hide its line, and again to show it. Colours stay the same when you hide lines, so pump.fun is always blue. A greyed-out chip reading *too few yet* means fewer than 30 of that launchpad's tokens are old enough to measure, so it has no line yet.
+- Each line ends at the last day with at least 30 tokens still at risk. While follow-up is only a few days long, every day's value is marked with a dot.
 - The bold sentence above the chart is the **takeaway**, written from the data (for example *"92% of new Solana tokens are dead within a week of launch."*). If day 7 isn't observable yet it uses day 1.
 - The footer gives the sample size and number of deaths.
 

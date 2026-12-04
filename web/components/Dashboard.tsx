@@ -2,7 +2,7 @@
 
 import { useMemo, useState, type ReactNode } from "react";
 import type { Census, Meta, SurvivalResult } from "@/lib/data";
-import { days, pct, usd } from "@/lib/format";
+import { medianText, pct, usd } from "@/lib/format";
 import { Attribution, LockedState } from "./ChartFrame";
 import { BirthsPanel, CohortPanel, fmtDay, HazardPanel, SharePanel, SurvivalLocked, SurvivalPanel } from "./panels";
 
@@ -39,7 +39,7 @@ export function Dashboard({ meta, results, census, unlockDate }: Props) {
       <section className="grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-line bg-line lg:grid-cols-4">
         <Kpi
           label="Median lifespan"
-          value={overall ? days(overall.median_days ?? null) : null}
+          value={medianText(overall)}
           hint={overall ? `${threshold === 1000 ? "" : `${usd(threshold)} threshold · `}n=${overall.n.toLocaleString()}` : unlockDate ? `Unlocks ${fmtDay(unlockDate)}` : undefined}
           accent
         />

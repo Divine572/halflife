@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { Attribution, LockedState } from "@/components/ChartFrame";
 import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 import { getReport, getReportIndex, type WeeklyReport } from "@/lib/data";
-import { colorFor, days, fmtDay, pct, usd } from "@/lib/format";
+import { colorFor, fmtDay, medianText, pct, usd } from "@/lib/format";
 
 export function generateStaticParams() {
   const idx = getReportIndex();
@@ -52,7 +52,7 @@ async function Report({ params }: Pick<PageProps<"/reports/[week]">, "params">) 
         <Tile label="Launchpad tokens born" value={c.tokens ? c.tokens.toLocaleString() : null} hint={c.hours_covered ? `${c.hours_covered}h observed` : undefined} />
         <Tile label="Per day" value={perDay?.toLocaleString() ?? null} hint="Average over observed hours" />
         <Tile label="Dead by day 1" value={mOk ? dead(m.s_at?.["1"]) : null} hint={mOk ? `n=${m.n.toLocaleString()} followed` : "Not observable yet"} />
-        <Tile label="Median lifespan" value={mOk ? days(m.median_days) : null} hint={mOk ? `${usd(r.death_volume_usd)} death threshold` : "Not observable yet"} />
+        <Tile label="Median lifespan" value={mOk ? medianText(m) : null} hint={mOk ? `${usd(r.death_volume_usd)} death threshold` : "Not observable yet"} />
       </section>
 
       <div className="grid gap-6 lg:grid-cols-5">
@@ -119,7 +119,7 @@ async function Report({ params }: Pick<PageProps<"/reports/[week]">, "params">) 
                       <td className="num py-2.5 text-right text-ink-2">{g.n.toLocaleString()}</td>
                       <td className="num py-2.5 text-right">{dead(g.s_at?.["1"]) ?? "-"}</td>
                       <td className="num py-2.5 text-right">{dead(g.s_at?.["7"]) ?? "-"}</td>
-                      <td className="num py-2.5 text-right">{days(g.median_days)}</td>
+                      <td className="num py-2.5 text-right">{medianText(g) ?? "-"}</td>
                     </tr>
                   ))}
                 </tbody>

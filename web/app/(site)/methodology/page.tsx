@@ -3,7 +3,7 @@ import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 import coxJson from "@/data/cox.json";
 import type { CoxModel } from "@/lib/cox";
 import { getAllSurvival, getMeta } from "@/lib/data";
-import { days, fmtDate, pct, usd } from "@/lib/format";
+import { fmtDate, fmtP, medianText, pct, pEq, usd } from "@/lib/format";
 
 const COVARIATES: Record<string, string> = {
   log_first_hour_volume: "log(1 + USD volume in the first hour)",
@@ -19,7 +19,6 @@ const COVARIATES: Record<string, string> = {
   weekend: "Launched on a weekend",
 };
 const covName = (n: string) => COVARIATES[n] ?? (n.startsWith("lp_") ? `Launchpad: ${n.slice(3)}` : n);
-const fmtP = (p: number) => (p < 0.001 ? p.toExponential(1) : p.toFixed(3));
 
 export const metadata = { title: "Methodology · halflife" };
 
@@ -100,7 +99,7 @@ export default function Methodology() {
                 <td className="num py-2.5 text-right text-ink-2">{o?.events?.toLocaleString() ?? 0}</td>
                 <td className="num py-2.5 text-right">{ok && o.s_at?.["1"] != null ? pct(1 - o.s_at["1"]!) : "-"}</td>
                 <td className="num py-2.5 text-right">{ok && o.s_at?.["7"] != null ? pct(1 - o.s_at["7"]!) : "-"}</td>
-                <td className="num py-2.5 text-right">{ok ? days(o.median_days ?? null) : "-"}</td>
+                <td className="num py-2.5 text-right">{ok ? (medianText(o) ?? "-") : "-"}</td>
               </tr>
             );
           })}
@@ -111,8 +110,8 @@ export default function Methodology() {
         {lr?.available ? (
           <>
             <p>
-              Multivariate log-rank across {lr.groups.length} launchpads: χ² = {lr.statistic.toFixed(1)}, df = {lr.df}, p = {fmtP(lr.p)}. Pairwise tests compare each
-              launchpad with the largest, {lr.reference}. Tests are weighted for sampling.
+              Multivariate log-rank across {lr.groups.length} launchpads: χ² = {lr.statistic.toFixed(1)}, df = {lr.df}, {pEq(lr.p)}. Pairwise tests compare each
+              launchpad with the largest, {lr.reference}. Tests use real token counts, not sampling weights: each launchpad is sampled at one fixed rate, so its sample is already representative and weights would only inflate the evidence.
             </p>
             <Table head={["Launchpad", `vs ${lr.reference}`, "χ²", "p"]}>
               {lr.pairwise.map((x) => {

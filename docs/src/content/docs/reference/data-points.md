@@ -9,9 +9,9 @@ A dictionary of every value on screen. **Source** says where it comes from. **Bl
 
 | Data point | Where | Meaning | Source | Blank when |
 |---|---|---|---|---|
-| **Survival at day N** | Curve, tooltips | Share of tokens still alive N days after launch. | Kaplan-Meier on the followed sample, weighted for sampling | Day N is beyond the longest follow-up, or no deaths yet |
+| **Survival at day N** | Curve, tooltips | Share of tokens still alive N days after launch. | Kaplan-Meier on the followed sample, weighted for sampling | Day N is beyond the longest follow-up, no deaths yet, or fewer than 30 tokens are still at risk on day N |
 | **Dead by day N** | Tiles, tables, lookup | 1 − survival at day N. N is 1, 7, 14 or 30. | Same | Same |
-| **Median lifespan** | Tiles, tables | Day the survival curve first reaches 50% or less. | Same | No deaths yet; *not reached* if under half have died |
+| **Median lifespan** | Tiles, tables | Day the survival curve first reaches 50% or less. | Same | No reliable curve yet (shown as **-**); *not reached* if the measured curve stays above 50% |
 | **95% band** | Single-curve charts | Range that very likely contains the true survival. | Kaplan-Meier confidence interval | Hidden when several lines are shown |
 | **Daily hazard** | Hazard chart | Deaths on day N ÷ tokens alive at the start of day N, weighted. | Followed sample | Fewer than 30 tokens at risk that day |
 | **At risk (n)** | Tooltips | Followed tokens still alive and followed at the start of that day (real count). | Followed sample | Not applicable |

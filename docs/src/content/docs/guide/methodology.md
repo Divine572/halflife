@@ -36,7 +36,7 @@ A test of whether launchpads' survival curves really differ, or only differ by c
 - **Multivariate test**: all launchpads at once, with its χ² statistic, degrees of freedom and p-value.
 - **Pairwise table**: each launchpad against the largest one. *Different (p < 0.05)* means the gap is unlikely to be chance. *No clear difference* means it could be.
 
-Tests are weighted for sampling and need at least 10 confirmed deaths. Before that, the section says *Not yet available* with the reason.
+Tests use real token counts, not sampling weights: each launchpad is sampled at one fixed rate, so its sample already represents it, and counting a sampled token as 10 or 50 tokens would overstate the evidence. Tests need at least 10 confirmed deaths. Before that, the section says *Not yet available* with the reason.
 
 ### Token lookup: Cox proportional hazards model
 How the personalised lookup estimate is built. Once the model is trained:

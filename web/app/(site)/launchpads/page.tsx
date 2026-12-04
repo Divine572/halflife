@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Attribution } from "@/components/ChartFrame";
 import { getCensus, getMeta, getSurvival } from "@/lib/data";
-import { days, pct } from "@/lib/format";
+import { medianText, pct } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
 import { LaunchpadLogo } from "@/components/LaunchpadLogo";
 
@@ -47,7 +47,7 @@ export default function LaunchpadsPage() {
                   <td className="num px-5 py-3 text-right text-ink-2">{r.census ? pct(r.census.share, r.census.share < 0.01 ? 1 : 0) : "-"}</td>
                   <td className="num px-5 py-3 text-right">{s?.s_at?.["1"] != null ? pct(1 - s.s_at["1"]!) : <span className="text-ink-3">-</span>}</td>
                   <td className="num px-5 py-3 text-right">{s?.s_at?.["7"] != null ? pct(1 - s.s_at["7"]!) : <span className="text-ink-3">-</span>}</td>
-                  <td className="num px-5 py-3 text-right">{s ? days(s.median_days ?? null) : <span className="text-ink-3">-</span>}</td>
+                  <td className="num px-5 py-3 text-right">{medianText(s) ?? <span className="text-ink-3">-</span>}</td>
                   <td className="num px-5 py-3 text-right text-ink-3">{r.survival?.n?.toLocaleString() ?? 0}</td>
                 </tr>
               );
@@ -56,7 +56,7 @@ export default function LaunchpadsPage() {
         </table>
       </div>
       <p className="flex justify-between text-xs text-ink-3">
-        <span>&quot;-&quot; = not yet observable or fewer than {meta?.definitions.min_group_n ?? 30} followed tokens. Survival columns use the {meta ? `$${meta.definitions.death_volume_usd.toLocaleString()}` : "default"} death threshold.</span>
+        <span>&quot;-&quot; = not yet observable: fewer than {meta?.definitions.min_group_n ?? 30} followed tokens, or too few old enough to measure. Survival columns use the {meta ? `$${meta.definitions.death_volume_usd.toLocaleString()}` : "default"} death threshold.</span>
         <Attribution />
       </p>
     </div>

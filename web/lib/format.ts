@@ -25,6 +25,19 @@ export function days(x: number | null | undefined): string {
   return x === 1 ? "1 day" : `${x} days`;
 }
 
+/** Median for display. "not reached" only when day 1 was measured and the curve stayed above
+ *  one half; null (shown as "-") when there is no reliable curve yet to judge from. */
+export function medianText(g: { median_days?: number | null; s_at?: Record<string, number | null> | null } | null | undefined): string | null {
+  if (!g) return null;
+  if (g.median_days != null) return days(g.median_days);
+  return g.s_at?.["1"] != null ? "not reached" : null;
+}
+
+/** p-values: tiny ones as "< 0.0001", never a rounded-to-zero "0.0e+0". */
+export const fmtP = (p: number) => (p < 0.0001 ? "< 0.0001" : p < 0.001 ? p.toFixed(4) : p.toFixed(3));
+/** "p = 0.012" or "p < 0.0001", for running text. */
+export const pEq = (p: number) => (p < 0.0001 ? "p < 0.0001" : `p = ${fmtP(p)}`);
+
 export function usd(x: number): string {
   return `$${x.toLocaleString("en-US")}`;
 }

@@ -121,13 +121,19 @@ def daily_hazard(df: pd.DataFrame) -> list[dict]:
 
 
 def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
-    # lifelines indexes weights positionally: a filtered frame must get a fresh index.
+    """Log-rank tests on real token counts, deliberately unweighted.
+
+    lifelines treats weights as frequency weights: a pump.fun token sampled at 2% would count as
+    50 tokens and inflate every test statistic. The sampling rate is fixed per launchpad, so each
+    group is a simple random sample of its launchpad and the unweighted test is already unbiased
+    for comparing launchpads, with the right precision.
+    """
     groups = df.groupby(group_col).filter(lambda g: len(g) >= MIN_GROUP_N).reset_index(drop=True)
     if groups[group_col].nunique() < 2:
         return {"available": False, "reason": "fewer than two groups with enough tokens"}
     if groups["event"].sum() < MIN_LOGRANK_EVENTS:
         return {"available": False, "reason": f"needs at least {MIN_LOGRANK_EVENTS} confirmed deaths"}
-    mv = multivariate_logrank_test(groups["duration"], groups[group_col], groups["event"], weights=groups["weight"])
+    mv = multivariate_logrank_test(groups["duration"], groups[group_col], groups["event"])
     names = sorted(groups[group_col].unique())
     ref = groups[group_col].value_counts().idxmax()
     pairwise = []
@@ -136,7 +142,7 @@ def logrank(df: pd.DataFrame, group_col: str = "launchpad") -> dict:
             continue
         a = groups[groups[group_col] == ref].reset_index(drop=True)
         b = groups[groups[group_col] == g].reset_index(drop=True)
-        r = logrank_test(a["duration"], b["duration"], a["event"], b["event"], weights_A=a["weight"], weights_B=b["weight"])
+        r = logrank_test(a["duration"], b["duration"], a["event"], b["event"])
         pairwise.append({"a": ref, "b": g, "statistic": _clean(r.test_statistic), "p": _clean(r.p_value)})
     return {"available": True, "groups": names, "statistic": _clean(mv.test_statistic),
             "df": int(mv.degrees_of_freedom), "p": _clean(mv.p_value), "reference": ref, "pairwise": pairwise}

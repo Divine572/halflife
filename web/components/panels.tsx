@@ -8,7 +8,7 @@ export { fmtDay };
 import { ChartFrame, LockedState } from "./ChartFrame";
 import { LaunchpadLogo } from "./LaunchpadLogo";
 import { BirthsChart, LaunchpadLeaderboard } from "./census";
-import { HazardChart, Legend, SurvivalChart, type Series } from "./charts";
+import { HazardChart, lastDay, Legend, SurvivalChart, type Series } from "./charts";
 
 const WEEK_COLORS = ["#338ced", "#e76624", "#00a888", "#d28e05", "#e24d8b", "#0aac23", "#9887ef", "#eb6263"];
 
@@ -50,11 +50,14 @@ export function SurvivalPanel({
       {groups.length > 0 && (
         <div className="mt-4 flex flex-wrap gap-2">
           {groups.map((g) => {
-            const off = hidden.has(g.label);
+            const pending = lastDay(g) <= 0;
+            const off = pending || hidden.has(g.label);
             return (
               <button
                 key={g.label}
                 aria-pressed={!off}
+                disabled={pending}
+                title={pending ? "Too few tokens are old enough yet for a reliable curve" : undefined}
                 onClick={() =>
                   setHidden((h) => {
                     const n = new Set(h);
@@ -63,14 +66,14 @@ export function SurvivalPanel({
                     return n;
                   })
                 }
-                className={`flex items-center gap-2 rounded-full border px-3 py-1 text-xs transition-colors ${off ? "border-line text-ink-3" : "border-line-strong bg-white/[0.03] text-ink"}`}
+                className={`flex items-center gap-2 rounded-full border px-3 py-1 text-xs transition-colors disabled:cursor-default ${off ? "border-line text-ink-3" : "border-line-strong bg-white/[0.03] text-ink"}`}
               >
                 <span className="h-2 w-2 rounded-full" style={{ background: off ? "#2a2f35" : colorFor(g.label) }} />
                 <span className={off ? "opacity-40 grayscale" : ""}>
                   <LaunchpadLogo label={g.label} size={16} />
                 </span>
                 {g.label}
-                <span className="num text-ink-3">{g.n.toLocaleString()}</span>
+                <span className="num text-ink-3">{pending ? "too few yet" : g.n.toLocaleString()}</span>
               </button>
             );
           })}
@@ -83,7 +86,7 @@ export function SurvivalPanel({
 export function HazardPanel({ group, embed, minN = 30 }: { group: GroupSummary; embed?: string; minN?: number }) {
   return (
     <ChartFrame eyebrow="Daily hazard" takeaway={hazardTakeaway(group)} note="Share of tokens alive at the start of a day that die that day" embed={embed}>
-      {group.hazard?.length ? (
+      {group.hazard?.some((p) => p.t >= 1) ? (
         <HazardChart group={group} color={group.label === "All tokens" ? "#338ced" : colorFor(group.label)} />
       ) : (
         <LockedState title="Not enough tokens at risk yet">Hazard needs at least {minN} tokens at risk per day.</LockedState>

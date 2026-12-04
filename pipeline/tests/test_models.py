@@ -93,3 +93,16 @@ def test_median_from_reliable_part_of_curve():
     s = km_summary(pd.DataFrame(rows, columns=["duration", "event"]).assign(weight=1.0), "g")
     assert s["s_at"]["1"] == pytest.approx(1 / 3, abs=1e-6)
     assert s["median_days"] == 1
+
+
+def test_logrank_ignores_sampling_weights():
+    """Sampling weights must not act as frequency weights: scaling them must not change the test."""
+    import numpy as np
+    rng = np.random.default_rng(2)
+    rows = [{"launchpad": lp, "duration": int(rng.exponential(sc)) + 1, "event": int(rng.random() < 0.8), "weight": 1.0}
+            for lp, n, sc in [("pump.fun", 120, 1.0), ("Meteora DBC", 60, 1.6)] for _ in range(n)]
+    df = pd.DataFrame(rows)
+    base = logrank(df)
+    heavy = logrank(df.assign(weight=np.where(df["launchpad"] == "pump.fun", 50.0, 10.0)))
+    assert heavy["statistic"] == pytest.approx(base["statistic"])
+    assert heavy["pairwise"][0]["p"] == pytest.approx(base["pairwise"][0]["p"])
