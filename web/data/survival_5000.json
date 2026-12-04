@@ -495,7 +495,7 @@
    "pump.fun",
    "stonk.fun"
   ],
-  "statistic": 2480.562054,
+  "statistic": 122.695974,
   "df": 9,
   "p": 0.0,
   "reference": "pump.fun",
@@ -503,55 +503,55 @@
    {
     "a": "pump.fun",
     "b": "Bags",
-    "statistic": 0.566315,
-    "p": 0.451727
+    "statistic": 0.056539,
+    "p": 0.812052
    },
    {
     "a": "pump.fun",
     "b": "LaunchLab",
-    "statistic": 5.863345,
-    "p": 0.015459
+    "statistic": 0.527261,
+    "p": 0.467761
    },
    {
     "a": "pump.fun",
     "b": "Meteora",
-    "statistic": 80.677616,
-    "p": 0.0
+    "statistic": 5.731833,
+    "p": 0.01666
    },
    {
     "a": "pump.fun",
     "b": "Meteora DBC",
-    "statistic": 6.160451,
-    "p": 0.013064
+    "statistic": 0.506313,
+    "p": 0.476739
    },
    {
     "a": "pump.fun",
     "b": "Other",
-    "statistic": 127.344997,
-    "p": 0.0
+    "statistic": 11.456933,
+    "p": 0.000712
    },
    {
     "a": "pump.fun",
     "b": "PumpSwap",
-    "statistic": 262.59224,
-    "p": 0.0
+    "statistic": 15.140182,
+    "p": 0.0001
    },
    {
     "a": "pump.fun",
     "b": "Raydium",
-    "statistic": 1936.290213,
+    "statistic": 116.99769,
     "p": 0.0
    },
    {
     "a": "pump.fun",
     "b": "letsbonk.fun",
-    "statistic": 0.339791,
-    "p": 0.55995
+    "statistic": 0.033925,
+    "p": 0.853867
    },
    {
     "a": "pump.fun",
     "b": "stonk.fun",
-    "statistic": 1010.316055,
+    "statistic": 71.882421,
     "p": 0.0
    }
   ]
