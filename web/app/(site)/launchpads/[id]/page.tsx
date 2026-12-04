@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { ChartFrame, LockedState } from "@/components/ChartFrame";
 import { BirthsChart } from "@/components/census";
 import { HazardPanel, SurvivalLocked, SurvivalPanel } from "@/components/panels";
-import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census } from "@/lib/data";
+import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census, type GroupSummary } from "@/lib/data";
 import { days, pct } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
 import { LaunchpadLogo } from "@/components/LaunchpadLogo";
@@ -68,14 +68,7 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
             overall={overall}
             groups={[group]}
             embed={undefined}
-            takeawayFor={() => {
-              const a = group.s_at?.["7"] ?? group.s_at?.["1"];
-              const b = overall.s_at?.["7"] ?? overall.s_at?.["1"];
-              const d = group.s_at?.["7"] != null ? 7 : 1;
-              if (a == null || b == null) return null;
-              const diff = (1 - a) - (1 - b);
-              return `${pct(1 - a)} of ${entry.label} tokens are dead by day ${d}, ${Math.abs(diff) < 0.01 ? "in line with" : `${pct(Math.abs(diff))} ${diff > 0 ? "more" : "fewer"} than`} all launches.`;
-            }}
+            takeaway={vsAllTakeaway(group, overall, entry.label)}
           />
           <div className="grid gap-6 lg:grid-cols-2">
             <HazardPanel group={group} minN={meta?.definitions.min_group_n} />
@@ -133,4 +126,13 @@ function hourlyTakeaway(c: Census | null, label: string): string | null {
   const lowIdx = v.indexOf(Math.min(...v));
   const hr = (i: number) => c!.hours[i].t.slice(11, 16);
   return `Busiest at ${hr(peakIdx)} UTC with ${v[peakIdx].toLocaleString()} launches, quietest at ${hr(lowIdx)} UTC with ${v[lowIdx].toLocaleString()}.`;
+}
+
+function vsAllTakeaway(group: GroupSummary, overall: GroupSummary, label: string): string | null {
+  const a = group.s_at?.["7"] ?? group.s_at?.["1"];
+  const b = overall.s_at?.["7"] ?? overall.s_at?.["1"];
+  const d = group.s_at?.["7"] != null ? 7 : 1;
+  if (a == null || b == null) return null;
+  const diff = 1 - a - (1 - b);
+  return `${pct(1 - a)} of ${label} tokens are dead by day ${d}, ${Math.abs(diff) < 0.01 ? "in line with" : `${pct(Math.abs(diff))} ${diff > 0 ? "more" : "fewer"} than`} all launches.`;
 }

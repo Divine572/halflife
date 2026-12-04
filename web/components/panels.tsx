@@ -21,14 +21,15 @@ export function SurvivalPanel({
   embed,
   height = 360,
   compareLabel = "All tokens",
-  takeawayFor,
+  takeaway,
 }: {
   overall: GroupSummary;
   groups: GroupSummary[];
   embed?: string;
   height?: number;
   compareLabel?: string;
-  takeawayFor?: (g: GroupSummary) => string | null;
+  /** Plain text from a server component (functions can't cross into a client component). */
+  takeaway?: string | null;
 }) {
   const [hidden, setHidden] = useState<Set<string>>(new Set());
   const series: Series[] = useMemo(
@@ -41,7 +42,7 @@ export function SurvivalPanel({
   return (
     <ChartFrame
       eyebrow="Survival curve"
-      takeaway={(takeawayFor ?? survivalTakeaway)(overall)}
+      takeaway={takeaway !== undefined ? takeaway : survivalTakeaway(overall)}
       note={`${overall.n.toLocaleString()} sampled tokens · ${overall.events.toLocaleString()} deaths${groups.length === 0 ? " · band = 95% CI" : ""}`}
       embed={embed}
     >
