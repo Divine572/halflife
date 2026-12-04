@@ -9,11 +9,11 @@ def frame(durations, events, weight=1.0):
 
 
 def test_unweighted_km_matches_hand_calculation():
-    # 40 tokens: 20 die on day 1, 10 censored at day 2, 10 die on day 3.
-    df = frame([1] * 20 + [2] * 10 + [3] * 10, [1] * 20 + [0] * 10 + [1] * 10)
+    # 120 tokens: 60 die on day 1, 30 censored at day 2, 30 die on day 3.
+    df = frame([1] * 60 + [2] * 30 + [3] * 30, [1] * 60 + [0] * 30 + [1] * 30)
     s = km_summary(df, "x")
     assert s["s_at"]["1"] == pytest.approx(0.5)
-    # day 3: 10 at risk, 10 die -> S(3) = 0.5 * 0 = 0
+    # day 3: 30 at risk, 30 die -> S(3) = 0.5 * 0 = 0
     curve = {p["t"]: p["s"] for p in s["curve"]}
     assert curve[3] == pytest.approx(0.0)
     assert s["median_days"] == pytest.approx(1.0)
@@ -73,3 +73,23 @@ def test_no_estimates_before_first_confirmed_death():
     assert r["overall"]["insufficient"] and "s_at" not in r["overall"]
     assert all(g["insufficient"] for g in r["by_launchpad"] + r["by_week"])
     assert r["logrank"]["available"] is False
+
+
+def test_estimates_stop_when_too_few_tokens_remain_at_risk():
+    # 100 tokens, but only 5 are old enough to reach day 1, and all 5 die there. The group is
+    # big enough overall, yet "100% dead by day 1" from 5 tokens must not be reported.
+    rows = [(0, 0)] * 95 + [(1, 1)] * 5
+    s = km_summary(pd.DataFrame(rows, columns=["duration", "event"]).assign(weight=1.0), "g")
+    assert not s.get("insufficient")
+    assert s["s_at"]["1"] is None
+    assert s["median_days"] is None
+    assert [p["t"] for p in s["curve"]] == [0]
+    assert all(p["at_risk"] >= MIN_GROUP_N for p in s["curve"])
+
+
+def test_median_from_reliable_part_of_curve():
+    # 60 tokens reach day 1 and 40 of them die there: S(1) = 1/3, so the median is day 1.
+    rows = [(1, 1)] * 40 + [(2, 0)] * 20
+    s = km_summary(pd.DataFrame(rows, columns=["duration", "event"]).assign(weight=1.0), "g")
+    assert s["s_at"]["1"] == pytest.approx(1 / 3, abs=1e-6)
+    assert s["median_days"] == 1

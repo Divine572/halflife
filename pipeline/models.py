@@ -9,6 +9,9 @@ Rules that keep numbers honest:
     is None ("not yet observable"), never the last value carried forward.
   * Median survival is None when the curve has not crossed 0.5 within follow-up.
   * Groups with fewer than MIN_GROUP_N tokens are reported as insufficient, not estimated.
+  * Within a group, the curve, S(t) and the median stop at the first day with fewer than
+    MIN_GROUP_N tokens still at risk (the same rule as the daily hazard): a day-1 figure from
+    a handful of old-enough tokens is noise, however large the group is overall.
 """
 from __future__ import annotations
 
@@ -75,6 +78,8 @@ def km_summary(df: pd.DataFrame, label: str) -> dict:
     for t in sf.index:
         t_int = int(t)
         at_risk = int((df["duration"] >= t_int).sum())
+        if at_risk < MIN_GROUP_N:
+            break  # too few tokens left to estimate from here on
         curve.append({
             "t": t_int,
             "s": _clean(sf.loc[t]),
@@ -85,15 +90,16 @@ def km_summary(df: pd.DataFrame, label: str) -> dict:
         })
 
     def s_at(t: int):
-        if t > max_t or (df["duration"] >= t).sum() == 0:
+        if t > max_t or (df["duration"] >= t).sum() < MIN_GROUP_N:
             return None
         return _clean(kmf.survival_function_at_times(t).iloc[0])
 
-    med = kmf.median_survival_time_
+    # First day the (reliable part of the) curve is at or below one half, as lifelines defines it.
+    med = next((p["t"] for p in curve if p["s"] is not None and p["s"] <= 0.5), None)
     out.update({
         "max_followup_days": max_t,
         "s_at": {str(t): s_at(t) for t in REPORT_DAYS},
-        "median_days": None if med is None or math.isinf(med) else _clean(med),
+        "median_days": None if med is None else _clean(med),
         "curve": curve,
         "hazard": daily_hazard(df),
     })
