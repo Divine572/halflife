@@ -1,7 +1,290 @@
 {
- "available": false,
- "reason": "needs at least 50 observed deaths with launch covariates",
- "n": 4036,
- "events": 0,
+ "available": true,
+ "n": 5465,
+ "events": 990,
+ "max_followup_days": 3,
+ "covariates": [
+  "log_first_hour_volume",
+  "log_birthday_volume",
+  "birthday_drawdown",
+  "birthday_hours",
+  "mint_unknown",
+  "freeze_unknown",
+  "hour_sin",
+  "hour_cos",
+  "lp_PumpSwap",
+  "lp_Meteora DBC",
+  "lp_Meteora",
+  "lp_stonk.fun",
+  "lp_LaunchLab",
+  "lp_letsbonk.fun",
+  "lp_Raydium",
+  "lp_Bags",
+  "lp_Other"
+ ],
+ "coefficients": [
+  {
+   "name": "log_first_hour_volume",
+   "coef": -0.015854625526951095,
+   "hr": 0.9842703974454993,
+   "hr_lo": 0.9547133838981124,
+   "hr_hi": 1.0147424678723376,
+   "p": 0.3081139825903813
+  },
+  {
+   "name": "log_birthday_volume",
+   "coef": -0.1803733006445118,
+   "hr": 0.8349584626946294,
+   "hr_lo": 0.7864534821610512,
+   "hr_hi": 0.8864550163980508,
+   "p": 3.4837055618644695e-09
+  },
+  {
+   "name": "birthday_drawdown",
+   "coef": 0.1395152855648415,
+   "hr": 1.1497163796480188,
+   "hr_lo": 0.9289911367332889,
+   "hr_hi": 1.422885215330581,
+   "p": 0.1995807208970664
+  },
+  {
+   "name": "birthday_hours",
+   "coef": -0.027820538197825005,
+   "hr": 0.9725628890295355,
+   "hr_lo": 0.9216636238422659,
+   "hr_hi": 1.0262730877608714,
+   "p": 0.3104028175626973
+  },
+  {
+   "name": "mint_unknown",
+   "coef": -1.4116045105932236e-11,
+   "hr": 0.999999999985884,
+   "hr_lo": 0.9999999999857435,
+   "hr_hi": 0.9999999999860243,
+   "p": 0.0
+  },
+  {
+   "name": "freeze_unknown",
+   "coef": -1.4116045105932236e-11,
+   "hr": 0.999999999985884,
+   "hr_lo": 0.9999999999857435,
+   "hr_hi": 0.9999999999860243,
+   "p": 0.0
+  },
+  {
+   "name": "hour_sin",
+   "coef": 0.07635920875486638,
+   "hr": 1.0793502165782018,
+   "hr_lo": 0.909674821948385,
+   "hr_hi": 1.2806739968158791,
+   "p": 0.38153439443588444
+  },
+  {
+   "name": "hour_cos",
+   "coef": -0.19724208673472085,
+   "hr": 0.820991858015058,
+   "hr_lo": 0.6180628883656644,
+   "hr_hi": 1.0905486215316045,
+   "p": 0.17332653721886926
+  },
+  {
+   "name": "lp_PumpSwap",
+   "coef": -0.11946381117859407,
+   "hr": 0.8873961210577181,
+   "hr_lo": 0.6945517056691315,
+   "hr_hi": 1.1337843809765515,
+   "p": 0.3392763976296598
+  },
+  {
+   "name": "lp_Meteora DBC",
+   "coef": -0.030118208890560213,
+   "hr": 0.9703308250385547,
+   "hr_lo": 0.7832895946154548,
+   "hr_hi": 1.2020355134198346,
+   "p": 0.7828011008254675
+  },
+  {
+   "name": "lp_Meteora",
+   "coef": -0.01591464163299951,
+   "hr": 0.9842113271415485,
+   "hr_lo": 0.750085033338059,
+   "hr_hi": 1.2914161640619661,
+   "p": 0.9085854463992571
+  },
+  {
+   "name": "lp_stonk.fun",
+   "coef": -1.6096951198869556,
+   "hr": 0.19994856512442918,
+   "hr_lo": 0.09490713369885939,
+   "hr_hi": 0.4212478781855634,
+   "p": 2.296647481095701e-05
+  },
+  {
+   "name": "lp_LaunchLab",
+   "coef": 0.026273430594090985,
+   "hr": 1.0266216198590463,
+   "hr_lo": 0.8386617616508695,
+   "hr_hi": 1.2567068138260569,
+   "p": 0.7989959518323299
+  },
+  {
+   "name": "lp_letsbonk.fun",
+   "coef": 0.05455960949010652,
+   "hr": 1.0560754266551873,
+   "hr_lo": 0.4125544301903852,
+   "hr_hi": 2.7033894806807686,
+   "p": 0.9094225419818323
+  },
+  {
+   "name": "lp_Raydium",
+   "coef": -0.6971045465370093,
+   "hr": 0.4980252270383342,
+   "hr_lo": 0.3249302115900882,
+   "hr_hi": 0.7633304565704171,
+   "p": 0.0013768369799908291
+  },
+  {
+   "name": "lp_Bags",
+   "coef": 0.14911178519000276,
+   "hr": 1.160802742511829,
+   "hr_lo": 0.27624231482780653,
+   "hr_hi": 4.877829842480556,
+   "p": 0.8386835771337574
+  },
+  {
+   "name": "lp_Other",
+   "coef": -0.7437381240138876,
+   "hr": 0.47533373387889544,
+   "hr_lo": 0.3056425755247492,
+   "hr_hi": 0.7392365352743766,
+   "p": 0.0009635975556915668
+  }
+ ],
+ "norm_mean": {
+  "log_first_hour_volume": 7.125005625056768,
+  "log_birthday_volume": 0.5533916376440133,
+  "birthday_drawdown": 0.39906637063751954,
+  "birthday_hours": 10.535952729490699,
+  "mint_unknown": 0.7924977127172919,
+  "freeze_unknown": 0.7924977127172919,
+  "hour_sin": -0.18176329904613825,
+  "hour_cos": 0.02171346425627503,
+  "lp_PumpSwap": 0.12680695333943276,
+  "lp_Meteora DBC": 0.10155535224153706,
+  "lp_Meteora": 0.07063129002744739,
+  "lp_stonk.fun": 0.06294602012808784,
+  "lp_LaunchLab": 0.030741079597438242,
+  "lp_letsbonk.fun": 0.0252516010978957,
+  "lp_Raydium": 0.00860018298261665,
+  "lp_Bags": 0.008417200365965233,
+  "lp_Other": 0.011893870082342177
+ },
+ "strata": null,
+ "launchpad_levels": [
+  "pump.fun",
+  "PumpSwap",
+  "Meteora DBC",
+  "Meteora",
+  "stonk.fun",
+  "LaunchLab",
+  "letsbonk.fun",
+  "Raydium",
+  "Bags",
+  "Other"
+ ],
+ "baseline": {
+  "all": [
+   {
+    "t": 1,
+    "s0": 0.4904759540595243
+   },
+   {
+    "t": 7,
+    "s0": null
+   },
+   {
+    "t": 14,
+    "s0": null
+   },
+   {
+    "t": 30,
+    "s0": null
+   }
+  ]
+ },
+ "c_index_train": 0.9305514157973175,
+ "holdout": null,
+ "ph_test": [
+  {
+   "covariate": "birthday_drawdown",
+   "p": 0.9764050586289676
+  },
+  {
+   "covariate": "birthday_hours",
+   "p": 0.9252062925932097
+  },
+  {
+   "covariate": "freeze_unknown",
+   "p": 0.9737496180978086
+  },
+  {
+   "covariate": "hour_cos",
+   "p": 0.8947619309142366
+  },
+  {
+   "covariate": "hour_sin",
+   "p": 0.8938586670361078
+  },
+  {
+   "covariate": "log_birthday_volume",
+   "p": 0.9873224032251796
+  },
+  {
+   "covariate": "log_first_hour_volume",
+   "p": 0.9803948219037903
+  },
+  {
+   "covariate": "lp_Bags",
+   "p": 0.9673909364849582
+  },
+  {
+   "covariate": "lp_LaunchLab",
+   "p": 0.9084057246333136
+  },
+  {
+   "covariate": "lp_Meteora",
+   "p": 0.9136594775255839
+  },
+  {
+   "covariate": "lp_Meteora DBC",
+   "p": 0.9675194546795925
+  },
+  {
+   "covariate": "lp_Other",
+   "p": 0.9339028564324826
+  },
+  {
+   "covariate": "lp_PumpSwap",
+   "p": 0.8380565653959136
+  },
+  {
+   "covariate": "lp_Raydium",
+   "p": 0.8342807959570273
+  },
+  {
+   "covariate": "lp_letsbonk.fun",
+   "p": 0.9618455898801023
+  },
+  {
+   "covariate": "lp_stonk.fun",
+   "p": 0.868634512435531
+  },
+  {
+   "covariate": "mint_unknown",
+   "p": 0.9737496180978081
+  }
+ ],
+ "ph_alpha": 0.01,
+ "stratified_because_ph_failed": false,
  "death_volume_usd": 1000.0
 }

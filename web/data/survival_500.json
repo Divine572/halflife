@@ -1,103 +1,717 @@
 {
  "death_volume_usd": 500,
- "n": 4036,
+ "n": 5465,
  "overall": {
   "label": "All tokens",
-  "n": 4036,
-  "events": 0,
-  "insufficient": true,
-  "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  "n": 5465,
+  "events": 982,
+  "max_followup_days": 3,
+  "s_at": {
+   "1": 0.061303,
+   "7": null,
+   "14": null,
+   "30": null
+  },
+  "median_days": 1.0,
+  "curve": [
+   {
+    "t": 0,
+    "s": 1.0,
+    "lo": 1.0,
+    "hi": 1.0,
+    "at_risk": 5465,
+    "deaths": 0
+   },
+   {
+    "t": 1,
+    "s": 0.061303,
+    "lo": 0.058875,
+    "hi": 0.063794,
+    "at_risk": 1094,
+    "deaths": 982
+   },
+   {
+    "t": 2,
+    "s": 0.061303,
+    "lo": 0.058875,
+    "hi": 0.063794,
+    "at_risk": 27,
+    "deaths": 0
+   },
+   {
+    "t": 3,
+    "s": 0.061303,
+    "lo": 0.058875,
+    "hi": 0.063794,
+    "at_risk": 7,
+    "deaths": 0
+   }
+  ],
+  "hazard": [
+   {
+    "t": 0,
+    "h": 0.0,
+    "at_risk": 5465,
+    "deaths": 0
+   },
+   {
+    "t": 1,
+    "h": 0.938697,
+    "at_risk": 1094,
+    "deaths": 982
+   }
+  ]
  },
  "by_launchpad": [
   {
    "label": "pump.fun",
-   "n": 2236,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 3023,
+   "events": 612,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.04375,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 3023,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.04375,
+     "lo": 0.041548,
+     "hi": 0.04603,
+     "at_risk": 640,
+     "deaths": 612
+    },
+    {
+     "t": 2,
+     "s": 0.04375,
+     "lo": 0.041548,
+     "hi": 0.04603,
+     "at_risk": 7,
+     "deaths": 0
+    },
+    {
+     "t": 3,
+     "s": 0.04375,
+     "lo": 0.041548,
+     "hi": 0.04603,
+     "at_risk": 2,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 3023,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.95625,
+     "at_risk": 640,
+     "deaths": 612
+    }
+   ]
   },
   {
    "label": "PumpSwap",
-   "n": 491,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 693,
+   "events": 115,
+   "max_followup_days": 2,
+   "s_at": {
+    "1": 0.087302,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 693,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.087302,
+     "lo": 0.07254,
+     "hi": 0.103702,
+     "at_risk": 126,
+     "deaths": 115
+    },
+    {
+     "t": 2,
+     "s": 0.087302,
+     "lo": 0.07254,
+     "hi": 0.103702,
+     "at_risk": 2,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 693,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.912698,
+     "at_risk": 126,
+     "deaths": 115
+    }
+   ]
   },
   {
    "label": "Meteora DBC",
-   "n": 410,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 555,
+   "events": 97,
+   "max_followup_days": 1,
+   "s_at": {
+    "1": 0.058252,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 555,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.058252,
+     "lo": 0.045075,
+     "hi": 0.073702,
+     "at_risk": 103,
+     "deaths": 97
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 555,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.941748,
+     "at_risk": 103,
+     "deaths": 97
+    }
+   ]
   },
   {
    "label": "Meteora",
-   "n": 312,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 386,
+   "events": 85,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.055556,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 386,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.055556,
+     "lo": 0.041891,
+     "hi": 0.07185,
+     "at_risk": 90,
+     "deaths": 85
+    },
+    {
+     "t": 3,
+     "s": 0.055556,
+     "lo": 0.041891,
+     "hi": 0.07185,
+     "at_risk": 1,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 386,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.944444,
+     "at_risk": 90,
+     "deaths": 85
+    }
+   ]
   },
   {
    "label": "stonk.fun",
-   "n": 209,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 344,
+   "events": 6,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.884615,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": null,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 344,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.884615,
+     "lo": 0.853912,
+     "hi": 0.90921,
+     "at_risk": 52,
+     "deaths": 6
+    },
+    {
+     "t": 2,
+     "s": 0.884615,
+     "lo": 0.853912,
+     "hi": 0.90921,
+     "at_risk": 12,
+     "deaths": 0
+    },
+    {
+     "t": 3,
+     "s": 0.884615,
+     "lo": 0.853912,
+     "hi": 0.90921,
+     "at_risk": 1,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 344,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.115385,
+     "at_risk": 52,
+     "deaths": 6
+    }
+   ]
   },
   {
    "label": "LaunchLab",
-   "n": 138,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 168,
+   "events": 40,
+   "max_followup_days": 2,
+   "s_at": {
+    "1": 0.090909,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 168,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.090909,
+     "lo": 0.066381,
+     "hi": 0.120044,
+     "at_risk": 44,
+     "deaths": 40
+    },
+    {
+     "t": 2,
+     "s": 0.090909,
+     "lo": 0.066381,
+     "hi": 0.120044,
+     "at_risk": 1,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 168,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.909091,
+     "at_risk": 44,
+     "deaths": 40
+    }
+   ]
   },
   {
    "label": "letsbonk.fun",
-   "n": 124,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 138,
+   "events": 3,
+   "max_followup_days": 1,
+   "s_at": {
+    "1": 0.0,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 138,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "at_risk": 3,
+     "deaths": 3
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 138,
+     "deaths": 0
+    }
+   ]
   },
   {
    "label": "Raydium",
-   "n": 41,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
-  },
-  {
-   "label": "Other",
-   "n": 32,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 47,
+   "events": 11,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.421053,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 47,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.421053,
+     "lo": 0.350328,
+     "hi": 0.490001,
+     "at_risk": 19,
+     "deaths": 11
+    },
+    {
+     "t": 2,
+     "s": 0.421053,
+     "lo": 0.350328,
+     "hi": 0.490001,
+     "at_risk": 3,
+     "deaths": 0
+    },
+    {
+     "t": 3,
+     "s": 0.421053,
+     "lo": 0.350328,
+     "hi": 0.490001,
+     "at_risk": 2,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 47,
+     "deaths": 0
+    }
+   ]
   },
   {
    "label": "Bags",
-   "n": 26,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 46,
+   "events": 5,
+   "max_followup_days": 1,
+   "s_at": {
+    "1": 0.0,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 46,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.0,
+     "lo": 0.0,
+     "hi": 0.0,
+     "at_risk": 5,
+     "deaths": 5
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 46,
+     "deaths": 0
+    }
+   ]
+  },
+  {
+   "label": "Other",
+   "n": 42,
+   "events": 5,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.166667,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 42,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.166667,
+     "lo": 0.085685,
+     "hi": 0.270741,
+     "at_risk": 6,
+     "deaths": 5
+    },
+    {
+     "t": 3,
+     "s": 0.166667,
+     "lo": 0.085685,
+     "hi": 0.270741,
+     "at_risk": 1,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 42,
+     "deaths": 0
+    }
+   ]
   },
   {
    "label": "Orca",
-   "n": 17,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 23,
+   "events": 3,
+   "insufficient": true
   }
  ],
  "by_week": [
   {
    "label": "2026-11-30",
-   "n": 4036,
-   "events": 0,
-   "insufficient": true,
-   "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+   "n": 5465,
+   "events": 982,
+   "max_followup_days": 3,
+   "s_at": {
+    "1": 0.061303,
+    "7": null,
+    "14": null,
+    "30": null
+   },
+   "median_days": 1.0,
+   "curve": [
+    {
+     "t": 0,
+     "s": 1.0,
+     "lo": 1.0,
+     "hi": 1.0,
+     "at_risk": 5465,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.061303,
+     "lo": 0.058875,
+     "hi": 0.063794,
+     "at_risk": 1094,
+     "deaths": 982
+    },
+    {
+     "t": 2,
+     "s": 0.061303,
+     "lo": 0.058875,
+     "hi": 0.063794,
+     "at_risk": 27,
+     "deaths": 0
+    },
+    {
+     "t": 3,
+     "s": 0.061303,
+     "lo": 0.058875,
+     "hi": 0.063794,
+     "at_risk": 7,
+     "deaths": 0
+    }
+   ],
+   "hazard": [
+    {
+     "t": 0,
+     "h": 0.0,
+     "at_risk": 5465,
+     "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.938697,
+     "at_risk": 1094,
+     "deaths": 982
+    }
+   ]
   }
  ],
  "logrank": {
-  "available": false,
-  "reason": "no confirmed deaths yet: a death needs 3 full days of low volume after launch day"
+  "available": true,
+  "groups": [
+   "Bags",
+   "LaunchLab",
+   "Meteora",
+   "Meteora DBC",
+   "Other",
+   "PumpSwap",
+   "Raydium",
+   "letsbonk.fun",
+   "pump.fun",
+   "stonk.fun"
+  ],
+  "statistic": 6837.711132,
+  "df": 9,
+  "p": 0.0,
+  "reference": "pump.fun",
+  "pairwise": [
+   {
+    "a": "pump.fun",
+    "b": "Bags",
+    "statistic": 2.287347,
+    "p": 0.130433
+   },
+   {
+    "a": "pump.fun",
+    "b": "LaunchLab",
+    "statistic": 22.754997,
+    "p": 2e-06
+   },
+   {
+    "a": "pump.fun",
+    "b": "Meteora",
+    "statistic": 2.895739,
+    "p": 0.088814
+   },
+   {
+    "a": "pump.fun",
+    "b": "Meteora DBC",
+    "statistic": 4.967485,
+    "p": 0.025828
+   },
+   {
+    "a": "pump.fun",
+    "b": "Other",
+    "statistic": 21.519053,
+    "p": 4e-06
+   },
+   {
+    "a": "pump.fun",
+    "b": "PumpSwap",
+    "statistic": 53.053863,
+    "p": 0.0
+   },
+   {
+    "a": "pump.fun",
+    "b": "Raydium",
+    "statistic": 612.984088,
+    "p": 0.0
+   },
+   {
+    "a": "pump.fun",
+    "b": "letsbonk.fun",
+    "statistic": 1.372447,
+    "p": 0.241392
+   },
+   {
+    "a": "pump.fun",
+    "b": "stonk.fun",
+    "statistic": 6709.00875,
+    "p": 0.0
+   }
+  ]
  }
 }
