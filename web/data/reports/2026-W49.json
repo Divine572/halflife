@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 229445,
-  "hours_covered": 130.6,
+  "tokens": 231473,
+  "hours_covered": 131.7,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 213068,
-    "share": 0.9286234173767134
+    "tokens": 214981,
+    "share": 0.9287519494714286
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 7841,
-    "share": 0.03417376713373575
+    "tokens": 7907,
+    "share": 0.034159491603772366
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 4252,
-    "share": 0.01853167425744732
+    "tokens": 4274,
+    "share": 0.018464356534023407
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 2198,
-    "share": 0.009579637821700189
+    "tokens": 2221,
+    "share": 0.009595071563422083
    },
    {
     "launchpad": "letsbonk.fun",
     "tokens": 1443,
-    "share": 0.0062890888884046285
+    "share": 0.006233988413335465
    },
    {
     "launchpad": "Bags",
-    "tokens": 643,
-    "share": 0.002802414521998736
+    "tokens": 647,
+    "share": 0.0027951424140180495
    }
   ],
   "peak_hour": {
@@ -198,5 +198,5 @@
   }
  ],
  "changes": [],
- "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **229,445** tokens launched on Solana launchpads (131 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 6,810 tokens, 2,414 confirmed deaths, up to 4 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 56 | n/a | n/a |\n| LaunchLab | 210 | 99% | n/a |\n| Meteora | 449 | 98% | n/a |\n| Meteora DBC | 723 | 98% | n/a |\n| Other | 51 | n/a | n/a |\n| PumpSwap | 858 | 95% | n/a |\n| Raydium | 65 | 67% | n/a |\n| letsbonk.fun | 145 | n/a | n/a |\n| pump.fun | 3,828 | 98% | n/a |\n| stonk.fun | 397 | 88% | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **231,473** tokens launched on Solana launchpads (132 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 6,810 tokens, 2,414 confirmed deaths, up to 4 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 56 | n/a | n/a |\n| LaunchLab | 210 | 99% | n/a |\n| Meteora | 449 | 98% | n/a |\n| Meteora DBC | 723 | 98% | n/a |\n| Other | 51 | n/a | n/a |\n| PumpSwap | 858 | 95% | n/a |\n| Raydium | 65 | 67% | n/a |\n| letsbonk.fun | 145 | n/a | n/a |\n| pump.fun | 3,828 | 98% | n/a |\n| stonk.fun | 397 | 88% | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
