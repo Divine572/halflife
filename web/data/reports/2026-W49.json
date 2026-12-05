@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 199898,
-  "hours_covered": 110.7,
+  "tokens": 202303,
+  "hours_covered": 111.9,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 185146,
-    "share": 0.9262023632052346
+    "tokens": 187404,
+    "share": 0.9263530446903901
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 6846,
-    "share": 0.03424746620776596
+    "tokens": 6891,
+    "share": 0.03406276723528569
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 3997,
-    "share": 0.01999519755075088
+    "tokens": 4071,
+    "share": 0.02012328042589581
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 1974,
-    "share": 0.009875036268496933
+    "tokens": 1997,
+    "share": 0.00987133161643673
    },
    {
     "launchpad": "letsbonk.fun",
-    "tokens": 1385,
-    "share": 0.006928533552111577
+    "tokens": 1390,
+    "share": 0.0068708817961177044
    },
    {
     "launchpad": "Bags",
     "tokens": 550,
-    "share": 0.0027514032156399763
+    "share": 0.0027186942358739118
    }
   ],
   "peak_hour": {
@@ -45,23 +45,23 @@
   }
  },
  "mortality": {
-  "n": 5465,
-  "events": 990,
+  "n": 6808,
+  "events": 2414,
   "insufficient": null,
   "s_at": {
-   "1": 0.037078,
+   "1": 0.021028,
    "7": null,
    "14": null,
    "30": null
   },
   "median_days": 1.0,
-  "max_followup_days": 3
+  "max_followup_days": 4
  },
  "by_launchpad": [
   {
    "label": "Bags",
-   "n": 46,
-   "events": 5,
+   "n": 56,
+   "events": 15,
    "insufficient": null,
    "s_at": {
     "1": null,
@@ -73,11 +73,11 @@
   },
   {
    "label": "LaunchLab",
-   "n": 168,
-   "events": 41,
+   "n": 210,
+   "events": 98,
    "insufficient": null,
    "s_at": {
-    "1": 0.02381,
+    "1": 0.010101,
     "7": null,
     "14": null,
     "30": null
@@ -86,11 +86,11 @@
   },
   {
    "label": "Meteora",
-   "n": 386,
-   "events": 86,
+   "n": 449,
+   "events": 196,
    "insufficient": null,
    "s_at": {
-    "1": 0.044444,
+    "1": 0.02,
     "7": null,
     "14": null,
     "30": null
@@ -99,11 +99,11 @@
   },
   {
    "label": "Meteora DBC",
-   "n": 555,
-   "events": 98,
+   "n": 721,
+   "events": 257,
    "insufficient": null,
    "s_at": {
-    "1": 0.039216,
+    "1": 0.019231,
     "7": null,
     "14": null,
     "30": null
@@ -112,16 +112,16 @@
   },
   {
    "label": "Orca",
-   "n": 23,
-   "events": 3,
+   "n": 28,
+   "events": 8,
    "insufficient": true,
    "s_at": null,
    "median_days": null
   },
   {
    "label": "Other",
-   "n": 42,
-   "events": 5,
+   "n": 51,
+   "events": 16,
    "insufficient": null,
    "s_at": {
     "1": null,
@@ -133,11 +133,11 @@
   },
   {
    "label": "PumpSwap",
-   "n": 693,
-   "events": 115,
+   "n": 858,
+   "events": 281,
    "insufficient": null,
    "s_at": {
-    "1": 0.087302,
+    "1": 0.054054,
     "7": null,
     "14": null,
     "30": null
@@ -146,21 +146,21 @@
   },
   {
    "label": "Raydium",
-   "n": 47,
-   "events": 11,
+   "n": 65,
+   "events": 22,
    "insufficient": null,
    "s_at": {
-    "1": null,
+    "1": 0.333333,
     "7": null,
     "14": null,
     "30": null
    },
-   "median_days": null
+   "median_days": 1.0
   },
   {
    "label": "letsbonk.fun",
-   "n": 138,
-   "events": 3,
+   "n": 145,
+   "events": 7,
    "insufficient": null,
    "s_at": {
     "1": null,
@@ -172,11 +172,11 @@
   },
   {
    "label": "pump.fun",
-   "n": 3023,
-   "events": 616,
+   "n": 3828,
+   "events": 1415,
    "insufficient": null,
    "s_at": {
-    "1": 0.028391,
+    "1": 0.016028,
     "7": null,
     "14": null,
     "30": null
@@ -185,18 +185,18 @@
   },
   {
    "label": "stonk.fun",
-   "n": 344,
-   "events": 7,
+   "n": 397,
+   "events": 99,
    "insufficient": null,
    "s_at": {
-    "1": null,
+    "1": 0.125,
     "7": null,
     "14": null,
     "30": null
    },
-   "median_days": null
+   "median_days": 1.0
   }
  ],
  "changes": [],
- "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **199,898** tokens launched on Solana launchpads (111 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 5,465 tokens, 990 confirmed deaths, up to 3 days of follow-up.\n- Dead by day 1: **96%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 46 | n/a | n/a |\n| LaunchLab | 168 | 98% | n/a |\n| Meteora | 386 | 96% | n/a |\n| Meteora DBC | 555 | 96% | n/a |\n| Other | 42 | n/a | n/a |\n| PumpSwap | 693 | 91% | n/a |\n| Raydium | 47 | n/a | n/a |\n| letsbonk.fun | 138 | n/a | n/a |\n| pump.fun | 3,023 | 97% | n/a |\n| stonk.fun | 344 | n/a | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **202,303** tokens launched on Solana launchpads (112 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 6,808 tokens, 2,414 confirmed deaths, up to 4 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 56 | n/a | n/a |\n| LaunchLab | 210 | 99% | n/a |\n| Meteora | 449 | 98% | n/a |\n| Meteora DBC | 721 | 98% | n/a |\n| Other | 51 | n/a | n/a |\n| PumpSwap | 858 | 95% | n/a |\n| Raydium | 65 | 67% | n/a |\n| letsbonk.fun | 145 | n/a | n/a |\n| pump.fun | 3,828 | 98% | n/a |\n| stonk.fun | 397 | 88% | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
