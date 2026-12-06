@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:05:29Z",
+ "generated_at": "2026-12-06T07:05:18Z",
  "obs_end": "2026-12-05",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,41 +21,41 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-06T06:02:51Z",
-  "pools_discovered": 287019,
-  "tokens_born_in_window": 266685,
-  "tokens_sampled": 8200,
+  "newest_pool_seen": "2026-12-06T07:03:50Z",
+  "pools_discovered": 288392,
+  "tokens_born_in_window": 267984,
+  "tokens_sampled": 8242,
   "tokens_with_lifecycle": 7940,
   "tokens_pre_cohort_excluded": 70,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 230590,
-    "sampled": 4650
+    "tokens": 231721,
+    "sampled": 4669
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 11036,
-    "sampled": 1075
+    "tokens": 11138,
+    "sampled": 1091
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 8484,
-    "sampled": 881
+    "tokens": 8513,
+    "sampled": 883
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 5566,
-    "sampled": 519
+    "tokens": 5575,
+    "sampled": 521
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 4502,
-    "sampled": 438
+    "tokens": 4513,
+    "sampled": 439
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 2375,
+    "tokens": 2379,
     "sampled": 249
    },
    {
@@ -65,27 +65,27 @@
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 662,
+    "tokens": 663,
     "sampled": 67
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 625,
-    "sampled": 52
+    "tokens": 628,
+    "sampled": 53
    },
    {
     "dex_id": "raydium",
-    "tokens": 412,
+    "tokens": 416,
     "sampled": 42
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 366,
-    "sampled": 35
+    "tokens": 368,
+    "sampled": 36
    },
    {
     "dex_id": "orca",
-    "tokens": 333,
+    "tokens": 335,
     "sampled": 32
    },
    {
@@ -127,12 +127,17 @@
     "dex_id": "defituna",
     "tokens": 1,
     "sampled": 0
+   },
+   {
+    "dex_id": "deepswap",
+    "tokens": 1,
+    "sampled": 0
    }
   ],
-  "collector_runs": 305,
-  "collector_late_arrivals": 85249,
+  "collector_runs": 309,
+  "collector_late_arrivals": 85265,
   "last_run": {
-   "finished": "2026-12-06T06:04:52Z",
+   "finished": "2026-12-06T07:04:47Z",
    "mode": "incremental",
    "ok": true
   }
