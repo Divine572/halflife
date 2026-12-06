@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:05:21Z",
+ "generated_at": "2026-12-06T20:05:30Z",
  "obs_end": "2026-12-05",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,42 +21,42 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-06T19:04:00Z",
-  "pools_discovered": 308420,
-  "tokens_born_in_window": 286398,
-  "tokens_sampled": 8810,
+  "newest_pool_seen": "2026-12-06T20:03:44Z",
+  "pools_discovered": 310977,
+  "tokens_born_in_window": 288778,
+  "tokens_sampled": 8864,
   "tokens_with_lifecycle": 7940,
   "tokens_pre_cohort_excluded": 72,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 247574,
-    "sampled": 4989
+    "tokens": 249684,
+    "sampled": 5023
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 12168,
-    "sampled": 1199
+    "tokens": 12280,
+    "sampled": 1207
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 9159,
-    "sampled": 942
+    "tokens": 9240,
+    "sampled": 948
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 5959,
-    "sampled": 560
+    "tokens": 5995,
+    "sampled": 562
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 4599,
-    "sampled": 446
+    "tokens": 4609,
+    "sampled": 448
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 2500,
-    "sampled": 263
+    "tokens": 2514,
+    "sampled": 265
    },
    {
     "dex_id": "letsbonk-fun",
@@ -65,22 +65,22 @@
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 739,
+    "tokens": 744,
     "sampled": 72
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 687,
+    "tokens": 691,
     "sampled": 55
    },
    {
     "dex_id": "raydium",
-    "tokens": 457,
+    "tokens": 460,
     "sampled": 48
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 409,
+    "tokens": 411,
     "sampled": 37
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "dex_id": "moonshot",
-    "tokens": 80,
+    "tokens": 82,
     "sampled": 5
    },
    {
@@ -120,7 +120,7 @@
    },
    {
     "dex_id": "pancakeswap-v3-solana",
-    "tokens": 1,
+    "tokens": 2,
     "sampled": 0
    },
    {
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 356,
-  "collector_late_arrivals": 85533,
+  "collector_runs": 360,
+  "collector_late_arrivals": 85559,
   "last_run": {
-   "finished": "2026-12-06T18:50:24Z",
+   "finished": "2026-12-06T19:50:23Z",
    "mode": "incremental",
    "ok": true
   }
