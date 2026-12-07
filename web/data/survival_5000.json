@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 5000,
- "n": 9109,
+ "n": 9110,
  "overall": {
   "label": "All tokens",
-  "n": 9109,
+  "n": 9110,
   "events": 5436,
   "max_followup_days": 6,
   "s_at": {
@@ -19,7 +19,7 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 9109,
+    "at_risk": 9110,
     "deaths": 0
    },
    {
@@ -43,7 +43,7 @@
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 9109,
+    "at_risk": 9110,
     "deaths": 0
    },
    {
@@ -198,7 +198,7 @@
   },
   {
    "label": "Meteora",
-   "n": 584,
+   "n": 585,
    "events": 385,
    "max_followup_days": 6,
    "s_at": {
@@ -214,7 +214,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 584,
+     "at_risk": 585,
      "deaths": 0
     },
     {
@@ -230,7 +230,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 584,
+     "at_risk": 585,
      "deaths": 0
     },
     {
@@ -546,7 +546,7 @@
  "by_week": [
   {
    "label": "2026-11-30",
-   "n": 9109,
+   "n": 9110,
    "events": 5436,
    "max_followup_days": 6,
    "s_at": {
@@ -562,7 +562,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 9109,
+     "at_risk": 9110,
      "deaths": 0
     },
     {
@@ -586,7 +586,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 9109,
+     "at_risk": 9110,
      "deaths": 0
     },
     {
