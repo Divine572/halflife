@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T17:05:26Z",
+ "generated_at": "2026-12-08T18:05:30Z",
  "obs_end": "2026-12-07",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,66 +21,66 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-08T17:03:47Z",
-  "pools_discovered": 400149,
-  "tokens_born_in_window": 371816,
-  "tokens_sampled": 11367,
+  "newest_pool_seen": "2026-12-08T18:02:09Z",
+  "pools_discovered": 402514,
+  "tokens_born_in_window": 374026,
+  "tokens_sampled": 11445,
   "tokens_with_lifecycle": 10439,
   "tokens_pre_cohort_excluded": 81,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 322297,
-    "sampled": 6494
+    "tokens": 324251,
+    "sampled": 6540
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 15964,
-    "sampled": 1568
+    "tokens": 16021,
+    "sampled": 1574
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 12061,
-    "sampled": 1224
+    "tokens": 12151,
+    "sampled": 1230
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 7598,
-    "sampled": 725
+    "tokens": 7639,
+    "sampled": 733
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 5113,
-    "sampled": 497
+    "tokens": 5122,
+    "sampled": 499
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 3300,
-    "sampled": 336
+    "tokens": 3331,
+    "sampled": 343
    },
    {
     "dex_id": "letsbonk-fun",
-    "tokens": 1541,
-    "sampled": 160
+    "tokens": 1553,
+    "sampled": 162
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 930,
+    "tokens": 936,
     "sampled": 92
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 872,
+    "tokens": 873,
     "sampled": 70
    },
    {
     "dex_id": "raydium",
-    "tokens": 678,
-    "sampled": 72
+    "tokens": 684,
+    "sampled": 73
    },
    {
     "dex_id": "orca",
-    "tokens": 560,
+    "tokens": 562,
     "sampled": 57
    },
    {
@@ -120,7 +120,7 @@
    },
    {
     "dex_id": "pancakeswap-v3-solana",
-    "tokens": 2,
+    "tokens": 3,
     "sampled": 0
    },
    {
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 541,
-  "collector_late_arrivals": 86800,
+  "collector_runs": 545,
+  "collector_late_arrivals": 86837,
   "last_run": {
-   "finished": "2026-12-08T17:04:54Z",
+   "finished": "2026-12-08T18:04:55Z",
    "mode": "incremental",
    "ok": true
   }
