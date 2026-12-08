@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T03:05:19Z",
+ "generated_at": "2026-12-08T04:05:22Z",
  "obs_end": "2026-12-07",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,42 +21,42 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-08T03:03:42Z",
-  "pools_discovered": 375247,
-  "tokens_born_in_window": 348701,
-  "tokens_sampled": 10626,
+  "newest_pool_seen": "2026-12-08T04:03:54Z",
+  "pools_discovered": 377028,
+  "tokens_born_in_window": 350367,
+  "tokens_sampled": 10678,
   "tokens_with_lifecycle": 10439,
   "tokens_pre_cohort_excluded": 80,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 302461,
-    "sampled": 6088
+    "tokens": 303931,
+    "sampled": 6115
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 14830,
-    "sampled": 1444
+    "tokens": 14914,
+    "sampled": 1457
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 11192,
-    "sampled": 1141
+    "tokens": 11240,
+    "sampled": 1144
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 7046,
-    "sampled": 666
+    "tokens": 7064,
+    "sampled": 669
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 5011,
-    "sampled": 490
+    "tokens": 5019,
+    "sampled": 491
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 3057,
-    "sampled": 314
+    "tokens": 3067,
+    "sampled": 317
    },
    {
     "dex_id": "letsbonk-fun",
@@ -65,37 +65,37 @@
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 861,
+    "tokens": 863,
     "sampled": 84
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 807,
+    "tokens": 813,
     "sampled": 67
    },
    {
     "dex_id": "raydium",
-    "tokens": 575,
-    "sampled": 61
+    "tokens": 583,
+    "sampled": 62
    },
    {
     "dex_id": "orca",
-    "tokens": 496,
+    "tokens": 501,
     "sampled": 51
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 489,
-    "sampled": 43
+    "tokens": 494,
+    "sampled": 44
    },
    {
     "dex_id": "meteora",
-    "tokens": 96,
+    "tokens": 97,
     "sampled": 6
    },
    {
     "dex_id": "moonshot",
-    "tokens": 92,
+    "tokens": 93,
     "sampled": 6
    },
    {
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 485,
-  "collector_late_arrivals": 86502,
+  "collector_runs": 489,
+  "collector_late_arrivals": 86516,
   "last_run": {
-   "finished": "2026-12-08T03:04:58Z",
+   "finished": "2026-12-08T04:05:05Z",
    "mode": "incremental",
    "ok": true
   }
