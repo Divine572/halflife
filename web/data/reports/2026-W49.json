@@ -45,11 +45,11 @@
   }
  },
  "mortality": {
-  "n": 9110,
-  "events": 6777,
+  "n": 9109,
+  "events": 6776,
   "insufficient": null,
   "s_at": {
-   "1": 0.012353,
+   "1": 0.012354,
    "7": null,
    "14": null,
    "30": null
@@ -99,11 +99,11 @@
   },
   {
    "label": "Meteora DBC",
-   "n": 972,
-   "events": 721,
+   "n": 971,
+   "events": 720,
    "insufficient": null,
    "s_at": {
-    "1": 0.009682,
+    "1": 0.009695,
     "7": null,
     "14": null,
     "30": null
@@ -203,5 +203,5 @@
   }
  ],
  "changes": [],
- "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n## The cohort\n\n- **276,326** tokens launched on Solana launchpads (160 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,110 tokens, 6,777 confirmed deaths, up to 7 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 76 | 100% | n/a |\n| LaunchLab | 275 | 99% | n/a |\n| Meteora | 585 | 98% | n/a |\n| Meteora DBC | 972 | 99% | n/a |\n| Orca | 38 | n/a | n/a |\n| Other | 67 | 98% | n/a |\n| PumpSwap | 1,240 | 97% | n/a |\n| Raydium | 85 | 75% | n/a |\n| letsbonk.fun | 150 | 99% | n/a |\n| pump.fun | 5,164 | 99% | n/a |\n| stonk.fun | 458 | 96% | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W49 (2026-11-30 to 2026-12-06)\n\n## The cohort\n\n- **276,326** tokens launched on Solana launchpads (160 hours observed).\n- pump.fun launched 93% of them.\n- Busiest hour: 2026-12-02 22:00 UTC with 3,431 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,109 tokens, 6,776 confirmed deaths, up to 7 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 76 | 100% | n/a |\n| LaunchLab | 275 | 99% | n/a |\n| Meteora | 585 | 98% | n/a |\n| Meteora DBC | 971 | 99% | n/a |\n| Orca | 38 | n/a | n/a |\n| Other | 67 | 98% | n/a |\n| PumpSwap | 1,240 | 97% | n/a |\n| Raydium | 85 | 75% | n/a |\n| letsbonk.fun | 150 | 99% | n/a |\n| pump.fun | 5,164 | 99% | n/a |\n| stonk.fun | 458 | 96% | n/a |\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
