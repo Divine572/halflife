@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import { bucketNote } from "@/lib/census";
 import type { Census, GroupSummary, Meta } from "@/lib/data";
 import { colorFor, fmtDay, OVERALL_COLOR, pct } from "@/lib/format";
 
@@ -119,7 +120,7 @@ export function BirthsPanel({ census, embed, className }: { census: Census; embe
       className={className}
       eyebrow="New tokens per hour, by launchpad"
       takeaway={censusTakeaway(census)}
-      note={`${census.hours_covered}h of complete hours · times in UTC`}
+      note={censusNote(census)}
       embed={embed}
     >
       <BirthsChart census={census} />
@@ -180,12 +181,18 @@ function cohortTakeaway(weeks: GroupSummary[]): string | null {
   return `Day-1 mortality: ${pct(a)} for the week of ${w[0].label}, ${pct(b)} for the week of ${w[w.length - 1].label}.`;
 }
 
+function censusNote(c: Census): string {
+  const b = bucketNote(c.hours.length);
+  const per = b ? ` · ${b}` : "";
+  return `${c.hours_covered}h of complete hours${per} · times in UTC`;
+}
+
 function censusTakeaway(c: Census): string | null {
   if (!c.hours.length) return null;
   const totals = c.hours.map((h) => c.groups.reduce((a, g) => a + (Number(h[g]) || 0), 0));
   const peak = Math.max(...totals);
   const avg = totals.reduce((a, b) => a + b, 0) / totals.length;
-  return `About ${Math.round(avg).toLocaleString()} new tokens launch every hour, peaking at ${peak.toLocaleString()}.`;
+  return `About ${Math.round(avg).toLocaleString()} new tokens launch every hour. The busiest single hour had ${peak.toLocaleString()}.`;
 }
 
 function leaderTakeaway(c: Census): string | null {

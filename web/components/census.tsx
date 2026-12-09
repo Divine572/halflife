@@ -5,6 +5,7 @@ import type { Census } from "@/lib/data";
 import { colorFor, pct, slugify } from "@/lib/format";
 import Link from "next/link";
 import { LaunchpadLogo } from "./LaunchpadLogo";
+import { censusBars } from "@/lib/census";
 
 const GRID = "#1d2126";
 const AXIS = "#2a2f35";
@@ -13,19 +14,31 @@ const SURFACE = "#0f1114";
 
 const hourLabel = (iso: string) =>
   new Date(iso).toLocaleString("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
-const dayHourLabel = (iso: string) =>
-  new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" });
+const dayLabel = (iso: string) =>
+  new Date(iso).toLocaleString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+const dayHourLabel = (iso: string) => `${dayLabel(iso)}, ${hourLabel(iso)}`;
+const blockLabel = (iso: string, hours: number) => {
+  if (hours <= 1) return `${dayHourLabel(iso)} UTC`;
+  if (hours >= 24) return `${dayLabel(iso)} (UTC day)`;
+  const end = new Date(new Date(iso).getTime() + hours * 3600_000).toISOString();
+  return `${dayHourLabel(iso)} to ${hourLabel(end)} UTC`;
+};
 
 export function BirthsChart({ census, height = 280 }: { census: Census; height?: number }) {
   const groups = census.groups;
+  const { size, bars } = censusBars(census);
+  // With blocks of several hours, label each day once (at its midnight block).
+  const ticks = size > 1 ? bars.filter((b) => new Date(b.t).getUTCHours() === 0).map((b) => b.t) : undefined;
   return (
     <div style={{ height }} role="img" aria-label="New launchpad tokens per hour, stacked by launchpad">
       <ResponsiveContainer width="100%" height="100%">
-        <BarChart data={census.hours} margin={{ top: 4, right: 4, bottom: 0, left: -8 }} barCategoryGap={2} maxBarSize={28}>
+        <BarChart data={bars} margin={{ top: 4, right: 16, bottom: 0, left: -8 }} barCategoryGap={2} maxBarSize={28}>
           <CartesianGrid stroke={GRID} vertical={false} />
           <XAxis
             dataKey="t"
-            tickFormatter={hourLabel}
+            tickFormatter={size > 1 ? dayLabel : hourLabel}
+            ticks={ticks}
+            interval={size > 1 ? 0 : "preserveStartEnd"}
             stroke={AXIS}
             tick={{ fill: INK2, fontSize: 11 }}
             tickLine={false}
@@ -41,9 +54,14 @@ export function BirthsChart({ census, height = 280 }: { census: Census; height?:
               return (
                 <div className="min-w-48 rounded-xl border border-line-strong bg-[#0b0c0e]/95 px-3.5 py-2.5 text-xs shadow-2xl backdrop-blur">
                   <div className="mb-1.5 flex justify-between gap-4 font-medium text-ink">
-                    <span>{dayHourLabel(String(row.t))} UTC</span>
+                    <span>{blockLabel(String(row.t), size)}</span>
                     <span className="num">{total.toLocaleString()}</span>
                   </div>
+                  {size > 1 && (
+                    <div className="mb-1.5 text-ink-3">
+                      Average per hour{Number(row.hours) < size ? ` (${row.hours}h so far)` : ""}
+                    </div>
+                  )}
                   {[...groups].reverse().map((g) => (
                     <div key={g} className="flex items-center gap-2 py-0.5">
                       <span className="h-2 w-2 rounded-sm" style={{ background: colorFor(g) }} />
@@ -63,7 +81,7 @@ export function BirthsChart({ census, height = 280 }: { census: Census; height?:
               stackId="a"
               fill={colorFor(g)}
               stroke={SURFACE}
-              strokeWidth={1}
+              strokeWidth={bars.length > 72 ? 0 : 1}
               radius={i === groups.length - 1 ? [3, 3, 0, 0] : 0}
               isAnimationActive={false}
             />
