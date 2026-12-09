@@ -45,6 +45,8 @@ How the personalised lookup estimate is built. Once the model is trained:
 - **Covariate table**: each launch factor with its **hazard ratio** (above 1 raises daily death risk, below 1 lowers it), 95% confidence interval and p-value. Factors with p < 0.05 are shown brighter.
 - **PH test p**: a check that a factor's effect is steady over time. Values under 0.01 are flagged in red. If the launchpad terms fail it, the model gives each launchpad its own baseline instead.
 
+Deaths are counted per day, and most tokens die on the same day. The model's starting curve (its *baseline*) therefore uses a method built for daily data (the Kalbfleisch-Prentice estimator). The common alternative assumes deaths are spread over continuous time, and with this data it would put day-1 survival near 37% instead of about 1%. As with the survival curves, the lookup gives no estimate for a day with fewer than 30 tokens still at risk.
+
 Before the model is trained, the section lists the covariates it will use and how many deaths it is waiting for.
 
 ![Methodology page with real data](../../../assets/screens/real-methodology.png)

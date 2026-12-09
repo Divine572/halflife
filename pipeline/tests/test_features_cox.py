@@ -76,7 +76,7 @@ def test_cox_recovers_direction_and_validates():
     assert good["30"] is None  # beyond follow-up: not extrapolated
 
 
-def test_prediction_matches_lifelines():
+def test_prediction_follows_the_exported_formula():
     from pipeline.cox import _fit
     df = synthetic(800, seed=1)
     m = fit_cox(df)
@@ -85,11 +85,45 @@ def test_prediction_matches_lifelines():
     X = prepare(df, m["launchpad_levels"])
     cph = _fit(X, None)
     row = X.drop(columns=["launchpad"]).iloc[[5]]
-    sf = cph.predict_survival_function(row, times=[1, 7]).iloc[:, 0]
-    lp = df.iloc[5]["launchpad"]
-    ours = predict_survival(m, row.iloc[0].to_dict(), lp)
-    assert ours["1"] == pytest.approx(float(sf.loc[1]), rel=1e-6)
-    assert ours["7"] == pytest.approx(float(sf.loc[7]), rel=1e-6)
+    r = float(cph.predict_partial_hazard(row).iloc[0])  # exp(beta . (x - mean))
+    ours = predict_survival(m, row.iloc[0].to_dict(), df.iloc[5]["launchpad"])
+    for p in m["baseline"]["all"]:
+        if p["s0"] is not None:
+            assert ours[str(p["t"])] == pytest.approx(p["s0"] ** r, rel=1e-6)
+
+
+def test_kp_step_is_kaplan_meier_when_risks_are_equal():
+    from pipeline.cox import _kp_alpha
+    ones = np.ones(100)
+    assert _kp_alpha(ones, ones, ones[:99], ones[:99]) == pytest.approx(0.01, abs=1e-6)
+    assert _kp_alpha(ones, ones, ones[:30], ones[:30]) == pytest.approx(0.70, abs=1e-6)
+    assert _kp_alpha(ones, ones, ones, ones) == 0.0
+
+
+def test_baseline_is_right_when_most_tokens_die_on_the_same_day():
+    """Real data: ~99% die on day 1. A continuous-time (Breslow) baseline gives about
+    exp(-0.95) = 39% here; the average prediction must instead match the observed 5%."""
+    rng = np.random.default_rng(3)
+    n = 2000
+    df = synthetic(n, seed=3)
+    dies = rng.uniform(size=n) < 0.95
+    df["duration"] = np.where(dies, 1, 5)
+    df["event"] = dies.astype(int)
+    m = fit_cox(df)
+    X = prepare(df, m["launchpad_levels"])
+    preds = [predict_survival(m, X.iloc[i].to_dict(), df.iloc[i]["launchpad"])["1"] for i in range(n)]
+    assert np.mean(preds) == pytest.approx(1 - dies.mean(), abs=0.02)
+    # about 100 tokens reach day 5, so day 7 is beyond follow-up and day 1 is estimated
+    assert m["baseline"]["all"][1]["s0"] is None
+
+
+def test_no_baseline_where_too_few_tokens_remain_at_risk():
+    df = synthetic(1500, seed=4)
+    df["duration"] = np.where(np.arange(len(df)) < 20, 9, np.minimum(df["duration"], 6))
+    m = fit_cox(df)
+    pts = {p["t"]: p["s0"] for p in m["baseline"][next(iter(m["baseline"]))]}
+    assert pts[1] is not None
+    assert pts[7] is None  # only 20 tokens followed past day 6
 
 
 def test_cox_unavailable_without_enough_deaths():

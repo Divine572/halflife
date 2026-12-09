@@ -53,6 +53,66 @@ def _fit(X: pd.DataFrame, strata: list[str] | None) -> CoxPHFitter:
     return cph
 
 
+def _kp_alpha(r_risk: np.ndarray, w_risk: np.ndarray, r_dead: np.ndarray, w_dead: np.ndarray) -> float:
+    """Kalbfleisch-Prentice conditional survival for one tied event time: the alpha in (0, 1)
+    that solves  sum_dead w r / (1 - alpha^r) = sum_risk w r.  The left side falls as alpha
+    falls, so bisection finds it."""
+    target = float((w_risk * r_risk).sum())
+
+    def lhs(a: float) -> float:
+        return float((w_dead * r_dead / -np.expm1(r_dead * math.log(a))).sum())
+
+    if lhs(1e-12) >= target:  # everyone at risk died
+        return 0.0
+    lo, hi = 1e-12, 1.0 - 1e-12
+    for _ in range(100):
+        mid = (lo + hi) / 2
+        if lhs(mid) > target:
+            hi = mid
+        else:
+            lo = mid
+    return (lo + hi) / 2
+
+
+def kp_baseline(cph: CoxPHFitter, X: pd.DataFrame, strata: list[str] | None, days: list[int]) -> dict[str, list[dict]]:
+    """Baseline survival S0(t) at the mean covariates, by the Kalbfleisch-Prentice estimator.
+
+    lifelines' Breslow baseline treats time as continuous: with daily data where most
+    tokens die on the same day, it gives exp(-0.99) = 37% instead of 1% for a day on which
+    99% die. Kalbfleisch-Prentice is the discrete-time estimator and matches Kaplan-Meier
+    when all covariates are equal. Days with fewer than MIN_GROUP_N tokens at risk get None."""
+    cov = list(cph.params_.index)
+    mean = cph._norm_mean[cov]
+    lin = (X[cov].astype(float) - mean).to_numpy() @ cph.params_.to_numpy()
+    r_all = np.exp(lin)
+    groups = X.groupby("launchpad").groups.items() if strata else [("all", X.index)]
+    out: dict[str, list[dict]] = {}
+    max_t = int(X["duration"].max())
+    for name, idx in groups:
+        pos = X.index.get_indexer(idx)
+        dur = X["duration"].to_numpy()[pos]
+        ev = X["event"].to_numpy()[pos].astype(bool)
+        w = X["weight"].to_numpy()[pos].astype(float)
+        r = r_all[pos]
+        s, curve = 1.0, {}
+        for t in sorted(set(dur[ev])):
+            risk = dur >= t
+            dead = ev & (dur == t)
+            s *= _kp_alpha(r[risk], w[risk], r[dead], w[dead])
+            curve[t] = s
+        pts = []
+        for t in days:
+            # same rule as the Kaplan-Meier curves: no estimate where fewer than
+            # MIN_GROUP_N tokens are still at risk
+            if t > max_t or int((dur >= t).sum()) < MIN_GROUP_N:
+                pts.append({"t": t, "s0": None})
+                continue
+            past = [v for k, v in curve.items() if k <= t]
+            pts.append({"t": t, "s0": float(past[-1]) if past else 1.0})
+        out[str(name)] = pts
+    return out
+
+
 def _ph_violations(cph: CoxPHFitter, X: pd.DataFrame, strata) -> list[dict]:
     data = X.drop(columns=["launchpad"]) if not strata else X[[c for c in X.columns if not c.startswith("lp_")]]
     res = proportional_hazard_test(cph, data, time_transform="rank")
@@ -95,18 +155,7 @@ def fit_cox(df: pd.DataFrame) -> dict:
 
     # --- export the full-data model
     max_t = int(df["duration"].max())
-    bs = cph.baseline_survival_
-    baseline = {}
-    for col in bs.columns:
-        name = "all" if not strata else str(col)
-        pts = []
-        for t in REPORT_DAYS:
-            if t > max_t:
-                pts.append({"t": t, "s0": None})
-                continue
-            s = bs[col][bs.index <= t]
-            pts.append({"t": t, "s0": float(s.iloc[-1]) if len(s) else 1.0})
-        baseline[name] = pts
+    baseline = kp_baseline(cph, X, strata, REPORT_DAYS)
 
     summ = cph.summary
     coefs = [

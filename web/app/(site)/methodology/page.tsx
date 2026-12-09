@@ -136,8 +136,10 @@ export default function Methodology() {
         <p>
           The lookup estimates a token&apos;s survival from what was knowable on its launch day only (nothing after it, so no lookahead): a weighted Cox model
           with a small ridge penalty and robust standard errors. Proportional hazards are checked with a Schoenfeld residual test, and the model
-          stratifies on launchpad when the launchpad terms fail it. Predictive accuracy is measured on the most recent 20% of launches, held out
-          from fitting.
+          stratifies on launchpad when the launchpad terms fail it. Deaths are counted per day and most tokens die on the same day, so the
+          baseline survival uses the discrete-time Kalbfleisch-Prentice estimator, which agrees with Kaplan-Meier when covariates are equal. As
+          with the curves, no estimate is given for a day with fewer than 30 tokens still at risk. Predictive accuracy is measured on the most
+          recent 20% of launches, held out from fitting.
         </p>
         {cox.available ? (
           <>
