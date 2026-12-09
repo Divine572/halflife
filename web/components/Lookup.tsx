@@ -23,6 +23,8 @@ type Result = {
 
 // A model estimate is never certain: don't print 0% or 100%.
 const deadPct = (s: number) => (1 - s >= 0.995 ? ">99%" : 1 - s <= 0.005 ? "<1%" : pct(1 - s));
+/** "an 87%", "an 11%", "an 8%", but "a 64%" and "a >99%" (read "a more than 99%"). */
+const article = (text: string) => (/^(8|11%|18%)/.test(text) ? "an" : "a");
 const usd0 = (x: number) => `$${Math.round(x).toLocaleString("en-US")}`;
 const short = (a: string) => `${a.slice(0, 4)}…${a.slice(-4)}`;
 
@@ -147,7 +149,7 @@ function ResultView({ r }: { r: Result }) {
               <p className="mt-2 text-2xl leading-snug tracking-tight text-ink">
                 {headlineS != null ? (
                   <>
-                    Tokens like this one had a <span className="font-semibold">{deadPct(headlineS)}</span> chance of being dead by day {headlineDay}.
+                    Tokens like this one had {article(deadPct(headlineS))} <span className="font-semibold">{deadPct(headlineS)}</span> chance of being dead by day {headlineDay}.
                   </>
                 ) : (
                   "Not enough follow-up yet for a headline estimate."
