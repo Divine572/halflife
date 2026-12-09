@@ -1,13 +1,13 @@
 {
  "death_volume_usd": 5000,
- "n": 10439,
+ "n": 11890,
  "overall": {
   "label": "All tokens",
-  "n": 10439,
-  "events": 6789,
-  "max_followup_days": 7,
+  "n": 11890,
+  "events": 7918,
+  "max_followup_days": 8,
   "s_at": {
-   "1": 0.006636,
+   "1": 0.006854,
    "7": null,
    "14": null,
    "30": null
@@ -19,55 +19,55 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 10439,
+    "at_risk": 11890,
     "deaths": 0
    },
    {
     "t": 1,
-    "s": 0.006636,
-    "lo": 0.006305,
-    "hi": 0.006981,
-    "at_risk": 6831,
-    "deaths": 6748
+    "s": 0.006854,
+    "lo": 0.006543,
+    "hi": 0.007177,
+    "at_risk": 7966,
+    "deaths": 7868
    },
    {
     "t": 2,
-    "s": 0.002989,
-    "lo": 0.002751,
-    "hi": 0.003245,
-    "at_risk": 59,
-    "deaths": 33
+    "s": 0.002889,
+    "lo": 0.002664,
+    "hi": 0.00313,
+    "at_risk": 65,
+    "deaths": 38
    }
   ],
   "hazard": [
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 10439,
+    "at_risk": 11890,
     "deaths": 0
    },
    {
     "t": 1,
-    "h": 0.993364,
-    "at_risk": 6831,
-    "deaths": 6748
+    "h": 0.993146,
+    "at_risk": 7966,
+    "deaths": 7868
    },
    {
     "t": 2,
-    "h": 0.54955,
-    "at_risk": 59,
-    "deaths": 33
+    "h": 0.578512,
+    "at_risk": 65,
+    "deaths": 38
    }
   ]
  },
  "by_launchpad": [
   {
    "label": "pump.fun",
-   "n": 5986,
-   "events": 3824,
-   "max_followup_days": 5,
+   "n": 6817,
+   "events": 4493,
+   "max_followup_days": 6,
    "s_at": {
-    "1": 0.004178,
+    "1": 0.004443,
     "7": null,
     "14": null,
     "30": null
@@ -79,40 +79,40 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 5986,
+     "at_risk": 6817,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.004178,
-     "lo": 0.003897,
-     "hi": 0.004475,
-     "at_risk": 3830,
-     "deaths": 3814
+     "s": 0.004443,
+     "lo": 0.004176,
+     "hi": 0.004725,
+     "at_risk": 4501,
+     "deaths": 4481
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 5986,
+     "at_risk": 6817,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.995822,
-     "at_risk": 3830,
-     "deaths": 3814
+     "h": 0.995557,
+     "at_risk": 4501,
+     "deaths": 4481
     }
    ]
   },
   {
    "label": "PumpSwap",
-   "n": 1422,
-   "events": 853,
+   "n": 1637,
+   "events": 1023,
    "max_followup_days": 6,
    "s_at": {
-    "1": 0.03107,
+    "1": 0.03074,
     "7": null,
     "14": null,
     "30": null
@@ -124,40 +124,40 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1422,
+     "at_risk": 1637,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.03107,
-     "lo": 0.027573,
-     "hi": 0.034872,
-     "at_risk": 869,
-     "deaths": 842
+     "s": 0.03074,
+     "lo": 0.02755,
+     "hi": 0.034184,
+     "at_risk": 1041,
+     "deaths": 1009
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1422,
+     "at_risk": 1637,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.96893,
-     "at_risk": 869,
-     "deaths": 842
+     "h": 0.96926,
+     "at_risk": 1041,
+     "deaths": 1009
     }
    ]
   },
   {
    "label": "Meteora DBC",
-   "n": 1117,
-   "events": 722,
+   "n": 1272,
+   "events": 849,
    "max_followup_days": 2,
    "s_at": {
-    "1": 0.005533,
+    "1": 0.007051,
     "7": null,
     "14": null,
     "30": null
@@ -169,40 +169,40 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1117,
+     "at_risk": 1272,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.005533,
-     "lo": 0.004024,
-     "hi": 0.007468,
-     "at_risk": 723,
-     "deaths": 719
+     "s": 0.007051,
+     "lo": 0.005444,
+     "hi": 0.009015,
+     "at_risk": 851,
+     "deaths": 845
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1117,
+     "at_risk": 1272,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.994467,
-     "at_risk": 723,
-     "deaths": 719
+     "h": 0.992949,
+     "at_risk": 851,
+     "deaths": 845
     }
    ]
   },
   {
    "label": "Meteora",
-   "n": 665,
-   "events": 448,
+   "n": 762,
+   "events": 513,
    "max_followup_days": 7,
    "s_at": {
-    "1": 0.01766,
+    "1": 0.015444,
     "7": null,
     "14": null,
     "30": null
@@ -214,40 +214,40 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 665,
+     "at_risk": 762,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.01766,
-     "lo": 0.014128,
-     "hi": 0.021818,
-     "at_risk": 453,
-     "deaths": 445
+     "s": 0.015444,
+     "lo": 0.012355,
+     "hi": 0.019088,
+     "at_risk": 518,
+     "deaths": 510
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 665,
+     "at_risk": 762,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.98234,
-     "at_risk": 453,
-     "deaths": 445
+     "h": 0.984556,
+     "at_risk": 518,
+     "deaths": 510
     }
    ]
   },
   {
    "label": "stonk.fun",
-   "n": 483,
-   "events": 395,
+   "n": 508,
+   "events": 427,
    "max_followup_days": 4,
    "s_at": {
-    "1": 0.015113,
+    "1": 0.014019,
     "7": null,
     "14": null,
     "30": null
@@ -259,40 +259,40 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 483,
+     "at_risk": 508,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.015113,
-     "lo": 0.011667,
-     "hi": 0.019285,
-     "at_risk": 397,
-     "deaths": 391
+     "s": 0.014019,
+     "lo": 0.010822,
+     "hi": 0.017893,
+     "at_risk": 428,
+     "deaths": 422
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 483,
+     "at_risk": 508,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.984887,
-     "at_risk": 397,
-     "deaths": 391
+     "h": 0.985981,
+     "at_risk": 428,
+     "deaths": 422
     }
    ]
   },
   {
    "label": "LaunchLab",
-   "n": 299,
-   "events": 209,
+   "n": 358,
+   "events": 238,
    "max_followup_days": 2,
    "s_at": {
-    "1": 0.009524,
+    "1": 0.008368,
     "7": null,
     "14": null,
     "30": null
@@ -304,37 +304,37 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 299,
+     "at_risk": 358,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.009524,
-     "lo": 0.006029,
-     "hi": 0.014442,
-     "at_risk": 210,
-     "deaths": 208
+     "s": 0.008368,
+     "lo": 0.005299,
+     "hi": 0.012699,
+     "at_risk": 239,
+     "deaths": 237
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 299,
+     "at_risk": 358,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.990476,
-     "at_risk": 210,
-     "deaths": 208
+     "h": 0.991632,
+     "at_risk": 239,
+     "deaths": 237
     }
    ]
   },
   {
    "label": "letsbonk.fun",
-   "n": 158,
-   "events": 145,
+   "n": 164,
+   "events": 148,
    "max_followup_days": 1,
    "s_at": {
     "1": 0.0,
@@ -349,7 +349,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 158,
+     "at_risk": 164,
      "deaths": 0
     },
     {
@@ -357,32 +357,32 @@
      "s": 0.0,
      "lo": 0.0,
      "hi": 0.0,
-     "at_risk": 145,
-     "deaths": 145
+     "at_risk": 148,
+     "deaths": 148
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 158,
+     "at_risk": 164,
      "deaths": 0
     },
     {
      "t": 1,
      "h": 1.0,
-     "at_risk": 145,
-     "deaths": 145
+     "at_risk": 148,
+     "deaths": 148
     }
    ]
   },
   {
    "label": "Raydium",
-   "n": 98,
-   "events": 59,
-   "max_followup_days": 7,
+   "n": 132,
+   "events": 71,
+   "max_followup_days": 8,
    "s_at": {
-    "1": 0.220588,
+    "1": 0.222222,
     "7": null,
     "14": null,
     "30": null
@@ -394,37 +394,37 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 98,
+     "at_risk": 132,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.220588,
-     "lo": 0.190224,
-     "hi": 0.252441,
-     "at_risk": 68,
-     "deaths": 53
+     "s": 0.222222,
+     "lo": 0.194253,
+     "hi": 0.251427,
+     "at_risk": 81,
+     "deaths": 63
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 98,
+     "at_risk": 132,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.779412,
-     "at_risk": 68,
-     "deaths": 53
+     "h": 0.777778,
+     "at_risk": 81,
+     "deaths": 63
     }
    ]
   },
   {
    "label": "Bags",
-   "n": 83,
-   "events": 56,
+   "n": 99,
+   "events": 67,
    "max_followup_days": 1,
    "s_at": {
     "1": 0.0,
@@ -439,7 +439,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 83,
+     "at_risk": 99,
      "deaths": 0
     },
     {
@@ -447,32 +447,32 @@
      "s": 0.0,
      "lo": 0.0,
      "hi": 0.0,
-     "at_risk": 56,
-     "deaths": 56
+     "at_risk": 67,
+     "deaths": 67
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 83,
+     "at_risk": 99,
      "deaths": 0
     },
     {
      "t": 1,
      "h": 1.0,
-     "at_risk": 56,
-     "deaths": 56
+     "at_risk": 67,
+     "deaths": 67
     }
    ]
   },
   {
    "label": "Other",
-   "n": 78,
-   "events": 50,
-   "max_followup_days": 7,
+   "n": 84,
+   "events": 59,
+   "max_followup_days": 8,
    "s_at": {
-    "1": 0.019608,
+    "1": 0.016667,
     "7": null,
     "14": null,
     "30": null
@@ -484,61 +484,75 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 78,
+     "at_risk": 84,
      "deaths": 0
     },
     {
      "t": 1,
-     "s": 0.019608,
-     "lo": 0.010092,
-     "hi": 0.034609,
-     "at_risk": 51,
-     "deaths": 50
+     "s": 0.016667,
+     "lo": 0.008587,
+     "hi": 0.029492,
+     "at_risk": 60,
+     "deaths": 59
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 78,
+     "at_risk": 84,
      "deaths": 0
     },
     {
      "t": 1,
-     "h": 0.980392,
-     "at_risk": 51,
-     "deaths": 50
+     "h": 0.983333,
+     "at_risk": 60,
+     "deaths": 59
     }
    ]
   },
   {
    "label": "Orca",
-   "n": 50,
-   "events": 28,
+   "n": 57,
+   "events": 30,
    "max_followup_days": 3,
    "s_at": {
-    "1": null,
+    "1": 0.15625,
     "7": null,
     "14": null,
     "30": null
    },
-   "median_days": null,
+   "median_days": 1.0,
    "curve": [
     {
      "t": 0,
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 50,
+     "at_risk": 57,
      "deaths": 0
+    },
+    {
+     "t": 1,
+     "s": 0.15625,
+     "lo": 0.118933,
+     "hi": 0.19822,
+     "at_risk": 32,
+     "deaths": 27
     }
    ],
    "hazard": [
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 50,
+     "at_risk": 57,
      "deaths": 0
+    },
+    {
+     "t": 1,
+     "h": 0.84375,
+     "at_risk": 32,
+     "deaths": 27
     }
    ]
   }
@@ -547,10 +561,10 @@
   {
    "label": "2026-11-30",
    "n": 9110,
-   "events": 6789,
-   "max_followup_days": 7,
+   "events": 7918,
+   "max_followup_days": 8,
    "s_at": {
-    "1": 0.006636,
+    "1": 0.005667,
     "7": null,
     "14": null,
     "30": null
@@ -567,19 +581,19 @@
     },
     {
      "t": 1,
-     "s": 0.006636,
-     "lo": 0.006305,
-     "hi": 0.006981,
-     "at_risk": 6831,
-     "deaths": 6748
+     "s": 0.005667,
+     "lo": 0.005384,
+     "hi": 0.005962,
+     "at_risk": 7951,
+     "deaths": 7868
     },
     {
      "t": 2,
-     "s": 0.002989,
-     "lo": 0.002751,
-     "hi": 0.003245,
-     "at_risk": 59,
-     "deaths": 33
+     "s": 0.002389,
+     "lo": 0.002196,
+     "hi": 0.002595,
+     "at_risk": 65,
+     "deaths": 38
     }
    ],
    "hazard": [
@@ -591,23 +605,23 @@
     },
     {
      "t": 1,
-     "h": 0.993364,
-     "at_risk": 6831,
-     "deaths": 6748
+     "h": 0.994333,
+     "at_risk": 7951,
+     "deaths": 7868
     },
     {
      "t": 2,
-     "h": 0.54955,
-     "at_risk": 59,
-     "deaths": 33
+     "h": 0.578512,
+     "at_risk": 65,
+     "deaths": 38
     }
    ]
   },
   {
    "label": "2026-12-07",
-   "n": 1329,
+   "n": 2780,
    "events": 0,
-   "max_followup_days": 0,
+   "max_followup_days": 1,
    "s_at": {
     "1": null,
     "7": null,
@@ -621,7 +635,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1329,
+     "at_risk": 2780,
      "deaths": 0
     }
    ],
@@ -629,7 +643,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1329,
+     "at_risk": 2780,
      "deaths": 0
     }
    ]
@@ -650,7 +664,7 @@
    "pump.fun",
    "stonk.fun"
   ],
-  "statistic": 137.502935,
+  "statistic": 159.644303,
   "df": 10,
   "p": 0.0,
   "reference": "pump.fun",
@@ -658,62 +672,62 @@
    {
     "a": "pump.fun",
     "b": "Bags",
-    "statistic": 0.234849,
-    "p": 0.627951
+    "statistic": 0.298955,
+    "p": 0.584538
    },
    {
     "a": "pump.fun",
     "b": "LaunchLab",
-    "statistic": 0.950736,
-    "p": 0.329532
+    "statistic": 0.684113,
+    "p": 0.408174
    },
    {
     "a": "pump.fun",
     "b": "Meteora",
-    "statistic": 9.714322,
-    "p": 0.001828
+    "statistic": 8.531497,
+    "p": 0.003491
    },
    {
     "a": "pump.fun",
     "b": "Meteora DBC",
-    "statistic": 0.027695,
-    "p": 0.867828
+    "statistic": 0.067636,
+    "p": 0.794811
    },
    {
     "a": "pump.fun",
     "b": "Orca",
-    "statistic": 8.154353,
-    "p": 0.004296
+    "statistic": 14.896762,
+    "p": 0.000114
    },
    {
     "a": "pump.fun",
     "b": "Other",
-    "statistic": 4.399026,
-    "p": 0.035959
+    "statistic": 4.554636,
+    "p": 0.03283
    },
    {
     "a": "pump.fun",
     "b": "PumpSwap",
-    "statistic": 40.170338,
+    "statistic": 44.856487,
     "p": 0.0
    },
    {
     "a": "pump.fun",
     "b": "Raydium",
-    "statistic": 100.104504,
+    "statistic": 119.128593,
     "p": 0.0
    },
    {
     "a": "pump.fun",
     "b": "letsbonk.fun",
-    "statistic": 0.608039,
-    "p": 0.435527
+    "statistic": 0.660331,
+    "p": 0.416443
    },
    {
     "a": "pump.fun",
     "b": "stonk.fun",
-    "statistic": 4.212668,
-    "p": 0.040123
+    "statistic": 3.343827,
+    "p": 0.067458
    }
   ]
  }
