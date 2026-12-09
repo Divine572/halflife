@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T20:05:20Z",
+ "generated_at": "2026-12-09T21:05:10Z",
  "obs_end": "2026-12-08",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,17 +21,17 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-09T19:48:57Z",
-  "pools_discovered": 459355,
-  "tokens_born_in_window": 427588,
-  "tokens_sampled": 12961,
+  "newest_pool_seen": "2026-12-09T20:01:06Z",
+  "pools_discovered": 459481,
+  "tokens_born_in_window": 427712,
+  "tokens_sampled": 12966,
   "tokens_with_lifecycle": 11890,
   "tokens_pre_cohort_excluded": 85,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 371706,
-    "sampled": 7480
+    "tokens": 371824,
+    "sampled": 7484
    },
    {
     "dex_id": "pumpswap",
@@ -55,8 +55,8 @@
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 3776,
-    "sampled": 382
+    "tokens": 3778,
+    "sampled": 383
    },
    {
     "dex_id": "letsbonk-fun",
@@ -65,7 +65,7 @@
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 1091,
+    "tokens": 1093,
     "sampled": 112
    },
    {
@@ -80,7 +80,7 @@
    },
    {
     "dex_id": "orca",
-    "tokens": 643,
+    "tokens": 645,
     "sampled": 62
    },
    {
@@ -134,12 +134,12 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 649,
-  "collector_late_arrivals": 87613,
+  "collector_runs": 653,
+  "collector_late_arrivals": 87644,
   "last_run": {
-   "finished": "2026-12-09T19:56:00Z",
+   "finished": "2026-12-09T20:55:10Z",
    "mode": "incremental",
-   "ok": false
+   "ok": true
   }
  },
  "attribution": {
