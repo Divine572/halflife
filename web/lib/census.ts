@@ -14,29 +14,24 @@ export type CensusBar = { t: string; hours: number } & Record<string, number | s
  * Groups hourly rows into fixed UTC blocks (aligned to midnight). Each bar holds
  * the average launches per hour in its block, so the y-axis still reads per hour.
  */
-export function censusBars(census: Census): { size: number; bars: CensusBar[] } {
-  const size = bucketHoursFor(census.hours.length);
-  if (size === 1) return { size, bars: census.hours.map((h) => ({ ...h, hours: 1 })) };
+export function censusBars(hours: Census["hours"], groups: string[]): { size: number; bars: CensusBar[] } {
+  const size = bucketHoursFor(hours.length);
+  if (size === 1) return { size, bars: hours.map((h) => ({ ...h, hours: 1 })) };
   const blocks = new Map<string, { t: string; hours: number; sums: Record<string, number> }>();
-  for (const h of census.hours) {
+  for (const h of hours) {
     const d = new Date(h.t);
     d.setUTCHours(Math.floor(d.getUTCHours() / size) * size, 0, 0, 0);
     const key = d.toISOString();
     const b = blocks.get(key) ?? { t: key, hours: 0, sums: {} };
     b.hours += 1;
-    for (const g of census.groups) b.sums[g] = (b.sums[g] ?? 0) + (Number(h[g]) || 0);
+    for (const g of groups) b.sums[g] = (b.sums[g] ?? 0) + (Number(h[g]) || 0);
     blocks.set(key, b);
   }
   const bars = [...blocks.values()].map((b) => {
     const row: CensusBar = { t: b.t, hours: b.hours };
-    for (const g of census.groups) row[g] = Math.round(b.sums[g] / b.hours);
+    for (const g of groups) row[g] = Math.round(b.sums[g] / b.hours);
     return row;
   });
   return { size, bars };
 }
 
-/** Footer text saying what each bar covers, or "" for hourly bars. */
-export function bucketNote(hourCount: number): string {
-  const size = bucketHoursFor(hourCount);
-  return size > 1 ? `each bar is the hourly average over ${size === 24 ? "a day" : `${size} hours`}` : "";
-}

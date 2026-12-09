@@ -5,7 +5,6 @@ import { ChartFrame, LockedState } from "@/components/ChartFrame";
 import { BirthsChart } from "@/components/census";
 import { HazardPanel, SurvivalLocked, SurvivalPanel } from "@/components/panels";
 import { firstDeathObservable, getCensus, getMeta, getSurvival, type Census, type GroupSummary } from "@/lib/data";
-import { bucketNote } from "@/lib/census";
 import { medianText, pct, pEq } from "@/lib/format";
 import { launchpadIndex } from "@/lib/launchpads";
 import { LaunchpadLogo } from "@/components/LaunchpadLogo";
@@ -103,7 +102,7 @@ async function Launchpad({ params }: Pick<PageProps<"/launchpads/[id]">, "params
       )}
 
       {ownCensus && inCensusGroups && (
-        <ChartFrame eyebrow={`${entry.label} launches per hour`} takeaway={hourlyTakeaway(ownCensus, entry.label)} note={["Every token born on this launchpad", bucketNote(ownCensus.hours.length), "UTC"].filter(Boolean).join(" · ")}>
+        <ChartFrame eyebrow={`${entry.label} launches per hour`} takeaway={hourlyTakeaway(ownCensus, entry.label)} note="Every token born on this launchpad · UTC">
           <BirthsChart census={ownCensus} height={220} />
         </ChartFrame>
       )}

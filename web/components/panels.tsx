@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { bucketNote } from "@/lib/census";
 import type { Census, GroupSummary, Meta } from "@/lib/data";
 import { colorFor, fmtDay, OVERALL_COLOR, pct } from "@/lib/format";
 
@@ -182,9 +181,7 @@ function cohortTakeaway(weeks: GroupSummary[]): string | null {
 }
 
 function censusNote(c: Census): string {
-  const b = bucketNote(c.hours.length);
-  const per = b ? ` · ${b}` : "";
-  return `${c.hours_covered}h of complete hours${per} · times in UTC`;
+  return `${c.hours_covered}h of complete hours · times in UTC`;
 }
 
 function censusTakeaway(c: Census): string | null {

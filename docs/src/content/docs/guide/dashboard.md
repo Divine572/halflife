@@ -87,7 +87,17 @@ Counts **every** token born on a Solana launchpad (not just the sample), hour by
 
 ### New tokens per hour, by launchpad
 
-Stacked bars, one colour per launchpad, with logos in the legend. Over the first two days each bar is one hour. After that, so the bars stay wide enough to read, each bar is the average per hour over a block of 2, 3, 6, 12 or 24 hours, with each day labelled once on the axis. The footer says which block size is in use. Hover a bar for its breakdown. The takeaway gives the hourly average and the busiest single hour. *Other* covers launchpads outside the main list. Launchpad pages show the same chart for that launchpad alone.
+Stacked bars, one colour per launchpad, with logos in the legend. Hover a bar for its breakdown. The takeaway gives the hourly average and the busiest single hour. *Other* covers launchpads outside the main list.
+
+**Zooming.** Choose a window in three ways:
+
+- The **24h / 3d / 7d / All** buttons above the chart.
+- **Drag across the chart** to zoom into that stretch.
+- **Drag the handles** of the overview strip under the chart to resize the window, or drag the shaded middle to slide it along.
+
+**Reset zoom** returns to the whole period. The line under the chart says which window is shown. When the window is longer than two days, each bar is the average per hour over a block of 2, 3, 6, 12 or 24 hours, so bars stay wide enough to read. Zoom in to two days or less and each bar is a single hour.
+
+Launchpad pages show the same chart for that launchpad alone.
 
 ![New tokens per hour with the hover tooltip](../../../assets/screens/real-births-tooltip.png)
 
