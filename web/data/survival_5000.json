@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 5000,
- "n": 13175,
+ "n": 13181,
  "overall": {
   "label": "All tokens",
-  "n": 13175,
+  "n": 13181,
   "events": 9087,
   "max_followup_days": 9,
   "s_at": {
@@ -19,7 +19,7 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 13175,
+    "at_risk": 13181,
     "deaths": 0
    },
    {
@@ -43,7 +43,7 @@
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 13175,
+    "at_risk": 13181,
     "deaths": 0
    },
    {
@@ -63,7 +63,7 @@
  "by_launchpad": [
   {
    "label": "pump.fun",
-   "n": 7600,
+   "n": 7603,
    "events": 5162,
    "max_followup_days": 7,
    "s_at": {
@@ -79,7 +79,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 7600,
+     "at_risk": 7603,
      "deaths": 0
     },
     {
@@ -95,7 +95,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 7600,
+     "at_risk": 7603,
      "deaths": 0
     },
     {
@@ -108,7 +108,7 @@
   },
   {
    "label": "PumpSwap",
-   "n": 1820,
+   "n": 1822,
    "events": 1231,
    "max_followup_days": 8,
    "s_at": {
@@ -124,7 +124,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1820,
+     "at_risk": 1822,
      "deaths": 0
     },
     {
@@ -140,7 +140,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1820,
+     "at_risk": 1822,
      "deaths": 0
     },
     {
@@ -153,7 +153,7 @@
   },
   {
    "label": "Meteora DBC",
-   "n": 1414,
+   "n": 1415,
    "events": 972,
    "max_followup_days": 2,
    "s_at": {
@@ -169,7 +169,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1414,
+     "at_risk": 1415,
      "deaths": 0
     },
     {
@@ -185,7 +185,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1414,
+     "at_risk": 1415,
      "deaths": 0
     },
     {
@@ -619,7 +619,7 @@
   },
   {
    "label": "2026-12-07",
-   "n": 4065,
+   "n": 4071,
    "events": 0,
    "max_followup_days": 2,
    "s_at": {
@@ -635,7 +635,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 4065,
+     "at_risk": 4071,
      "deaths": 0
     }
    ],
@@ -643,7 +643,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 4065,
+     "at_risk": 4071,
      "deaths": 0
     }
    ]
