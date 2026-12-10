@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T04:05:16Z",
+ "generated_at": "2026-12-10T05:05:44Z",
  "obs_end": "2026-12-09",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,32 +21,32 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-10T03:56:38Z",
-  "pools_discovered": 476299,
-  "tokens_born_in_window": 443269,
-  "tokens_sampled": 13419,
+  "newest_pool_seen": "2026-12-10T04:56:42Z",
+  "pools_discovered": 478093,
+  "tokens_born_in_window": 444945,
+  "tokens_sampled": 13458,
   "tokens_with_lifecycle": 13181,
   "tokens_pre_cohort_excluded": 88,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 385732,
-    "sampled": 7762
+    "tokens": 387242,
+    "sampled": 7791
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 18924,
-    "sampled": 1848
+    "tokens": 19006,
+    "sampled": 1852
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 14182,
-    "sampled": 1427
+    "tokens": 14212,
+    "sampled": 1429
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 8779,
-    "sampled": 837
+    "tokens": 8810,
+    "sampled": 840
    },
    {
     "dex_id": "stonkfun",
@@ -55,7 +55,7 @@
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 3942,
+    "tokens": 3944,
     "sampled": 404
    },
    {
@@ -70,22 +70,22 @@
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 1000,
+    "tokens": 1005,
     "sampled": 84
    },
    {
     "dex_id": "raydium",
-    "tokens": 852,
-    "sampled": 90
+    "tokens": 861,
+    "sampled": 91
    },
    {
     "dex_id": "orca",
-    "tokens": 678,
+    "tokens": 681,
     "sampled": 68
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 629,
+    "tokens": 633,
     "sampled": 59
    },
    {
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 681,
-  "collector_late_arrivals": 88379,
+  "collector_runs": 685,
+  "collector_late_arrivals": 88401,
   "last_run": {
-   "finished": "2026-12-10T03:58:39Z",
+   "finished": "2026-12-10T04:58:26Z",
    "mode": "incremental",
    "ok": true
   }
