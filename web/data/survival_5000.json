@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 5000,
- "n": 17419,
+ "n": 17421,
  "overall": {
   "label": "All tokens",
-  "n": 17419,
+  "n": 17421,
   "events": 13159,
   "max_followup_days": 12,
   "s_at": {
@@ -19,7 +19,7 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 17419,
+    "at_risk": 17421,
     "deaths": 0
    },
    {
@@ -51,7 +51,7 @@
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 17419,
+    "at_risk": 17421,
     "deaths": 0
    },
    {
@@ -77,7 +77,7 @@
  "by_launchpad": [
   {
    "label": "pump.fun",
-   "n": 10240,
+   "n": 10242,
    "events": 7600,
    "max_followup_days": 8,
    "s_at": {
@@ -93,7 +93,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 10240,
+     "at_risk": 10242,
      "deaths": 0
     },
     {
@@ -109,7 +109,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 10240,
+     "at_risk": 10242,
      "deaths": 0
     },
     {
@@ -647,7 +647,7 @@
   },
   {
    "label": "2026-12-07",
-   "n": 8309,
+   "n": 8311,
    "events": 4053,
    "max_followup_days": 4,
    "s_at": {
@@ -663,7 +663,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 8309,
+     "at_risk": 8311,
      "deaths": 0
     },
     {
@@ -687,7 +687,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 8309,
+     "at_risk": 8311,
      "deaths": 0
     },
     {
