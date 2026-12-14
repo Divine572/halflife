@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 5000,
- "n": 18927,
+ "n": 18928,
  "overall": {
   "label": "All tokens",
-  "n": 18927,
+  "n": 18928,
   "events": 14503,
   "max_followup_days": 13,
   "s_at": {
@@ -19,7 +19,7 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 18927,
+    "at_risk": 18928,
     "deaths": 0
    },
    {
@@ -51,7 +51,7 @@
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 18927,
+    "at_risk": 18928,
     "deaths": 0
    },
    {
@@ -240,7 +240,7 @@
   },
   {
    "label": "Meteora",
-   "n": 1230,
+   "n": 1231,
    "events": 910,
    "max_followup_days": 8,
    "s_at": {
@@ -256,7 +256,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 1230,
+     "at_risk": 1231,
      "deaths": 0
     },
     {
@@ -272,7 +272,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 1230,
+     "at_risk": 1231,
      "deaths": 0
     },
     {
@@ -675,7 +675,7 @@
   },
   {
    "label": "2026-12-07",
-   "n": 9817,
+   "n": 9818,
    "events": 5397,
    "max_followup_days": 5,
    "s_at": {
@@ -691,7 +691,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 9817,
+     "at_risk": 9818,
      "deaths": 0
     },
     {
@@ -715,7 +715,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 9817,
+     "at_risk": 9818,
      "deaths": 0
     },
     {
