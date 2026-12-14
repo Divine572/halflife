@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:05:49Z",
+ "generated_at": "2026-12-14T09:05:47Z",
  "obs_end": "2026-12-13",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,41 +21,41 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-14T07:59:36Z",
-  "pools_discovered": 696223,
-  "tokens_born_in_window": 647334,
-  "tokens_sampled": 19366,
+  "newest_pool_seen": "2026-12-14T08:59:37Z",
+  "pools_discovered": 697440,
+  "tokens_born_in_window": 648461,
+  "tokens_sampled": 19401,
   "tokens_with_lifecycle": 18928,
   "tokens_pre_cohort_excluded": 120,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 566629,
-    "sampled": 11409
+    "tokens": 567577,
+    "sampled": 11429
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 27771,
-    "sampled": 2727
+    "tokens": 27861,
+    "sampled": 2737
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 18361,
-    "sampled": 1848
+    "tokens": 18387,
+    "sampled": 1849
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 13194,
-    "sampled": 1258
+    "tokens": 13232,
+    "sampled": 1260
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 6373,
-    "sampled": 623
+    "tokens": 6374,
+    "sampled": 624
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 6312,
+    "tokens": 6316,
     "sampled": 662
    },
    {
@@ -70,13 +70,13 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 1554,
+    "tokens": 1560,
     "sampled": 157
    },
    {
     "dex_id": "orca",
-    "tokens": 1113,
-    "sampled": 114
+    "tokens": 1127,
+    "sampled": 115
    },
    {
     "dex_id": "fluxbeam",
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 1081,
-  "collector_late_arrivals": 90950,
+  "collector_runs": 1085,
+  "collector_late_arrivals": 90965,
   "last_run": {
-   "finished": "2026-12-14T08:00:33Z",
+   "finished": "2026-12-14T09:01:01Z",
    "mode": "incremental",
    "ok": true
   }
