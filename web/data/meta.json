@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:06:05Z",
+ "generated_at": "2026-12-14T20:05:48Z",
  "obs_end": "2026-12-13",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,62 +21,62 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-14T18:59:17Z",
-  "pools_discovered": 719537,
-  "tokens_born_in_window": 668995,
-  "tokens_sampled": 20050,
+  "newest_pool_seen": "2026-12-14T19:59:19Z",
+  "pools_discovered": 723405,
+  "tokens_born_in_window": 672650,
+  "tokens_sampled": 20147,
   "tokens_with_lifecycle": 18928,
   "tokens_pre_cohort_excluded": 120,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 585541,
-    "sampled": 11808
+    "tokens": 588869,
+    "sampled": 11877
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 28874,
-    "sampled": 2856
+    "tokens": 28966,
+    "sampled": 2863
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 18791,
-    "sampled": 1893
+    "tokens": 18845,
+    "sampled": 1898
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 13798,
-    "sampled": 1307
+    "tokens": 13875,
+    "sampled": 1313
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 6561,
-    "sampled": 684
+    "tokens": 6623,
+    "sampled": 687
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 6519,
-    "sampled": 644
+    "tokens": 6534,
+    "sampled": 646
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 1809,
+    "tokens": 1816,
     "sampled": 188
    },
    {
     "dex_id": "letsbonk-fun",
-    "tokens": 1708,
-    "sampled": 178
+    "tokens": 1709,
+    "sampled": 179
    },
    {
     "dex_id": "raydium",
-    "tokens": 1599,
-    "sampled": 161
+    "tokens": 1608,
+    "sampled": 163
    },
    {
     "dex_id": "orca",
-    "tokens": 1163,
-    "sampled": 120
+    "tokens": 1170,
+    "sampled": 121
    },
    {
     "dex_id": "fluxbeam",
@@ -95,7 +95,7 @@
    },
    {
     "dex_id": "moonshot",
-    "tokens": 179,
+    "tokens": 180,
     "sampled": 15
    },
    {
@@ -110,8 +110,8 @@
    },
    {
     "dex_id": "manifest",
-    "tokens": 55,
-    "sampled": 4
+    "tokens": 57,
+    "sampled": 5
    },
    {
     "dex_id": "hadron",
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 1125,
-  "collector_late_arrivals": 91155,
+  "collector_runs": 1129,
+  "collector_late_arrivals": 91217,
   "last_run": {
-   "finished": "2026-12-14T19:02:05Z",
+   "finished": "2026-12-14T20:02:49Z",
    "mode": "incremental",
    "ok": true
   }
