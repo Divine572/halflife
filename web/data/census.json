@@ -1,14 +1,14 @@
 {
  "from": "2026-11-30T09:00:00Z",
- "to": "2026-12-14T17:00:00Z",
- "hours_covered": 344,
- "tokens": 615254,
- "tokens_per_day": 42925,
+ "to": "2026-12-14T18:00:00Z",
+ "hours_covered": 345,
+ "tokens": 618009,
+ "tokens_per_day": 42992,
  "groups": [
   "pump.fun",
   "Meteora DBC",
-  "stonk.fun",
   "LaunchLab",
+  "stonk.fun",
   "Bags",
   "letsbonk.fun",
   "Other"
@@ -16,32 +16,32 @@
  "launchpads": [
   {
    "launchpad": "pump.fun",
-   "tokens": 580124,
+   "tokens": 582733,
    "share": 0.9429
   },
   {
    "launchpad": "Meteora DBC",
-   "tokens": 18671,
+   "tokens": 18725,
    "share": 0.0303
   },
   {
-   "launchpad": "stonk.fun",
-   "tokens": 6487,
-   "share": 0.0105
+   "launchpad": "LaunchLab",
+   "tokens": 6533,
+   "share": 0.0106
   },
   {
-   "launchpad": "LaunchLab",
-   "tokens": 6486,
+   "launchpad": "stonk.fun",
+   "tokens": 6513,
    "share": 0.0105
   },
   {
    "launchpad": "Bags",
-   "tokens": 1788,
+   "tokens": 1799,
    "share": 0.0029
   },
   {
    "launchpad": "letsbonk.fun",
-   "tokens": 1698,
+   "tokens": 1706,
    "share": 0.0028
   }
  ],
@@ -50,8 +50,8 @@
    "t": "2026-11-30T09:00:00Z",
    "pump.fun": 1016,
    "Meteora DBC": 43,
-   "stonk.fun": 0,
    "LaunchLab": 3,
+   "stonk.fun": 0,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -60,8 +60,8 @@
    "t": "2026-11-30T10:00:00Z",
    "pump.fun": 1371,
    "Meteora DBC": 51,
-   "stonk.fun": 0,
    "LaunchLab": 12,
+   "stonk.fun": 0,
    "Bags": 1,
    "letsbonk.fun": 5,
    "Other": 0
@@ -70,8 +70,8 @@
    "t": "2026-11-30T11:00:00Z",
    "pump.fun": 1450,
    "Meteora DBC": 41,
-   "stonk.fun": 0,
    "LaunchLab": 8,
+   "stonk.fun": 0,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -80,8 +80,8 @@
    "t": "2026-11-30T12:00:00Z",
    "pump.fun": 1413,
    "Meteora DBC": 38,
-   "stonk.fun": 2,
    "LaunchLab": 16,
+   "stonk.fun": 2,
    "Bags": 3,
    "letsbonk.fun": 1,
    "Other": 0
@@ -90,8 +90,8 @@
    "t": "2026-11-30T13:00:00Z",
    "pump.fun": 1524,
    "Meteora DBC": 57,
-   "stonk.fun": 3,
    "LaunchLab": 12,
+   "stonk.fun": 3,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -100,8 +100,8 @@
    "t": "2026-11-30T14:00:00Z",
    "pump.fun": 1790,
    "Meteora DBC": 55,
-   "stonk.fun": 5,
    "LaunchLab": 25,
+   "stonk.fun": 5,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -110,8 +110,8 @@
    "t": "2026-11-30T15:00:00Z",
    "pump.fun": 1832,
    "Meteora DBC": 50,
-   "stonk.fun": 10,
    "LaunchLab": 38,
+   "stonk.fun": 10,
    "Bags": 5,
    "letsbonk.fun": 6,
    "Other": 0
@@ -120,8 +120,8 @@
    "t": "2026-11-30T16:00:00Z",
    "pump.fun": 2106,
    "Meteora DBC": 82,
-   "stonk.fun": 8,
    "LaunchLab": 44,
+   "stonk.fun": 8,
    "Bags": 3,
    "letsbonk.fun": 4,
    "Other": 0
@@ -130,8 +130,8 @@
    "t": "2026-11-30T17:00:00Z",
    "pump.fun": 2034,
    "Meteora DBC": 78,
-   "stonk.fun": 6,
    "LaunchLab": 28,
+   "stonk.fun": 6,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -140,8 +140,8 @@
    "t": "2026-11-30T18:00:00Z",
    "pump.fun": 2139,
    "Meteora DBC": 65,
-   "stonk.fun": 2,
    "LaunchLab": 24,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -150,8 +150,8 @@
    "t": "2026-11-30T19:00:00Z",
    "pump.fun": 2095,
    "Meteora DBC": 74,
-   "stonk.fun": 2,
    "LaunchLab": 30,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -160,8 +160,8 @@
    "t": "2026-11-30T20:00:00Z",
    "pump.fun": 2115,
    "Meteora DBC": 64,
-   "stonk.fun": 1,
    "LaunchLab": 15,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -170,8 +170,8 @@
    "t": "2026-11-30T21:00:00Z",
    "pump.fun": 2186,
    "Meteora DBC": 58,
-   "stonk.fun": 8,
    "LaunchLab": 15,
+   "stonk.fun": 8,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -180,8 +180,8 @@
    "t": "2026-11-30T22:00:00Z",
    "pump.fun": 2157,
    "Meteora DBC": 47,
-   "stonk.fun": 8,
    "LaunchLab": 16,
+   "stonk.fun": 8,
    "Bags": 1,
    "letsbonk.fun": 2,
    "Other": 0
@@ -190,8 +190,8 @@
    "t": "2026-11-30T23:00:00Z",
    "pump.fun": 2264,
    "Meteora DBC": 55,
-   "stonk.fun": 3,
    "LaunchLab": 9,
+   "stonk.fun": 3,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -200,8 +200,8 @@
    "t": "2026-12-01T00:00:00Z",
    "pump.fun": 2139,
    "Meteora DBC": 46,
-   "stonk.fun": 1,
    "LaunchLab": 19,
+   "stonk.fun": 1,
    "Bags": 12,
    "letsbonk.fun": 0,
    "Other": 0
@@ -210,8 +210,8 @@
    "t": "2026-12-01T01:00:00Z",
    "pump.fun": 1734,
    "Meteora DBC": 48,
-   "stonk.fun": 2,
    "LaunchLab": 43,
+   "stonk.fun": 2,
    "Bags": 10,
    "letsbonk.fun": 2,
    "Other": 0
@@ -220,8 +220,8 @@
    "t": "2026-12-01T02:00:00Z",
    "pump.fun": 1423,
    "Meteora DBC": 48,
-   "stonk.fun": 2,
    "LaunchLab": 20,
+   "stonk.fun": 2,
    "Bags": 6,
    "letsbonk.fun": 1,
    "Other": 0
@@ -230,8 +230,8 @@
    "t": "2026-12-01T03:00:00Z",
    "pump.fun": 1281,
    "Meteora DBC": 56,
-   "stonk.fun": 4,
    "LaunchLab": 8,
+   "stonk.fun": 4,
    "Bags": 12,
    "letsbonk.fun": 0,
    "Other": 0
@@ -240,8 +240,8 @@
    "t": "2026-12-01T04:00:00Z",
    "pump.fun": 1383,
    "Meteora DBC": 45,
-   "stonk.fun": 0,
    "LaunchLab": 2,
+   "stonk.fun": 0,
    "Bags": 10,
    "letsbonk.fun": 0,
    "Other": 0
@@ -250,8 +250,8 @@
    "t": "2026-12-01T05:00:00Z",
    "pump.fun": 1578,
    "Meteora DBC": 50,
-   "stonk.fun": 2,
    "LaunchLab": 2,
+   "stonk.fun": 2,
    "Bags": 9,
    "letsbonk.fun": 0,
    "Other": 0
@@ -260,8 +260,8 @@
    "t": "2026-12-01T06:00:00Z",
    "pump.fun": 1091,
    "Meteora DBC": 30,
-   "stonk.fun": 1,
    "LaunchLab": 1,
+   "stonk.fun": 1,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -270,8 +270,8 @@
    "t": "2026-12-01T07:00:00Z",
    "pump.fun": 1042,
    "Meteora DBC": 41,
-   "stonk.fun": 0,
    "LaunchLab": 2,
+   "stonk.fun": 0,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -280,8 +280,8 @@
    "t": "2026-12-01T08:00:00Z",
    "pump.fun": 900,
    "Meteora DBC": 49,
-   "stonk.fun": 3,
    "LaunchLab": 10,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -290,8 +290,8 @@
    "t": "2026-12-01T09:00:00Z",
    "pump.fun": 1061,
    "Meteora DBC": 55,
-   "stonk.fun": 2,
    "LaunchLab": 12,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -300,8 +300,8 @@
    "t": "2026-12-01T10:00:00Z",
    "pump.fun": 1184,
    "Meteora DBC": 53,
-   "stonk.fun": 2,
    "LaunchLab": 8,
+   "stonk.fun": 2,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -310,8 +310,8 @@
    "t": "2026-12-01T11:00:00Z",
    "pump.fun": 1181,
    "Meteora DBC": 48,
-   "stonk.fun": 1,
    "LaunchLab": 6,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -320,8 +320,8 @@
    "t": "2026-12-01T12:00:00Z",
    "pump.fun": 1719,
    "Meteora DBC": 42,
-   "stonk.fun": 2,
    "LaunchLab": 13,
+   "stonk.fun": 2,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -330,8 +330,8 @@
    "t": "2026-12-01T13:00:00Z",
    "pump.fun": 1519,
    "Meteora DBC": 56,
-   "stonk.fun": 1,
    "LaunchLab": 13,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -340,8 +340,8 @@
    "t": "2026-12-01T14:00:00Z",
    "pump.fun": 3185,
    "Meteora DBC": 66,
-   "stonk.fun": 0,
    "LaunchLab": 26,
+   "stonk.fun": 0,
    "Bags": 1,
    "letsbonk.fun": 6,
    "Other": 0
@@ -350,8 +350,8 @@
    "t": "2026-12-01T15:00:00Z",
    "pump.fun": 1786,
    "Meteora DBC": 65,
-   "stonk.fun": 154,
    "LaunchLab": 39,
+   "stonk.fun": 154,
    "Bags": 2,
    "letsbonk.fun": 27,
    "Other": 0
@@ -360,8 +360,8 @@
    "t": "2026-12-01T16:00:00Z",
    "pump.fun": 1718,
    "Meteora DBC": 47,
-   "stonk.fun": 33,
    "LaunchLab": 29,
+   "stonk.fun": 33,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -370,8 +370,8 @@
    "t": "2026-12-01T17:00:00Z",
    "pump.fun": 2049,
    "Meteora DBC": 65,
-   "stonk.fun": 36,
    "LaunchLab": 13,
+   "stonk.fun": 36,
    "Bags": 0,
    "letsbonk.fun": 5,
    "Other": 0
@@ -380,8 +380,8 @@
    "t": "2026-12-01T18:00:00Z",
    "pump.fun": 2388,
    "Meteora DBC": 60,
-   "stonk.fun": 28,
    "LaunchLab": 38,
+   "stonk.fun": 28,
    "Bags": 17,
    "letsbonk.fun": 0,
    "Other": 0
@@ -390,8 +390,8 @@
    "t": "2026-12-01T19:00:00Z",
    "pump.fun": 1824,
    "Meteora DBC": 80,
-   "stonk.fun": 24,
    "LaunchLab": 43,
+   "stonk.fun": 24,
    "Bags": 3,
    "letsbonk.fun": 1,
    "Other": 0
@@ -400,8 +400,8 @@
    "t": "2026-12-01T20:00:00Z",
    "pump.fun": 1706,
    "Meteora DBC": 88,
-   "stonk.fun": 141,
    "LaunchLab": 20,
+   "stonk.fun": 141,
    "Bags": 1,
    "letsbonk.fun": 1,
    "Other": 0
@@ -410,8 +410,8 @@
    "t": "2026-12-01T21:00:00Z",
    "pump.fun": 1871,
    "Meteora DBC": 94,
-   "stonk.fun": 212,
    "LaunchLab": 47,
+   "stonk.fun": 212,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -420,8 +420,8 @@
    "t": "2026-12-01T22:00:00Z",
    "pump.fun": 1822,
    "Meteora DBC": 100,
-   "stonk.fun": 68,
    "LaunchLab": 37,
+   "stonk.fun": 68,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -430,8 +430,8 @@
    "t": "2026-12-01T23:00:00Z",
    "pump.fun": 2547,
    "Meteora DBC": 77,
-   "stonk.fun": 182,
    "LaunchLab": 28,
+   "stonk.fun": 182,
    "Bags": 1,
    "letsbonk.fun": 17,
    "Other": 0
@@ -440,8 +440,8 @@
    "t": "2026-12-02T00:00:00Z",
    "pump.fun": 1966,
    "Meteora DBC": 66,
-   "stonk.fun": 40,
    "LaunchLab": 11,
+   "stonk.fun": 40,
    "Bags": 5,
    "letsbonk.fun": 90,
    "Other": 0
@@ -450,8 +450,8 @@
    "t": "2026-12-02T01:00:00Z",
    "pump.fun": 1462,
    "Meteora DBC": 81,
-   "stonk.fun": 16,
    "LaunchLab": 10,
+   "stonk.fun": 16,
    "Bags": 0,
    "letsbonk.fun": 26,
    "Other": 0
@@ -460,8 +460,8 @@
    "t": "2026-12-02T02:00:00Z",
    "pump.fun": 1298,
    "Meteora DBC": 82,
-   "stonk.fun": 9,
    "LaunchLab": 15,
+   "stonk.fun": 9,
    "Bags": 2,
    "letsbonk.fun": 121,
    "Other": 0
@@ -470,8 +470,8 @@
    "t": "2026-12-02T03:00:00Z",
    "pump.fun": 1038,
    "Meteora DBC": 54,
-   "stonk.fun": 4,
    "LaunchLab": 6,
+   "stonk.fun": 4,
    "Bags": 0,
    "letsbonk.fun": 346,
    "Other": 0
@@ -480,8 +480,8 @@
    "t": "2026-12-02T04:00:00Z",
    "pump.fun": 1183,
    "Meteora DBC": 54,
-   "stonk.fun": 6,
    "LaunchLab": 12,
+   "stonk.fun": 6,
    "Bags": 0,
    "letsbonk.fun": 239,
    "Other": 0
@@ -490,8 +490,8 @@
    "t": "2026-12-02T05:00:00Z",
    "pump.fun": 1047,
    "Meteora DBC": 57,
-   "stonk.fun": 7,
    "LaunchLab": 5,
+   "stonk.fun": 7,
    "Bags": 0,
    "letsbonk.fun": 98,
    "Other": 0
@@ -500,8 +500,8 @@
    "t": "2026-12-02T06:00:00Z",
    "pump.fun": 1074,
    "Meteora DBC": 33,
-   "stonk.fun": 7,
    "LaunchLab": 2,
+   "stonk.fun": 7,
    "Bags": 2,
    "letsbonk.fun": 30,
    "Other": 0
@@ -510,8 +510,8 @@
    "t": "2026-12-02T07:00:00Z",
    "pump.fun": 1014,
    "Meteora DBC": 41,
-   "stonk.fun": 3,
    "LaunchLab": 1,
+   "stonk.fun": 3,
    "Bags": 1,
    "letsbonk.fun": 7,
    "Other": 0
@@ -520,8 +520,8 @@
    "t": "2026-12-02T08:00:00Z",
    "pump.fun": 994,
    "Meteora DBC": 57,
-   "stonk.fun": 7,
    "LaunchLab": 3,
+   "stonk.fun": 7,
    "Bags": 0,
    "letsbonk.fun": 8,
    "Other": 0
@@ -530,8 +530,8 @@
    "t": "2026-12-02T09:00:00Z",
    "pump.fun": 1044,
    "Meteora DBC": 65,
-   "stonk.fun": 2,
    "LaunchLab": 6,
+   "stonk.fun": 2,
    "Bags": 1,
    "letsbonk.fun": 7,
    "Other": 0
@@ -540,8 +540,8 @@
    "t": "2026-12-02T10:00:00Z",
    "pump.fun": 1048,
    "Meteora DBC": 55,
-   "stonk.fun": 3,
    "LaunchLab": 12,
+   "stonk.fun": 3,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -550,8 +550,8 @@
    "t": "2026-12-02T11:00:00Z",
    "pump.fun": 1055,
    "Meteora DBC": 57,
-   "stonk.fun": 1,
    "LaunchLab": 8,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 7,
    "Other": 0
@@ -560,8 +560,8 @@
    "t": "2026-12-02T12:00:00Z",
    "pump.fun": 1305,
    "Meteora DBC": 39,
-   "stonk.fun": 3,
    "LaunchLab": 13,
+   "stonk.fun": 3,
    "Bags": 0,
    "letsbonk.fun": 6,
    "Other": 0
@@ -570,8 +570,8 @@
    "t": "2026-12-02T13:00:00Z",
    "pump.fun": 1669,
    "Meteora DBC": 63,
-   "stonk.fun": 3,
    "LaunchLab": 15,
+   "stonk.fun": 3,
    "Bags": 4,
    "letsbonk.fun": 14,
    "Other": 0
@@ -580,8 +580,8 @@
    "t": "2026-12-02T14:00:00Z",
    "pump.fun": 1987,
    "Meteora DBC": 65,
-   "stonk.fun": 8,
    "LaunchLab": 15,
+   "stonk.fun": 8,
    "Bags": 4,
    "letsbonk.fun": 3,
    "Other": 0
@@ -590,8 +590,8 @@
    "t": "2026-12-02T15:00:00Z",
    "pump.fun": 1697,
    "Meteora DBC": 58,
-   "stonk.fun": 90,
    "LaunchLab": 25,
+   "stonk.fun": 90,
    "Bags": 1,
    "letsbonk.fun": 13,
    "Other": 0
@@ -600,8 +600,8 @@
    "t": "2026-12-02T16:00:00Z",
    "pump.fun": 2200,
    "Meteora DBC": 70,
-   "stonk.fun": 16,
    "LaunchLab": 14,
+   "stonk.fun": 16,
    "Bags": 1,
    "letsbonk.fun": 22,
    "Other": 0
@@ -610,8 +610,8 @@
    "t": "2026-12-02T17:00:00Z",
    "pump.fun": 2074,
    "Meteora DBC": 67,
-   "stonk.fun": 12,
    "LaunchLab": 17,
+   "stonk.fun": 12,
    "Bags": 2,
    "letsbonk.fun": 23,
    "Other": 0
@@ -620,8 +620,8 @@
    "t": "2026-12-02T18:00:00Z",
    "pump.fun": 2109,
    "Meteora DBC": 60,
-   "stonk.fun": 27,
    "LaunchLab": 23,
+   "stonk.fun": 27,
    "Bags": 6,
    "letsbonk.fun": 20,
    "Other": 0
@@ -630,8 +630,8 @@
    "t": "2026-12-02T19:00:00Z",
    "pump.fun": 1986,
    "Meteora DBC": 85,
-   "stonk.fun": 9,
    "LaunchLab": 14,
+   "stonk.fun": 9,
    "Bags": 3,
    "letsbonk.fun": 3,
    "Other": 0
@@ -640,8 +640,8 @@
    "t": "2026-12-02T20:00:00Z",
    "pump.fun": 2171,
    "Meteora DBC": 86,
-   "stonk.fun": 214,
    "LaunchLab": 73,
+   "stonk.fun": 214,
    "Bags": 2,
    "letsbonk.fun": 13,
    "Other": 0
@@ -650,8 +650,8 @@
    "t": "2026-12-02T21:00:00Z",
    "pump.fun": 2364,
    "Meteora DBC": 105,
-   "stonk.fun": 229,
    "LaunchLab": 71,
+   "stonk.fun": 229,
    "Bags": 2,
    "letsbonk.fun": 3,
    "Other": 0
@@ -660,8 +660,8 @@
    "t": "2026-12-02T22:00:00Z",
    "pump.fun": 3182,
    "Meteora DBC": 89,
-   "stonk.fun": 113,
    "LaunchLab": 22,
+   "stonk.fun": 113,
    "Bags": 23,
    "letsbonk.fun": 2,
    "Other": 0
@@ -670,8 +670,8 @@
    "t": "2026-12-02T23:00:00Z",
    "pump.fun": 1805,
    "Meteora DBC": 68,
-   "stonk.fun": 124,
    "LaunchLab": 25,
+   "stonk.fun": 124,
    "Bags": 3,
    "letsbonk.fun": 3,
    "Other": 0
@@ -680,8 +680,8 @@
    "t": "2026-12-03T00:00:00Z",
    "pump.fun": 2187,
    "Meteora DBC": 46,
-   "stonk.fun": 132,
    "LaunchLab": 22,
+   "stonk.fun": 132,
    "Bags": 3,
    "letsbonk.fun": 2,
    "Other": 0
@@ -690,8 +690,8 @@
    "t": "2026-12-03T01:00:00Z",
    "pump.fun": 1406,
    "Meteora DBC": 54,
-   "stonk.fun": 155,
    "LaunchLab": 50,
+   "stonk.fun": 155,
    "Bags": 2,
    "letsbonk.fun": 1,
    "Other": 0
@@ -700,8 +700,8 @@
    "t": "2026-12-03T02:00:00Z",
    "pump.fun": 1473,
    "Meteora DBC": 69,
-   "stonk.fun": 166,
    "LaunchLab": 13,
+   "stonk.fun": 166,
    "Bags": 4,
    "letsbonk.fun": 2,
    "Other": 0
@@ -710,8 +710,8 @@
    "t": "2026-12-03T03:00:00Z",
    "pump.fun": 1427,
    "Meteora DBC": 64,
-   "stonk.fun": 140,
    "LaunchLab": 13,
+   "stonk.fun": 140,
    "Bags": 12,
    "letsbonk.fun": 2,
    "Other": 0
@@ -720,8 +720,8 @@
    "t": "2026-12-03T04:00:00Z",
    "pump.fun": 1180,
    "Meteora DBC": 56,
-   "stonk.fun": 59,
    "LaunchLab": 5,
+   "stonk.fun": 59,
    "Bags": 2,
    "letsbonk.fun": 3,
    "Other": 0
@@ -730,8 +730,8 @@
    "t": "2026-12-03T05:00:00Z",
    "pump.fun": 1237,
    "Meteora DBC": 44,
-   "stonk.fun": 16,
    "LaunchLab": 11,
+   "stonk.fun": 16,
    "Bags": 9,
    "letsbonk.fun": 1,
    "Other": 0
@@ -740,8 +740,8 @@
    "t": "2026-12-03T06:00:00Z",
    "pump.fun": 1227,
    "Meteora DBC": 48,
-   "stonk.fun": 53,
    "LaunchLab": 13,
+   "stonk.fun": 53,
    "Bags": 5,
    "letsbonk.fun": 35,
    "Other": 0
@@ -750,8 +750,8 @@
    "t": "2026-12-03T07:00:00Z",
    "pump.fun": 1206,
    "Meteora DBC": 49,
-   "stonk.fun": 19,
    "LaunchLab": 0,
+   "stonk.fun": 19,
    "Bags": 5,
    "letsbonk.fun": 11,
    "Other": 0
@@ -760,8 +760,8 @@
    "t": "2026-12-03T08:00:00Z",
    "pump.fun": 2218,
    "Meteora DBC": 51,
-   "stonk.fun": 40,
    "LaunchLab": 4,
+   "stonk.fun": 40,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -770,8 +770,8 @@
    "t": "2026-12-03T09:00:00Z",
    "pump.fun": 1043,
    "Meteora DBC": 49,
-   "stonk.fun": 50,
    "LaunchLab": 7,
+   "stonk.fun": 50,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -780,8 +780,8 @@
    "t": "2026-12-03T10:00:00Z",
    "pump.fun": 1132,
    "Meteora DBC": 60,
-   "stonk.fun": 31,
    "LaunchLab": 14,
+   "stonk.fun": 31,
    "Bags": 6,
    "letsbonk.fun": 2,
    "Other": 0
@@ -790,8 +790,8 @@
    "t": "2026-12-03T11:00:00Z",
    "pump.fun": 1320,
    "Meteora DBC": 51,
-   "stonk.fun": 26,
    "LaunchLab": 9,
+   "stonk.fun": 26,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -800,8 +800,8 @@
    "t": "2026-12-03T12:00:00Z",
    "pump.fun": 1247,
    "Meteora DBC": 49,
-   "stonk.fun": 32,
    "LaunchLab": 13,
+   "stonk.fun": 32,
    "Bags": 3,
    "letsbonk.fun": 1,
    "Other": 0
@@ -810,8 +810,8 @@
    "t": "2026-12-03T13:00:00Z",
    "pump.fun": 1486,
    "Meteora DBC": 85,
-   "stonk.fun": 34,
    "LaunchLab": 3,
+   "stonk.fun": 34,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -820,8 +820,8 @@
    "t": "2026-12-03T14:00:00Z",
    "pump.fun": 1680,
    "Meteora DBC": 73,
-   "stonk.fun": 29,
    "LaunchLab": 14,
+   "stonk.fun": 29,
    "Bags": 15,
    "letsbonk.fun": 0,
    "Other": 0
@@ -830,8 +830,8 @@
    "t": "2026-12-03T15:00:00Z",
    "pump.fun": 1584,
    "Meteora DBC": 66,
-   "stonk.fun": 92,
    "LaunchLab": 33,
+   "stonk.fun": 92,
    "Bags": 15,
    "letsbonk.fun": 2,
    "Other": 0
@@ -840,8 +840,8 @@
    "t": "2026-12-03T16:00:00Z",
    "pump.fun": 2119,
    "Meteora DBC": 67,
-   "stonk.fun": 116,
    "LaunchLab": 24,
+   "stonk.fun": 116,
    "Bags": 16,
    "letsbonk.fun": 0,
    "Other": 0
@@ -850,8 +850,8 @@
    "t": "2026-12-03T17:00:00Z",
    "pump.fun": 2143,
    "Meteora DBC": 72,
-   "stonk.fun": 141,
    "LaunchLab": 18,
+   "stonk.fun": 141,
    "Bags": 15,
    "letsbonk.fun": 4,
    "Other": 0
@@ -860,8 +860,8 @@
    "t": "2026-12-03T18:00:00Z",
    "pump.fun": 2194,
    "Meteora DBC": 69,
-   "stonk.fun": 59,
    "LaunchLab": 9,
+   "stonk.fun": 59,
    "Bags": 19,
    "letsbonk.fun": 0,
    "Other": 0
@@ -870,8 +870,8 @@
    "t": "2026-12-03T19:00:00Z",
    "pump.fun": 1883,
    "Meteora DBC": 86,
-   "stonk.fun": 78,
    "LaunchLab": 16,
+   "stonk.fun": 78,
    "Bags": 14,
    "letsbonk.fun": 0,
    "Other": 0
@@ -880,8 +880,8 @@
    "t": "2026-12-03T20:00:00Z",
    "pump.fun": 1832,
    "Meteora DBC": 82,
-   "stonk.fun": 27,
    "LaunchLab": 14,
+   "stonk.fun": 27,
    "Bags": 10,
    "letsbonk.fun": 9,
    "Other": 0
@@ -890,8 +890,8 @@
    "t": "2026-12-03T21:00:00Z",
    "pump.fun": 2073,
    "Meteora DBC": 89,
-   "stonk.fun": 28,
    "LaunchLab": 39,
+   "stonk.fun": 28,
    "Bags": 12,
    "letsbonk.fun": 8,
    "Other": 0
@@ -900,8 +900,8 @@
    "t": "2026-12-03T22:00:00Z",
    "pump.fun": 1942,
    "Meteora DBC": 69,
-   "stonk.fun": 40,
    "LaunchLab": 14,
+   "stonk.fun": 40,
    "Bags": 13,
    "letsbonk.fun": 23,
    "Other": 0
@@ -910,8 +910,8 @@
    "t": "2026-12-03T23:00:00Z",
    "pump.fun": 1945,
    "Meteora DBC": 54,
-   "stonk.fun": 18,
    "LaunchLab": 13,
+   "stonk.fun": 18,
    "Bags": 10,
    "letsbonk.fun": 0,
    "Other": 0
@@ -920,8 +920,8 @@
    "t": "2026-12-04T00:00:00Z",
    "pump.fun": 1871,
    "Meteora DBC": 49,
-   "stonk.fun": 15,
    "LaunchLab": 33,
+   "stonk.fun": 15,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -930,8 +930,8 @@
    "t": "2026-12-04T01:00:00Z",
    "pump.fun": 1595,
    "Meteora DBC": 55,
-   "stonk.fun": 7,
    "LaunchLab": 31,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 3,
    "Other": 0
@@ -940,8 +940,8 @@
    "t": "2026-12-04T02:00:00Z",
    "pump.fun": 1453,
    "Meteora DBC": 65,
-   "stonk.fun": 10,
    "LaunchLab": 13,
+   "stonk.fun": 10,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -950,8 +950,8 @@
    "t": "2026-12-04T03:00:00Z",
    "pump.fun": 1748,
    "Meteora DBC": 62,
-   "stonk.fun": 11,
    "LaunchLab": 8,
+   "stonk.fun": 11,
    "Bags": 2,
    "letsbonk.fun": 1,
    "Other": 0
@@ -960,8 +960,8 @@
    "t": "2026-12-04T04:00:00Z",
    "pump.fun": 1846,
    "Meteora DBC": 79,
-   "stonk.fun": 11,
    "LaunchLab": 11,
+   "stonk.fun": 11,
    "Bags": 4,
    "letsbonk.fun": 8,
    "Other": 0
@@ -970,8 +970,8 @@
    "t": "2026-12-04T05:00:00Z",
    "pump.fun": 1266,
    "Meteora DBC": 71,
-   "stonk.fun": 13,
    "LaunchLab": 3,
+   "stonk.fun": 13,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -980,8 +980,8 @@
    "t": "2026-12-04T06:00:00Z",
    "pump.fun": 1165,
    "Meteora DBC": 55,
-   "stonk.fun": 3,
    "LaunchLab": 3,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 3,
    "Other": 0
@@ -990,8 +990,8 @@
    "t": "2026-12-04T07:00:00Z",
    "pump.fun": 1402,
    "Meteora DBC": 62,
-   "stonk.fun": 4,
    "LaunchLab": 7,
+   "stonk.fun": 4,
    "Bags": 7,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1000,8 +1000,8 @@
    "t": "2026-12-04T08:00:00Z",
    "pump.fun": 1091,
    "Meteora DBC": 74,
-   "stonk.fun": 7,
    "LaunchLab": 1,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1010,8 +1010,8 @@
    "t": "2026-12-04T09:00:00Z",
    "pump.fun": 1200,
    "Meteora DBC": 60,
-   "stonk.fun": 8,
    "LaunchLab": 7,
+   "stonk.fun": 8,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1020,8 +1020,8 @@
    "t": "2026-12-04T10:00:00Z",
    "pump.fun": 1254,
    "Meteora DBC": 68,
-   "stonk.fun": 8,
    "LaunchLab": 12,
+   "stonk.fun": 8,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1030,8 +1030,8 @@
    "t": "2026-12-04T11:00:00Z",
    "pump.fun": 1417,
    "Meteora DBC": 58,
-   "stonk.fun": 3,
    "LaunchLab": 2,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1040,8 +1040,8 @@
    "t": "2026-12-04T12:00:00Z",
    "pump.fun": 1215,
    "Meteora DBC": 57,
-   "stonk.fun": 5,
    "LaunchLab": 11,
+   "stonk.fun": 5,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1050,8 +1050,8 @@
    "t": "2026-12-04T13:00:00Z",
    "pump.fun": 1092,
    "Meteora DBC": 68,
-   "stonk.fun": 1,
    "LaunchLab": 22,
+   "stonk.fun": 1,
    "Bags": 6,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1060,8 +1060,8 @@
    "t": "2026-12-04T14:00:00Z",
    "pump.fun": 1695,
    "Meteora DBC": 75,
-   "stonk.fun": 7,
    "LaunchLab": 39,
+   "stonk.fun": 7,
    "Bags": 6,
    "letsbonk.fun": 4,
    "Other": 0
@@ -1070,8 +1070,8 @@
    "t": "2026-12-04T15:00:00Z",
    "pump.fun": 1670,
    "Meteora DBC": 72,
-   "stonk.fun": 5,
    "LaunchLab": 35,
+   "stonk.fun": 5,
    "Bags": 6,
    "letsbonk.fun": 16,
    "Other": 0
@@ -1080,8 +1080,8 @@
    "t": "2026-12-04T16:00:00Z",
    "pump.fun": 1772,
    "Meteora DBC": 74,
-   "stonk.fun": 84,
    "LaunchLab": 17,
+   "stonk.fun": 84,
    "Bags": 7,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1090,8 +1090,8 @@
    "t": "2026-12-04T17:00:00Z",
    "pump.fun": 2206,
    "Meteora DBC": 74,
-   "stonk.fun": 26,
    "LaunchLab": 33,
+   "stonk.fun": 26,
    "Bags": 7,
    "letsbonk.fun": 7,
    "Other": 0
@@ -1100,8 +1100,8 @@
    "t": "2026-12-04T18:00:00Z",
    "pump.fun": 2286,
    "Meteora DBC": 65,
-   "stonk.fun": 17,
    "LaunchLab": 22,
+   "stonk.fun": 17,
    "Bags": 4,
    "letsbonk.fun": 11,
    "Other": 0
@@ -1110,8 +1110,8 @@
    "t": "2026-12-04T19:00:00Z",
    "pump.fun": 2258,
    "Meteora DBC": 58,
-   "stonk.fun": 35,
    "LaunchLab": 22,
+   "stonk.fun": 35,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1120,8 +1120,8 @@
    "t": "2026-12-04T20:00:00Z",
    "pump.fun": 2391,
    "Meteora DBC": 50,
-   "stonk.fun": 38,
    "LaunchLab": 27,
+   "stonk.fun": 38,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1130,8 +1130,8 @@
    "t": "2026-12-04T21:00:00Z",
    "pump.fun": 3031,
    "Meteora DBC": 73,
-   "stonk.fun": 147,
    "LaunchLab": 29,
+   "stonk.fun": 147,
    "Bags": 7,
    "letsbonk.fun": 14,
    "Other": 0
@@ -1140,8 +1140,8 @@
    "t": "2026-12-04T22:00:00Z",
    "pump.fun": 1914,
    "Meteora DBC": 76,
-   "stonk.fun": 37,
    "LaunchLab": 21,
+   "stonk.fun": 37,
    "Bags": 8,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1150,8 +1150,8 @@
    "t": "2026-12-04T23:00:00Z",
    "pump.fun": 2034,
    "Meteora DBC": 48,
-   "stonk.fun": 75,
    "LaunchLab": 23,
+   "stonk.fun": 75,
    "Bags": 1,
    "letsbonk.fun": 6,
    "Other": 0
@@ -1160,8 +1160,8 @@
    "t": "2026-12-05T00:00:00Z",
    "pump.fun": 2686,
    "Meteora DBC": 54,
-   "stonk.fun": 15,
    "LaunchLab": 14,
+   "stonk.fun": 15,
    "Bags": 0,
    "letsbonk.fun": 13,
    "Other": 0
@@ -1170,8 +1170,8 @@
    "t": "2026-12-05T01:00:00Z",
    "pump.fun": 1507,
    "Meteora DBC": 61,
-   "stonk.fun": 19,
    "LaunchLab": 19,
+   "stonk.fun": 19,
    "Bags": 4,
    "letsbonk.fun": 11,
    "Other": 0
@@ -1180,8 +1180,8 @@
    "t": "2026-12-05T02:00:00Z",
    "pump.fun": 1523,
    "Meteora DBC": 50,
-   "stonk.fun": 8,
    "LaunchLab": 13,
+   "stonk.fun": 8,
    "Bags": 7,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1190,8 +1190,8 @@
    "t": "2026-12-05T03:00:00Z",
    "pump.fun": 1470,
    "Meteora DBC": 51,
-   "stonk.fun": 15,
    "LaunchLab": 6,
+   "stonk.fun": 15,
    "Bags": 3,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1200,8 +1200,8 @@
    "t": "2026-12-05T04:00:00Z",
    "pump.fun": 1197,
    "Meteora DBC": 47,
-   "stonk.fun": 8,
    "LaunchLab": 6,
+   "stonk.fun": 8,
    "Bags": 4,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1210,8 +1210,8 @@
    "t": "2026-12-05T05:00:00Z",
    "pump.fun": 1376,
    "Meteora DBC": 39,
-   "stonk.fun": 1,
    "LaunchLab": 2,
+   "stonk.fun": 1,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1220,8 +1220,8 @@
    "t": "2026-12-05T06:00:00Z",
    "pump.fun": 1097,
    "Meteora DBC": 54,
-   "stonk.fun": 7,
    "LaunchLab": 4,
+   "stonk.fun": 7,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1230,8 +1230,8 @@
    "t": "2026-12-05T07:00:00Z",
    "pump.fun": 1573,
    "Meteora DBC": 56,
-   "stonk.fun": 5,
    "LaunchLab": 3,
+   "stonk.fun": 5,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1240,8 +1240,8 @@
    "t": "2026-12-05T08:00:00Z",
    "pump.fun": 975,
    "Meteora DBC": 51,
-   "stonk.fun": 1,
    "LaunchLab": 7,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1250,8 +1250,8 @@
    "t": "2026-12-05T09:00:00Z",
    "pump.fun": 810,
    "Meteora DBC": 55,
-   "stonk.fun": 4,
    "LaunchLab": 9,
+   "stonk.fun": 4,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1260,8 +1260,8 @@
    "t": "2026-12-05T10:00:00Z",
    "pump.fun": 1029,
    "Meteora DBC": 37,
-   "stonk.fun": 6,
    "LaunchLab": 6,
+   "stonk.fun": 6,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1270,8 +1270,8 @@
    "t": "2026-12-05T11:00:00Z",
    "pump.fun": 948,
    "Meteora DBC": 23,
-   "stonk.fun": 3,
    "LaunchLab": 1,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1280,8 +1280,8 @@
    "t": "2026-12-05T12:00:00Z",
    "pump.fun": 1097,
    "Meteora DBC": 27,
-   "stonk.fun": 5,
    "LaunchLab": 8,
+   "stonk.fun": 5,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1290,8 +1290,8 @@
    "t": "2026-12-05T13:00:00Z",
    "pump.fun": 1021,
    "Meteora DBC": 55,
-   "stonk.fun": 7,
    "LaunchLab": 3,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1300,8 +1300,8 @@
    "t": "2026-12-05T14:00:00Z",
    "pump.fun": 1552,
    "Meteora DBC": 52,
-   "stonk.fun": 11,
    "LaunchLab": 6,
+   "stonk.fun": 11,
    "Bags": 4,
    "letsbonk.fun": 6,
    "Other": 0
@@ -1310,8 +1310,8 @@
    "t": "2026-12-05T15:00:00Z",
    "pump.fun": 1283,
    "Meteora DBC": 51,
-   "stonk.fun": 33,
    "LaunchLab": 21,
+   "stonk.fun": 33,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1320,8 +1320,8 @@
    "t": "2026-12-05T16:00:00Z",
    "pump.fun": 1603,
    "Meteora DBC": 65,
-   "stonk.fun": 18,
    "LaunchLab": 20,
+   "stonk.fun": 18,
    "Bags": 3,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1330,8 +1330,8 @@
    "t": "2026-12-05T17:00:00Z",
    "pump.fun": 1598,
    "Meteora DBC": 66,
-   "stonk.fun": 6,
    "LaunchLab": 29,
+   "stonk.fun": 6,
    "Bags": 3,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1340,8 +1340,8 @@
    "t": "2026-12-05T18:00:00Z",
    "pump.fun": 1598,
    "Meteora DBC": 57,
-   "stonk.fun": 9,
    "LaunchLab": 23,
+   "stonk.fun": 9,
    "Bags": 9,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1350,8 +1350,8 @@
    "t": "2026-12-05T19:00:00Z",
    "pump.fun": 1821,
    "Meteora DBC": 66,
-   "stonk.fun": 20,
    "LaunchLab": 23,
+   "stonk.fun": 20,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1360,8 +1360,8 @@
    "t": "2026-12-05T20:00:00Z",
    "pump.fun": 1811,
    "Meteora DBC": 53,
-   "stonk.fun": 27,
    "LaunchLab": 17,
+   "stonk.fun": 27,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1370,8 +1370,8 @@
    "t": "2026-12-05T21:00:00Z",
    "pump.fun": 1830,
    "Meteora DBC": 90,
-   "stonk.fun": 19,
    "LaunchLab": 31,
+   "stonk.fun": 19,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1380,8 +1380,8 @@
    "t": "2026-12-05T22:00:00Z",
    "pump.fun": 1809,
    "Meteora DBC": 47,
-   "stonk.fun": 58,
    "LaunchLab": 19,
+   "stonk.fun": 58,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1390,8 +1390,8 @@
    "t": "2026-12-05T23:00:00Z",
    "pump.fun": 1446,
    "Meteora DBC": 39,
-   "stonk.fun": 20,
    "LaunchLab": 19,
+   "stonk.fun": 20,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1400,8 +1400,8 @@
    "t": "2026-12-06T00:00:00Z",
    "pump.fun": 2078,
    "Meteora DBC": 64,
-   "stonk.fun": 17,
    "LaunchLab": 23,
+   "stonk.fun": 17,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1410,8 +1410,8 @@
    "t": "2026-12-06T01:00:00Z",
    "pump.fun": 1532,
    "Meteora DBC": 72,
-   "stonk.fun": 57,
    "LaunchLab": 25,
+   "stonk.fun": 57,
    "Bags": 0,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1420,8 +1420,8 @@
    "t": "2026-12-06T02:00:00Z",
    "pump.fun": 1476,
    "Meteora DBC": 50,
-   "stonk.fun": 9,
    "LaunchLab": 5,
+   "stonk.fun": 9,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1430,8 +1430,8 @@
    "t": "2026-12-06T03:00:00Z",
    "pump.fun": 1437,
    "Meteora DBC": 60,
-   "stonk.fun": 9,
    "LaunchLab": 4,
+   "stonk.fun": 9,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1440,8 +1440,8 @@
    "t": "2026-12-06T04:00:00Z",
    "pump.fun": 1176,
    "Meteora DBC": 50,
-   "stonk.fun": 8,
    "LaunchLab": 4,
+   "stonk.fun": 8,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1450,8 +1450,8 @@
    "t": "2026-12-06T05:00:00Z",
    "pump.fun": 1121,
    "Meteora DBC": 50,
-   "stonk.fun": 6,
    "LaunchLab": 8,
+   "stonk.fun": 6,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1460,8 +1460,8 @@
    "t": "2026-12-06T06:00:00Z",
    "pump.fun": 1089,
    "Meteora DBC": 31,
-   "stonk.fun": 8,
    "LaunchLab": 3,
+   "stonk.fun": 8,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1470,8 +1470,8 @@
    "t": "2026-12-06T07:00:00Z",
    "pump.fun": 1168,
    "Meteora DBC": 47,
-   "stonk.fun": 6,
    "LaunchLab": 3,
+   "stonk.fun": 6,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1480,8 +1480,8 @@
    "t": "2026-12-06T08:00:00Z",
    "pump.fun": 1031,
    "Meteora DBC": 37,
-   "stonk.fun": 20,
    "LaunchLab": 2,
+   "stonk.fun": 20,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1490,8 +1490,8 @@
    "t": "2026-12-06T09:00:00Z",
    "pump.fun": 946,
    "Meteora DBC": 35,
-   "stonk.fun": 3,
    "LaunchLab": 5,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1500,8 +1500,8 @@
    "t": "2026-12-06T10:00:00Z",
    "pump.fun": 1215,
    "Meteora DBC": 61,
-   "stonk.fun": 3,
    "LaunchLab": 18,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1510,8 +1510,8 @@
    "t": "2026-12-06T11:00:00Z",
    "pump.fun": 1015,
    "Meteora DBC": 58,
-   "stonk.fun": 6,
    "LaunchLab": 5,
+   "stonk.fun": 6,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1520,8 +1520,8 @@
    "t": "2026-12-06T12:00:00Z",
    "pump.fun": 1024,
    "Meteora DBC": 41,
-   "stonk.fun": 4,
    "LaunchLab": 6,
+   "stonk.fun": 4,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1530,8 +1530,8 @@
    "t": "2026-12-06T13:00:00Z",
    "pump.fun": 1239,
    "Meteora DBC": 47,
-   "stonk.fun": 5,
    "LaunchLab": 4,
+   "stonk.fun": 5,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1540,8 +1540,8 @@
    "t": "2026-12-06T14:00:00Z",
    "pump.fun": 1467,
    "Meteora DBC": 64,
-   "stonk.fun": 7,
    "LaunchLab": 6,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1550,8 +1550,8 @@
    "t": "2026-12-06T15:00:00Z",
    "pump.fun": 1565,
    "Meteora DBC": 57,
-   "stonk.fun": 5,
    "LaunchLab": 11,
+   "stonk.fun": 5,
    "Bags": 11,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1560,8 +1560,8 @@
    "t": "2026-12-06T16:00:00Z",
    "pump.fun": 1465,
    "Meteora DBC": 63,
-   "stonk.fun": 10,
    "LaunchLab": 21,
+   "stonk.fun": 10,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1570,8 +1570,8 @@
    "t": "2026-12-06T17:00:00Z",
    "pump.fun": 1783,
    "Meteora DBC": 62,
-   "stonk.fun": 10,
    "LaunchLab": 18,
+   "stonk.fun": 10,
    "Bags": 5,
    "letsbonk.fun": 6,
    "Other": 0
@@ -1580,8 +1580,8 @@
    "t": "2026-12-06T18:00:00Z",
    "pump.fun": 1903,
    "Meteora DBC": 69,
-   "stonk.fun": 9,
    "LaunchLab": 20,
+   "stonk.fun": 9,
    "Bags": 3,
    "letsbonk.fun": 4,
    "Other": 0
@@ -1590,8 +1590,8 @@
    "t": "2026-12-06T19:00:00Z",
    "pump.fun": 2106,
    "Meteora DBC": 84,
-   "stonk.fun": 11,
    "LaunchLab": 17,
+   "stonk.fun": 11,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1600,8 +1600,8 @@
    "t": "2026-12-06T20:00:00Z",
    "pump.fun": 1995,
    "Meteora DBC": 72,
-   "stonk.fun": 8,
    "LaunchLab": 11,
+   "stonk.fun": 8,
    "Bags": 8,
    "letsbonk.fun": 11,
    "Other": 0
@@ -1610,8 +1610,8 @@
    "t": "2026-12-06T21:00:00Z",
    "pump.fun": 1651,
    "Meteora DBC": 68,
-   "stonk.fun": 23,
    "LaunchLab": 23,
+   "stonk.fun": 23,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1620,8 +1620,8 @@
    "t": "2026-12-06T22:00:00Z",
    "pump.fun": 1843,
    "Meteora DBC": 56,
-   "stonk.fun": 9,
    "LaunchLab": 24,
+   "stonk.fun": 9,
    "Bags": 5,
    "letsbonk.fun": 4,
    "Other": 0
@@ -1630,8 +1630,8 @@
    "t": "2026-12-06T23:00:00Z",
    "pump.fun": 2311,
    "Meteora DBC": 46,
-   "stonk.fun": 7,
    "LaunchLab": 10,
+   "stonk.fun": 7,
    "Bags": 6,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1640,8 +1640,8 @@
    "t": "2026-12-07T00:00:00Z",
    "pump.fun": 1684,
    "Meteora DBC": 38,
-   "stonk.fun": 8,
    "LaunchLab": 6,
+   "stonk.fun": 8,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1650,8 +1650,8 @@
    "t": "2026-12-07T01:00:00Z",
    "pump.fun": 1993,
    "Meteora DBC": 46,
-   "stonk.fun": 11,
    "LaunchLab": 10,
+   "stonk.fun": 11,
    "Bags": 2,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1660,8 +1660,8 @@
    "t": "2026-12-07T02:00:00Z",
    "pump.fun": 1444,
    "Meteora DBC": 74,
-   "stonk.fun": 11,
    "LaunchLab": 2,
+   "stonk.fun": 11,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1670,8 +1670,8 @@
    "t": "2026-12-07T03:00:00Z",
    "pump.fun": 1510,
    "Meteora DBC": 66,
-   "stonk.fun": 4,
    "LaunchLab": 2,
+   "stonk.fun": 4,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -1680,8 +1680,8 @@
    "t": "2026-12-07T04:00:00Z",
    "pump.fun": 1593,
    "Meteora DBC": 42,
-   "stonk.fun": 7,
    "LaunchLab": 8,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1690,8 +1690,8 @@
    "t": "2026-12-07T05:00:00Z",
    "pump.fun": 1223,
    "Meteora DBC": 44,
-   "stonk.fun": 4,
    "LaunchLab": 4,
+   "stonk.fun": 4,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1700,8 +1700,8 @@
    "t": "2026-12-07T06:00:00Z",
    "pump.fun": 1460,
    "Meteora DBC": 64,
-   "stonk.fun": 3,
    "LaunchLab": 8,
+   "stonk.fun": 3,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1710,8 +1710,8 @@
    "t": "2026-12-07T07:00:00Z",
    "pump.fun": 981,
    "Meteora DBC": 55,
-   "stonk.fun": 0,
    "LaunchLab": 3,
+   "stonk.fun": 0,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1720,8 +1720,8 @@
    "t": "2026-12-07T08:00:00Z",
    "pump.fun": 906,
    "Meteora DBC": 46,
-   "stonk.fun": 0,
    "LaunchLab": 3,
+   "stonk.fun": 0,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1730,8 +1730,8 @@
    "t": "2026-12-07T09:00:00Z",
    "pump.fun": 1461,
    "Meteora DBC": 45,
-   "stonk.fun": 3,
    "LaunchLab": 3,
+   "stonk.fun": 3,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1740,8 +1740,8 @@
    "t": "2026-12-07T10:00:00Z",
    "pump.fun": 1163,
    "Meteora DBC": 88,
-   "stonk.fun": 6,
    "LaunchLab": 8,
+   "stonk.fun": 6,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1750,8 +1750,8 @@
    "t": "2026-12-07T11:00:00Z",
    "pump.fun": 2024,
    "Meteora DBC": 56,
-   "stonk.fun": 4,
    "LaunchLab": 13,
+   "stonk.fun": 4,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1760,8 +1760,8 @@
    "t": "2026-12-07T12:00:00Z",
    "pump.fun": 1245,
    "Meteora DBC": 53,
-   "stonk.fun": 2,
    "LaunchLab": 5,
+   "stonk.fun": 2,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1770,8 +1770,8 @@
    "t": "2026-12-07T13:00:00Z",
    "pump.fun": 1346,
    "Meteora DBC": 64,
-   "stonk.fun": 1,
    "LaunchLab": 13,
+   "stonk.fun": 1,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1780,8 +1780,8 @@
    "t": "2026-12-07T14:00:00Z",
    "pump.fun": 1893,
    "Meteora DBC": 78,
-   "stonk.fun": 3,
    "LaunchLab": 16,
+   "stonk.fun": 3,
    "Bags": 4,
    "letsbonk.fun": 4,
    "Other": 0
@@ -1790,8 +1790,8 @@
    "t": "2026-12-07T15:00:00Z",
    "pump.fun": 1869,
    "Meteora DBC": 64,
-   "stonk.fun": 7,
    "LaunchLab": 22,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1800,8 +1800,8 @@
    "t": "2026-12-07T16:00:00Z",
    "pump.fun": 1823,
    "Meteora DBC": 60,
-   "stonk.fun": 10,
    "LaunchLab": 19,
+   "stonk.fun": 10,
    "Bags": 5,
    "letsbonk.fun": 12,
    "Other": 0
@@ -1810,8 +1810,8 @@
    "t": "2026-12-07T17:00:00Z",
    "pump.fun": 2275,
    "Meteora DBC": 74,
-   "stonk.fun": 76,
    "LaunchLab": 27,
+   "stonk.fun": 76,
    "Bags": 6,
    "letsbonk.fun": 12,
    "Other": 0
@@ -1820,8 +1820,8 @@
    "t": "2026-12-07T18:00:00Z",
    "pump.fun": 2420,
    "Meteora DBC": 80,
-   "stonk.fun": 4,
    "LaunchLab": 39,
+   "stonk.fun": 4,
    "Bags": 4,
    "letsbonk.fun": 9,
    "Other": 0
@@ -1830,8 +1830,8 @@
    "t": "2026-12-07T19:00:00Z",
    "pump.fun": 2017,
    "Meteora DBC": 77,
-   "stonk.fun": 40,
    "LaunchLab": 23,
+   "stonk.fun": 40,
    "Bags": 2,
    "letsbonk.fun": 4,
    "Other": 0
@@ -1840,8 +1840,8 @@
    "t": "2026-12-07T20:00:00Z",
    "pump.fun": 2013,
    "Meteora DBC": 85,
-   "stonk.fun": 21,
    "LaunchLab": 11,
+   "stonk.fun": 21,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1850,8 +1850,8 @@
    "t": "2026-12-07T21:00:00Z",
    "pump.fun": 2320,
    "Meteora DBC": 76,
-   "stonk.fun": 17,
    "LaunchLab": 31,
+   "stonk.fun": 17,
    "Bags": 2,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1860,8 +1860,8 @@
    "t": "2026-12-07T22:00:00Z",
    "pump.fun": 1770,
    "Meteora DBC": 65,
-   "stonk.fun": 8,
    "LaunchLab": 27,
+   "stonk.fun": 8,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1870,8 +1870,8 @@
    "t": "2026-12-07T23:00:00Z",
    "pump.fun": 1542,
    "Meteora DBC": 55,
-   "stonk.fun": 12,
    "LaunchLab": 16,
+   "stonk.fun": 12,
    "Bags": 3,
    "letsbonk.fun": 5,
    "Other": 0
@@ -1880,8 +1880,8 @@
    "t": "2026-12-08T00:00:00Z",
    "pump.fun": 1731,
    "Meteora DBC": 85,
-   "stonk.fun": 56,
    "LaunchLab": 52,
+   "stonk.fun": 56,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1890,8 +1890,8 @@
    "t": "2026-12-08T01:00:00Z",
    "pump.fun": 1640,
    "Meteora DBC": 62,
-   "stonk.fun": 27,
    "LaunchLab": 64,
+   "stonk.fun": 27,
    "Bags": 1,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1900,8 +1900,8 @@
    "t": "2026-12-08T02:00:00Z",
    "pump.fun": 1663,
    "Meteora DBC": 65,
-   "stonk.fun": 10,
    "LaunchLab": 39,
+   "stonk.fun": 10,
    "Bags": 1,
    "letsbonk.fun": 3,
    "Other": 0
@@ -1910,8 +1910,8 @@
    "t": "2026-12-08T03:00:00Z",
    "pump.fun": 1487,
    "Meteora DBC": 50,
-   "stonk.fun": 7,
    "LaunchLab": 11,
+   "stonk.fun": 7,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1920,8 +1920,8 @@
    "t": "2026-12-08T04:00:00Z",
    "pump.fun": 1394,
    "Meteora DBC": 73,
-   "stonk.fun": 5,
    "LaunchLab": 8,
+   "stonk.fun": 5,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1930,8 +1930,8 @@
    "t": "2026-12-08T05:00:00Z",
    "pump.fun": 1262,
    "Meteora DBC": 47,
-   "stonk.fun": 2,
    "LaunchLab": 6,
+   "stonk.fun": 2,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1940,8 +1940,8 @@
    "t": "2026-12-08T06:00:00Z",
    "pump.fun": 1097,
    "Meteora DBC": 101,
-   "stonk.fun": 0,
    "LaunchLab": 1,
+   "stonk.fun": 0,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1950,8 +1950,8 @@
    "t": "2026-12-08T07:00:00Z",
    "pump.fun": 1107,
    "Meteora DBC": 49,
-   "stonk.fun": 3,
    "LaunchLab": 5,
+   "stonk.fun": 3,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1960,8 +1960,8 @@
    "t": "2026-12-08T08:00:00Z",
    "pump.fun": 1045,
    "Meteora DBC": 56,
-   "stonk.fun": 1,
    "LaunchLab": 7,
+   "stonk.fun": 1,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1970,8 +1970,8 @@
    "t": "2026-12-08T09:00:00Z",
    "pump.fun": 973,
    "Meteora DBC": 47,
-   "stonk.fun": 2,
    "LaunchLab": 4,
+   "stonk.fun": 2,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -1980,8 +1980,8 @@
    "t": "2026-12-08T10:00:00Z",
    "pump.fun": 1028,
    "Meteora DBC": 43,
-   "stonk.fun": 1,
    "LaunchLab": 7,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -1990,8 +1990,8 @@
    "t": "2026-12-08T11:00:00Z",
    "pump.fun": 1182,
    "Meteora DBC": 37,
-   "stonk.fun": 1,
    "LaunchLab": 1,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2000,8 +2000,8 @@
    "t": "2026-12-08T12:00:00Z",
    "pump.fun": 1278,
    "Meteora DBC": 53,
-   "stonk.fun": 6,
    "LaunchLab": 16,
+   "stonk.fun": 6,
    "Bags": 7,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2010,8 +2010,8 @@
    "t": "2026-12-08T13:00:00Z",
    "pump.fun": 1323,
    "Meteora DBC": 76,
-   "stonk.fun": 14,
    "LaunchLab": 59,
+   "stonk.fun": 14,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2020,8 +2020,8 @@
    "t": "2026-12-08T14:00:00Z",
    "pump.fun": 2792,
    "Meteora DBC": 80,
-   "stonk.fun": 5,
    "LaunchLab": 29,
+   "stonk.fun": 5,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2030,8 +2030,8 @@
    "t": "2026-12-08T15:00:00Z",
    "pump.fun": 1788,
    "Meteora DBC": 91,
-   "stonk.fun": 19,
    "LaunchLab": 35,
+   "stonk.fun": 19,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2040,8 +2040,8 @@
    "t": "2026-12-08T16:00:00Z",
    "pump.fun": 2020,
    "Meteora DBC": 69,
-   "stonk.fun": 34,
    "LaunchLab": 53,
+   "stonk.fun": 34,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2050,8 +2050,8 @@
    "t": "2026-12-08T17:00:00Z",
    "pump.fun": 2060,
    "Meteora DBC": 91,
-   "stonk.fun": 11,
    "LaunchLab": 33,
+   "stonk.fun": 11,
    "Bags": 6,
    "letsbonk.fun": 13,
    "Other": 0
@@ -2060,8 +2060,8 @@
    "t": "2026-12-08T18:00:00Z",
    "pump.fun": 2366,
    "Meteora DBC": 73,
-   "stonk.fun": 16,
    "LaunchLab": 16,
+   "stonk.fun": 16,
    "Bags": 7,
    "letsbonk.fun": 8,
    "Other": 0
@@ -2070,8 +2070,8 @@
    "t": "2026-12-08T19:00:00Z",
    "pump.fun": 3085,
    "Meteora DBC": 73,
-   "stonk.fun": 28,
    "LaunchLab": 35,
+   "stonk.fun": 28,
    "Bags": 14,
    "letsbonk.fun": 6,
    "Other": 0
@@ -2080,8 +2080,8 @@
    "t": "2026-12-08T20:00:00Z",
    "pump.fun": 2113,
    "Meteora DBC": 83,
-   "stonk.fun": 30,
    "LaunchLab": 31,
+   "stonk.fun": 30,
    "Bags": 3,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2090,8 +2090,8 @@
    "t": "2026-12-08T21:00:00Z",
    "pump.fun": 2832,
    "Meteora DBC": 111,
-   "stonk.fun": 11,
    "LaunchLab": 19,
+   "stonk.fun": 11,
    "Bags": 6,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2100,8 +2100,8 @@
    "t": "2026-12-08T22:00:00Z",
    "pump.fun": 2063,
    "Meteora DBC": 85,
-   "stonk.fun": 7,
    "LaunchLab": 22,
+   "stonk.fun": 7,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2110,8 +2110,8 @@
    "t": "2026-12-08T23:00:00Z",
    "pump.fun": 2572,
    "Meteora DBC": 86,
-   "stonk.fun": 18,
    "LaunchLab": 44,
+   "stonk.fun": 18,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2120,8 +2120,8 @@
    "t": "2026-12-09T00:00:00Z",
    "pump.fun": 1932,
    "Meteora DBC": 44,
-   "stonk.fun": 3,
    "LaunchLab": 16,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 3,
    "Other": 0
@@ -2130,8 +2130,8 @@
    "t": "2026-12-09T01:00:00Z",
    "pump.fun": 1937,
    "Meteora DBC": 65,
-   "stonk.fun": 2,
    "LaunchLab": 11,
+   "stonk.fun": 2,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2140,8 +2140,8 @@
    "t": "2026-12-09T02:00:00Z",
    "pump.fun": 1780,
    "Meteora DBC": 48,
-   "stonk.fun": 6,
    "LaunchLab": 10,
+   "stonk.fun": 6,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2150,8 +2150,8 @@
    "t": "2026-12-09T03:00:00Z",
    "pump.fun": 1741,
    "Meteora DBC": 43,
-   "stonk.fun": 2,
    "LaunchLab": 2,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2160,8 +2160,8 @@
    "t": "2026-12-09T04:00:00Z",
    "pump.fun": 1453,
    "Meteora DBC": 39,
-   "stonk.fun": 12,
    "LaunchLab": 8,
+   "stonk.fun": 12,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2170,8 +2170,8 @@
    "t": "2026-12-09T05:00:00Z",
    "pump.fun": 1783,
    "Meteora DBC": 40,
-   "stonk.fun": 7,
    "LaunchLab": 9,
+   "stonk.fun": 7,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2180,8 +2180,8 @@
    "t": "2026-12-09T06:00:00Z",
    "pump.fun": 1562,
    "Meteora DBC": 42,
-   "stonk.fun": 2,
    "LaunchLab": 3,
+   "stonk.fun": 2,
    "Bags": 10,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2190,8 +2190,8 @@
    "t": "2026-12-09T07:00:00Z",
    "pump.fun": 1610,
    "Meteora DBC": 36,
-   "stonk.fun": 6,
    "LaunchLab": 4,
+   "stonk.fun": 6,
    "Bags": 20,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2200,8 +2200,8 @@
    "t": "2026-12-09T08:00:00Z",
    "pump.fun": 1461,
    "Meteora DBC": 57,
-   "stonk.fun": 1,
    "LaunchLab": 10,
+   "stonk.fun": 1,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2210,8 +2210,8 @@
    "t": "2026-12-09T09:00:00Z",
    "pump.fun": 1200,
    "Meteora DBC": 57,
-   "stonk.fun": 1,
    "LaunchLab": 5,
+   "stonk.fun": 1,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2220,8 +2220,8 @@
    "t": "2026-12-09T10:00:00Z",
    "pump.fun": 1474,
    "Meteora DBC": 59,
-   "stonk.fun": 2,
    "LaunchLab": 5,
+   "stonk.fun": 2,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2230,8 +2230,8 @@
    "t": "2026-12-09T11:00:00Z",
    "pump.fun": 1116,
    "Meteora DBC": 31,
-   "stonk.fun": 1,
    "LaunchLab": 2,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2240,8 +2240,8 @@
    "t": "2026-12-09T12:00:00Z",
    "pump.fun": 1340,
    "Meteora DBC": 43,
-   "stonk.fun": 1,
    "LaunchLab": 7,
+   "stonk.fun": 1,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2250,8 +2250,8 @@
    "t": "2026-12-09T13:00:00Z",
    "pump.fun": 1393,
    "Meteora DBC": 79,
-   "stonk.fun": 7,
    "LaunchLab": 9,
+   "stonk.fun": 7,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2260,8 +2260,8 @@
    "t": "2026-12-09T14:00:00Z",
    "pump.fun": 1547,
    "Meteora DBC": 59,
-   "stonk.fun": 34,
    "LaunchLab": 29,
+   "stonk.fun": 34,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2270,8 +2270,8 @@
    "t": "2026-12-09T15:00:00Z",
    "pump.fun": 1567,
    "Meteora DBC": 75,
-   "stonk.fun": 10,
    "LaunchLab": 21,
+   "stonk.fun": 10,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2280,8 +2280,8 @@
    "t": "2026-12-09T16:00:00Z",
    "pump.fun": 1928,
    "Meteora DBC": 52,
-   "stonk.fun": 11,
    "LaunchLab": 17,
+   "stonk.fun": 11,
    "Bags": 10,
    "letsbonk.fun": 8,
    "Other": 0
@@ -2290,8 +2290,8 @@
    "t": "2026-12-09T17:00:00Z",
    "pump.fun": 2057,
    "Meteora DBC": 88,
-   "stonk.fun": 11,
    "LaunchLab": 41,
+   "stonk.fun": 11,
    "Bags": 5,
    "letsbonk.fun": 13,
    "Other": 0
@@ -2300,8 +2300,8 @@
    "t": "2026-12-09T18:00:00Z",
    "pump.fun": 1935,
    "Meteora DBC": 94,
-   "stonk.fun": 8,
    "LaunchLab": 44,
+   "stonk.fun": 8,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2310,8 +2310,8 @@
    "t": "2026-12-09T19:00:00Z",
    "pump.fun": 1762,
    "Meteora DBC": 63,
-   "stonk.fun": 1,
    "LaunchLab": 27,
+   "stonk.fun": 1,
    "Bags": 7,
    "letsbonk.fun": 4,
    "Other": 0
@@ -2320,8 +2320,8 @@
    "t": "2026-12-09T20:00:00Z",
    "pump.fun": 622,
    "Meteora DBC": 33,
-   "stonk.fun": 1,
    "LaunchLab": 7,
+   "stonk.fun": 1,
    "Bags": 1,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2330,8 +2330,8 @@
    "t": "2026-12-09T21:00:00Z",
    "pump.fun": 1699,
    "Meteora DBC": 68,
-   "stonk.fun": 28,
    "LaunchLab": 36,
+   "stonk.fun": 28,
    "Bags": 0,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2340,8 +2340,8 @@
    "t": "2026-12-09T22:00:00Z",
    "pump.fun": 2202,
    "Meteora DBC": 102,
-   "stonk.fun": 6,
    "LaunchLab": 17,
+   "stonk.fun": 6,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2350,8 +2350,8 @@
    "t": "2026-12-09T23:00:00Z",
    "pump.fun": 1801,
    "Meteora DBC": 69,
-   "stonk.fun": 7,
    "LaunchLab": 24,
+   "stonk.fun": 7,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2360,8 +2360,8 @@
    "t": "2026-12-10T00:00:00Z",
    "pump.fun": 1941,
    "Meteora DBC": 33,
-   "stonk.fun": 11,
    "LaunchLab": 53,
+   "stonk.fun": 11,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2370,8 +2370,8 @@
    "t": "2026-12-10T01:00:00Z",
    "pump.fun": 2341,
    "Meteora DBC": 35,
-   "stonk.fun": 6,
    "LaunchLab": 12,
+   "stonk.fun": 6,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2380,8 +2380,8 @@
    "t": "2026-12-10T02:00:00Z",
    "pump.fun": 1678,
    "Meteora DBC": 38,
-   "stonk.fun": 2,
    "LaunchLab": 12,
+   "stonk.fun": 2,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2390,8 +2390,8 @@
    "t": "2026-12-10T03:00:00Z",
    "pump.fun": 1709,
    "Meteora DBC": 34,
-   "stonk.fun": 0,
    "LaunchLab": 3,
+   "stonk.fun": 0,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2400,8 +2400,8 @@
    "t": "2026-12-10T04:00:00Z",
    "pump.fun": 1493,
    "Meteora DBC": 30,
-   "stonk.fun": 0,
    "LaunchLab": 2,
+   "stonk.fun": 0,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2410,8 +2410,8 @@
    "t": "2026-12-10T05:00:00Z",
    "pump.fun": 1448,
    "Meteora DBC": 53,
-   "stonk.fun": 1,
    "LaunchLab": 5,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2420,8 +2420,8 @@
    "t": "2026-12-10T06:00:00Z",
    "pump.fun": 1310,
    "Meteora DBC": 41,
-   "stonk.fun": 7,
    "LaunchLab": 4,
+   "stonk.fun": 7,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2430,8 +2430,8 @@
    "t": "2026-12-10T07:00:00Z",
    "pump.fun": 1200,
    "Meteora DBC": 21,
-   "stonk.fun": 12,
    "LaunchLab": 10,
+   "stonk.fun": 12,
    "Bags": 3,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2440,8 +2440,8 @@
    "t": "2026-12-10T08:00:00Z",
    "pump.fun": 1086,
    "Meteora DBC": 22,
-   "stonk.fun": 5,
    "LaunchLab": 4,
+   "stonk.fun": 5,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2450,8 +2450,8 @@
    "t": "2026-12-10T09:00:00Z",
    "pump.fun": 1084,
    "Meteora DBC": 14,
-   "stonk.fun": 4,
    "LaunchLab": 13,
+   "stonk.fun": 4,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2460,8 +2460,8 @@
    "t": "2026-12-10T10:00:00Z",
    "pump.fun": 934,
    "Meteora DBC": 26,
-   "stonk.fun": 9,
    "LaunchLab": 4,
+   "stonk.fun": 9,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2470,8 +2470,8 @@
    "t": "2026-12-10T11:00:00Z",
    "pump.fun": 1156,
    "Meteora DBC": 33,
-   "stonk.fun": 3,
    "LaunchLab": 4,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2480,8 +2480,8 @@
    "t": "2026-12-10T12:00:00Z",
    "pump.fun": 1328,
    "Meteora DBC": 52,
-   "stonk.fun": 9,
    "LaunchLab": 4,
+   "stonk.fun": 9,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2490,8 +2490,8 @@
    "t": "2026-12-10T13:00:00Z",
    "pump.fun": 1497,
    "Meteora DBC": 55,
-   "stonk.fun": 15,
    "LaunchLab": 7,
+   "stonk.fun": 15,
    "Bags": 6,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2500,8 +2500,8 @@
    "t": "2026-12-10T14:00:00Z",
    "pump.fun": 2133,
    "Meteora DBC": 50,
-   "stonk.fun": 7,
    "LaunchLab": 29,
+   "stonk.fun": 7,
    "Bags": 9,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2510,8 +2510,8 @@
    "t": "2026-12-10T15:00:00Z",
    "pump.fun": 1998,
    "Meteora DBC": 86,
-   "stonk.fun": 20,
    "LaunchLab": 47,
+   "stonk.fun": 20,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2520,8 +2520,8 @@
    "t": "2026-12-10T16:00:00Z",
    "pump.fun": 2356,
    "Meteora DBC": 55,
-   "stonk.fun": 68,
    "LaunchLab": 32,
+   "stonk.fun": 68,
    "Bags": 6,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2530,8 +2530,8 @@
    "t": "2026-12-10T17:00:00Z",
    "pump.fun": 2110,
    "Meteora DBC": 43,
-   "stonk.fun": 39,
    "LaunchLab": 29,
+   "stonk.fun": 39,
    "Bags": 7,
    "letsbonk.fun": 4,
    "Other": 0
@@ -2540,8 +2540,8 @@
    "t": "2026-12-10T18:00:00Z",
    "pump.fun": 2092,
    "Meteora DBC": 53,
-   "stonk.fun": 25,
    "LaunchLab": 27,
+   "stonk.fun": 25,
    "Bags": 7,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2550,8 +2550,8 @@
    "t": "2026-12-10T19:00:00Z",
    "pump.fun": 2116,
    "Meteora DBC": 55,
-   "stonk.fun": 40,
    "LaunchLab": 30,
+   "stonk.fun": 40,
    "Bags": 9,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2560,8 +2560,8 @@
    "t": "2026-12-10T20:00:00Z",
    "pump.fun": 1857,
    "Meteora DBC": 67,
-   "stonk.fun": 9,
    "LaunchLab": 21,
+   "stonk.fun": 9,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2570,8 +2570,8 @@
    "t": "2026-12-10T21:00:00Z",
    "pump.fun": 1891,
    "Meteora DBC": 71,
-   "stonk.fun": 24,
    "LaunchLab": 46,
+   "stonk.fun": 24,
    "Bags": 11,
    "letsbonk.fun": 7,
    "Other": 0
@@ -2580,8 +2580,8 @@
    "t": "2026-12-10T22:00:00Z",
    "pump.fun": 2012,
    "Meteora DBC": 100,
-   "stonk.fun": 2,
    "LaunchLab": 30,
+   "stonk.fun": 2,
    "Bags": 4,
    "letsbonk.fun": 3,
    "Other": 0
@@ -2590,8 +2590,8 @@
    "t": "2026-12-10T23:00:00Z",
    "pump.fun": 1810,
    "Meteora DBC": 49,
-   "stonk.fun": 5,
    "LaunchLab": 46,
+   "stonk.fun": 5,
    "Bags": 6,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2600,8 +2600,8 @@
    "t": "2026-12-11T00:00:00Z",
    "pump.fun": 1836,
    "Meteora DBC": 38,
-   "stonk.fun": 5,
    "LaunchLab": 49,
+   "stonk.fun": 5,
    "Bags": 0,
    "letsbonk.fun": 6,
    "Other": 0
@@ -2610,8 +2610,8 @@
    "t": "2026-12-11T01:00:00Z",
    "pump.fun": 1964,
    "Meteora DBC": 48,
-   "stonk.fun": 9,
    "LaunchLab": 28,
+   "stonk.fun": 9,
    "Bags": 1,
    "letsbonk.fun": 7,
    "Other": 0
@@ -2620,8 +2620,8 @@
    "t": "2026-12-11T02:00:00Z",
    "pump.fun": 1948,
    "Meteora DBC": 42,
-   "stonk.fun": 9,
    "LaunchLab": 15,
+   "stonk.fun": 9,
    "Bags": 3,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2630,8 +2630,8 @@
    "t": "2026-12-11T03:00:00Z",
    "pump.fun": 1491,
    "Meteora DBC": 41,
-   "stonk.fun": 2,
    "LaunchLab": 10,
+   "stonk.fun": 2,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2640,8 +2640,8 @@
    "t": "2026-12-11T04:00:00Z",
    "pump.fun": 1548,
    "Meteora DBC": 27,
-   "stonk.fun": 5,
    "LaunchLab": 11,
+   "stonk.fun": 5,
    "Bags": 29,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2650,8 +2650,8 @@
    "t": "2026-12-11T05:00:00Z",
    "pump.fun": 1707,
    "Meteora DBC": 27,
-   "stonk.fun": 13,
    "LaunchLab": 6,
+   "stonk.fun": 13,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2660,8 +2660,8 @@
    "t": "2026-12-11T06:00:00Z",
    "pump.fun": 1416,
    "Meteora DBC": 21,
-   "stonk.fun": 3,
    "LaunchLab": 5,
+   "stonk.fun": 3,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2670,8 +2670,8 @@
    "t": "2026-12-11T07:00:00Z",
    "pump.fun": 1217,
    "Meteora DBC": 17,
-   "stonk.fun": 3,
    "LaunchLab": 3,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2680,8 +2680,8 @@
    "t": "2026-12-11T08:00:00Z",
    "pump.fun": 1093,
    "Meteora DBC": 19,
-   "stonk.fun": 4,
    "LaunchLab": 6,
+   "stonk.fun": 4,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2690,8 +2690,8 @@
    "t": "2026-12-11T09:00:00Z",
    "pump.fun": 1224,
    "Meteora DBC": 31,
-   "stonk.fun": 6,
    "LaunchLab": 3,
+   "stonk.fun": 6,
    "Bags": 6,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2700,8 +2700,8 @@
    "t": "2026-12-11T10:00:00Z",
    "pump.fun": 1716,
    "Meteora DBC": 38,
-   "stonk.fun": 3,
    "LaunchLab": 10,
+   "stonk.fun": 3,
    "Bags": 11,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2710,8 +2710,8 @@
    "t": "2026-12-11T11:00:00Z",
    "pump.fun": 1208,
    "Meteora DBC": 28,
-   "stonk.fun": 12,
    "LaunchLab": 17,
+   "stonk.fun": 12,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2720,8 +2720,8 @@
    "t": "2026-12-11T12:00:00Z",
    "pump.fun": 1289,
    "Meteora DBC": 44,
-   "stonk.fun": 0,
    "LaunchLab": 6,
+   "stonk.fun": 0,
    "Bags": 11,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2730,8 +2730,8 @@
    "t": "2026-12-11T13:00:00Z",
    "pump.fun": 1737,
    "Meteora DBC": 48,
-   "stonk.fun": 3,
    "LaunchLab": 12,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2740,8 +2740,8 @@
    "t": "2026-12-11T14:00:00Z",
    "pump.fun": 2283,
    "Meteora DBC": 72,
-   "stonk.fun": 7,
    "LaunchLab": 22,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2750,8 +2750,8 @@
    "t": "2026-12-11T15:00:00Z",
    "pump.fun": 1972,
    "Meteora DBC": 68,
-   "stonk.fun": 2,
    "LaunchLab": 22,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2760,8 +2760,8 @@
    "t": "2026-12-11T16:00:00Z",
    "pump.fun": 2488,
    "Meteora DBC": 54,
-   "stonk.fun": 6,
    "LaunchLab": 37,
+   "stonk.fun": 6,
    "Bags": 5,
    "letsbonk.fun": 3,
    "Other": 0
@@ -2770,8 +2770,8 @@
    "t": "2026-12-11T17:00:00Z",
    "pump.fun": 2752,
    "Meteora DBC": 54,
-   "stonk.fun": 2,
    "LaunchLab": 24,
+   "stonk.fun": 2,
    "Bags": 8,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2780,8 +2780,8 @@
    "t": "2026-12-11T18:00:00Z",
    "pump.fun": 2666,
    "Meteora DBC": 63,
-   "stonk.fun": 19,
    "LaunchLab": 32,
+   "stonk.fun": 19,
    "Bags": 15,
    "letsbonk.fun": 15,
    "Other": 0
@@ -2790,8 +2790,8 @@
    "t": "2026-12-11T19:00:00Z",
    "pump.fun": 2528,
    "Meteora DBC": 43,
-   "stonk.fun": 4,
    "LaunchLab": 26,
+   "stonk.fun": 4,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2800,8 +2800,8 @@
    "t": "2026-12-11T20:00:00Z",
    "pump.fun": 2157,
    "Meteora DBC": 38,
-   "stonk.fun": 5,
    "LaunchLab": 62,
+   "stonk.fun": 5,
    "Bags": 22,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2810,8 +2810,8 @@
    "t": "2026-12-11T21:00:00Z",
    "pump.fun": 2699,
    "Meteora DBC": 42,
-   "stonk.fun": 7,
    "LaunchLab": 29,
+   "stonk.fun": 7,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2820,8 +2820,8 @@
    "t": "2026-12-11T22:00:00Z",
    "pump.fun": 2624,
    "Meteora DBC": 39,
-   "stonk.fun": 12,
    "LaunchLab": 35,
+   "stonk.fun": 12,
    "Bags": 15,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2830,8 +2830,8 @@
    "t": "2026-12-11T23:00:00Z",
    "pump.fun": 2324,
    "Meteora DBC": 45,
-   "stonk.fun": 33,
    "LaunchLab": 67,
+   "stonk.fun": 33,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2840,8 +2840,8 @@
    "t": "2026-12-12T00:00:00Z",
    "pump.fun": 1971,
    "Meteora DBC": 25,
-   "stonk.fun": 48,
    "LaunchLab": 64,
+   "stonk.fun": 48,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2850,8 +2850,8 @@
    "t": "2026-12-12T01:00:00Z",
    "pump.fun": 2243,
    "Meteora DBC": 38,
-   "stonk.fun": 10,
    "LaunchLab": 30,
+   "stonk.fun": 10,
    "Bags": 4,
    "letsbonk.fun": 2,
    "Other": 0
@@ -2860,8 +2860,8 @@
    "t": "2026-12-12T02:00:00Z",
    "pump.fun": 1905,
    "Meteora DBC": 39,
-   "stonk.fun": 7,
    "LaunchLab": 18,
+   "stonk.fun": 7,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2870,8 +2870,8 @@
    "t": "2026-12-12T03:00:00Z",
    "pump.fun": 1460,
    "Meteora DBC": 21,
-   "stonk.fun": 6,
    "LaunchLab": 14,
+   "stonk.fun": 6,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2880,8 +2880,8 @@
    "t": "2026-12-12T04:00:00Z",
    "pump.fun": 1443,
    "Meteora DBC": 12,
-   "stonk.fun": 7,
    "LaunchLab": 4,
+   "stonk.fun": 7,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2890,8 +2890,8 @@
    "t": "2026-12-12T05:00:00Z",
    "pump.fun": 1381,
    "Meteora DBC": 19,
-   "stonk.fun": 10,
    "LaunchLab": 9,
+   "stonk.fun": 10,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2900,8 +2900,8 @@
    "t": "2026-12-12T06:00:00Z",
    "pump.fun": 1243,
    "Meteora DBC": 20,
-   "stonk.fun": 2,
    "LaunchLab": 5,
+   "stonk.fun": 2,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2910,8 +2910,8 @@
    "t": "2026-12-12T07:00:00Z",
    "pump.fun": 1274,
    "Meteora DBC": 34,
-   "stonk.fun": 7,
    "LaunchLab": 12,
+   "stonk.fun": 7,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2920,8 +2920,8 @@
    "t": "2026-12-12T08:00:00Z",
    "pump.fun": 1343,
    "Meteora DBC": 28,
-   "stonk.fun": 1,
    "LaunchLab": 9,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2930,8 +2930,8 @@
    "t": "2026-12-12T09:00:00Z",
    "pump.fun": 1566,
    "Meteora DBC": 24,
-   "stonk.fun": 8,
    "LaunchLab": 13,
+   "stonk.fun": 8,
    "Bags": 4,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2940,8 +2940,8 @@
    "t": "2026-12-12T10:00:00Z",
    "pump.fun": 1316,
    "Meteora DBC": 37,
-   "stonk.fun": 6,
    "LaunchLab": 9,
+   "stonk.fun": 6,
    "Bags": 8,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2950,8 +2950,8 @@
    "t": "2026-12-12T11:00:00Z",
    "pump.fun": 1204,
    "Meteora DBC": 42,
-   "stonk.fun": 3,
    "LaunchLab": 11,
+   "stonk.fun": 3,
    "Bags": 10,
    "letsbonk.fun": 1,
    "Other": 0
@@ -2960,8 +2960,8 @@
    "t": "2026-12-12T12:00:00Z",
    "pump.fun": 1403,
    "Meteora DBC": 57,
-   "stonk.fun": 4,
    "LaunchLab": 14,
+   "stonk.fun": 4,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2970,8 +2970,8 @@
    "t": "2026-12-12T13:00:00Z",
    "pump.fun": 1523,
    "Meteora DBC": 44,
-   "stonk.fun": 2,
    "LaunchLab": 16,
+   "stonk.fun": 2,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2980,8 +2980,8 @@
    "t": "2026-12-12T14:00:00Z",
    "pump.fun": 1798,
    "Meteora DBC": 59,
-   "stonk.fun": 3,
    "LaunchLab": 41,
+   "stonk.fun": 3,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -2990,8 +2990,8 @@
    "t": "2026-12-12T15:00:00Z",
    "pump.fun": 2381,
    "Meteora DBC": 53,
-   "stonk.fun": 7,
    "LaunchLab": 55,
+   "stonk.fun": 7,
    "Bags": 9,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3000,8 +3000,8 @@
    "t": "2026-12-12T16:00:00Z",
    "pump.fun": 2256,
    "Meteora DBC": 42,
-   "stonk.fun": 22,
    "LaunchLab": 39,
+   "stonk.fun": 22,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3010,8 +3010,8 @@
    "t": "2026-12-12T17:00:00Z",
    "pump.fun": 2658,
    "Meteora DBC": 50,
-   "stonk.fun": 19,
    "LaunchLab": 24,
+   "stonk.fun": 19,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3020,8 +3020,8 @@
    "t": "2026-12-12T18:00:00Z",
    "pump.fun": 2741,
    "Meteora DBC": 65,
-   "stonk.fun": 11,
    "LaunchLab": 38,
+   "stonk.fun": 11,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3030,8 +3030,8 @@
    "t": "2026-12-12T19:00:00Z",
    "pump.fun": 2432,
    "Meteora DBC": 61,
-   "stonk.fun": 7,
    "LaunchLab": 27,
+   "stonk.fun": 7,
    "Bags": 8,
    "letsbonk.fun": 2,
    "Other": 0
@@ -3040,8 +3040,8 @@
    "t": "2026-12-12T20:00:00Z",
    "pump.fun": 2584,
    "Meteora DBC": 35,
-   "stonk.fun": 32,
    "LaunchLab": 48,
+   "stonk.fun": 32,
    "Bags": 5,
    "letsbonk.fun": 2,
    "Other": 0
@@ -3050,8 +3050,8 @@
    "t": "2026-12-12T21:00:00Z",
    "pump.fun": 2625,
    "Meteora DBC": 52,
-   "stonk.fun": 4,
    "LaunchLab": 26,
+   "stonk.fun": 4,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3060,8 +3060,8 @@
    "t": "2026-12-12T22:00:00Z",
    "pump.fun": 3068,
    "Meteora DBC": 43,
-   "stonk.fun": 7,
    "LaunchLab": 29,
+   "stonk.fun": 7,
    "Bags": 17,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3070,8 +3070,8 @@
    "t": "2026-12-12T23:00:00Z",
    "pump.fun": 2545,
    "Meteora DBC": 21,
-   "stonk.fun": 5,
    "LaunchLab": 33,
+   "stonk.fun": 5,
    "Bags": 13,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3080,8 +3080,8 @@
    "t": "2026-12-13T00:00:00Z",
    "pump.fun": 1958,
    "Meteora DBC": 15,
-   "stonk.fun": 1,
    "LaunchLab": 26,
+   "stonk.fun": 1,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3090,8 +3090,8 @@
    "t": "2026-12-13T01:00:00Z",
    "pump.fun": 1853,
    "Meteora DBC": 138,
-   "stonk.fun": 1,
    "LaunchLab": 44,
+   "stonk.fun": 1,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3100,8 +3100,8 @@
    "t": "2026-12-13T02:00:00Z",
    "pump.fun": 1668,
    "Meteora DBC": 41,
-   "stonk.fun": 35,
    "LaunchLab": 42,
+   "stonk.fun": 35,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3110,8 +3110,8 @@
    "t": "2026-12-13T03:00:00Z",
    "pump.fun": 1791,
    "Meteora DBC": 32,
-   "stonk.fun": 1,
    "LaunchLab": 16,
+   "stonk.fun": 1,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3120,8 +3120,8 @@
    "t": "2026-12-13T04:00:00Z",
    "pump.fun": 1755,
    "Meteora DBC": 26,
-   "stonk.fun": 0,
    "LaunchLab": 11,
+   "stonk.fun": 0,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3130,8 +3130,8 @@
    "t": "2026-12-13T05:00:00Z",
    "pump.fun": 1510,
    "Meteora DBC": 38,
-   "stonk.fun": 1,
    "LaunchLab": 6,
+   "stonk.fun": 1,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3140,8 +3140,8 @@
    "t": "2026-12-13T06:00:00Z",
    "pump.fun": 1197,
    "Meteora DBC": 48,
-   "stonk.fun": 1,
    "LaunchLab": 10,
+   "stonk.fun": 1,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3150,8 +3150,8 @@
    "t": "2026-12-13T07:00:00Z",
    "pump.fun": 1183,
    "Meteora DBC": 24,
-   "stonk.fun": 0,
    "LaunchLab": 2,
+   "stonk.fun": 0,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3160,8 +3160,8 @@
    "t": "2026-12-13T08:00:00Z",
    "pump.fun": 1210,
    "Meteora DBC": 26,
-   "stonk.fun": 8,
    "LaunchLab": 13,
+   "stonk.fun": 8,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3170,8 +3170,8 @@
    "t": "2026-12-13T09:00:00Z",
    "pump.fun": 1168,
    "Meteora DBC": 38,
-   "stonk.fun": 4,
    "LaunchLab": 14,
+   "stonk.fun": 4,
    "Bags": 3,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3180,8 +3180,8 @@
    "t": "2026-12-13T10:00:00Z",
    "pump.fun": 1202,
    "Meteora DBC": 35,
-   "stonk.fun": 1,
    "LaunchLab": 8,
+   "stonk.fun": 1,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3190,8 +3190,8 @@
    "t": "2026-12-13T11:00:00Z",
    "pump.fun": 1527,
    "Meteora DBC": 22,
-   "stonk.fun": 0,
    "LaunchLab": 0,
+   "stonk.fun": 0,
    "Bags": 11,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3200,8 +3200,8 @@
    "t": "2026-12-13T12:00:00Z",
    "pump.fun": 1449,
    "Meteora DBC": 39,
-   "stonk.fun": 0,
    "LaunchLab": 6,
+   "stonk.fun": 0,
    "Bags": 2,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3210,8 +3210,8 @@
    "t": "2026-12-13T13:00:00Z",
    "pump.fun": 1714,
    "Meteora DBC": 52,
-   "stonk.fun": 0,
    "LaunchLab": 16,
+   "stonk.fun": 0,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3220,8 +3220,8 @@
    "t": "2026-12-13T14:00:00Z",
    "pump.fun": 1626,
    "Meteora DBC": 49,
-   "stonk.fun": 3,
    "LaunchLab": 8,
+   "stonk.fun": 3,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3230,8 +3230,8 @@
    "t": "2026-12-13T15:00:00Z",
    "pump.fun": 1704,
    "Meteora DBC": 41,
-   "stonk.fun": 6,
    "LaunchLab": 47,
+   "stonk.fun": 6,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3240,8 +3240,8 @@
    "t": "2026-12-13T16:00:00Z",
    "pump.fun": 1825,
    "Meteora DBC": 38,
-   "stonk.fun": 3,
    "LaunchLab": 34,
+   "stonk.fun": 3,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3250,8 +3250,8 @@
    "t": "2026-12-13T17:00:00Z",
    "pump.fun": 1910,
    "Meteora DBC": 31,
-   "stonk.fun": 19,
    "LaunchLab": 47,
+   "stonk.fun": 19,
    "Bags": 13,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3260,8 +3260,8 @@
    "t": "2026-12-13T18:00:00Z",
    "pump.fun": 2066,
    "Meteora DBC": 67,
-   "stonk.fun": 10,
    "LaunchLab": 89,
+   "stonk.fun": 10,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3270,8 +3270,8 @@
    "t": "2026-12-13T19:00:00Z",
    "pump.fun": 2572,
    "Meteora DBC": 48,
-   "stonk.fun": 63,
    "LaunchLab": 90,
+   "stonk.fun": 63,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3280,8 +3280,8 @@
    "t": "2026-12-13T20:00:00Z",
    "pump.fun": 2425,
    "Meteora DBC": 34,
-   "stonk.fun": 9,
    "LaunchLab": 50,
+   "stonk.fun": 9,
    "Bags": 8,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3290,8 +3290,8 @@
    "t": "2026-12-13T21:00:00Z",
    "pump.fun": 2418,
    "Meteora DBC": 42,
-   "stonk.fun": 15,
    "LaunchLab": 47,
+   "stonk.fun": 15,
    "Bags": 12,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3300,8 +3300,8 @@
    "t": "2026-12-13T22:00:00Z",
    "pump.fun": 2500,
    "Meteora DBC": 61,
-   "stonk.fun": 12,
    "LaunchLab": 51,
+   "stonk.fun": 12,
    "Bags": 10,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3310,8 +3310,8 @@
    "t": "2026-12-13T23:00:00Z",
    "pump.fun": 2452,
    "Meteora DBC": 52,
-   "stonk.fun": 6,
    "LaunchLab": 45,
+   "stonk.fun": 6,
    "Bags": 6,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3320,8 +3320,8 @@
    "t": "2026-12-14T00:00:00Z",
    "pump.fun": 2183,
    "Meteora DBC": 46,
-   "stonk.fun": 4,
    "LaunchLab": 46,
+   "stonk.fun": 4,
    "Bags": 7,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3330,8 +3330,8 @@
    "t": "2026-12-14T01:00:00Z",
    "pump.fun": 2207,
    "Meteora DBC": 30,
-   "stonk.fun": 3,
    "LaunchLab": 27,
+   "stonk.fun": 3,
    "Bags": 10,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3340,8 +3340,8 @@
    "t": "2026-12-14T02:00:00Z",
    "pump.fun": 2015,
    "Meteora DBC": 39,
-   "stonk.fun": 2,
    "LaunchLab": 16,
+   "stonk.fun": 2,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3350,8 +3350,8 @@
    "t": "2026-12-14T03:00:00Z",
    "pump.fun": 1562,
    "Meteora DBC": 19,
-   "stonk.fun": 3,
    "LaunchLab": 13,
+   "stonk.fun": 3,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3360,8 +3360,8 @@
    "t": "2026-12-14T04:00:00Z",
    "pump.fun": 1604,
    "Meteora DBC": 35,
-   "stonk.fun": 11,
    "LaunchLab": 9,
+   "stonk.fun": 11,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3370,8 +3370,8 @@
    "t": "2026-12-14T05:00:00Z",
    "pump.fun": 1511,
    "Meteora DBC": 23,
-   "stonk.fun": 3,
    "LaunchLab": 6,
+   "stonk.fun": 3,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3380,8 +3380,8 @@
    "t": "2026-12-14T06:00:00Z",
    "pump.fun": 1186,
    "Meteora DBC": 21,
-   "stonk.fun": 10,
    "LaunchLab": 8,
+   "stonk.fun": 10,
    "Bags": 5,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3390,8 +3390,8 @@
    "t": "2026-12-14T07:00:00Z",
    "pump.fun": 710,
    "Meteora DBC": 42,
-   "stonk.fun": 1,
    "LaunchLab": 4,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3400,8 +3400,8 @@
    "t": "2026-12-14T08:00:00Z",
    "pump.fun": 949,
    "Meteora DBC": 27,
-   "stonk.fun": 1,
    "LaunchLab": 4,
+   "stonk.fun": 1,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3410,8 +3410,8 @@
    "t": "2026-12-14T09:00:00Z",
    "pump.fun": 1236,
    "Meteora DBC": 22,
-   "stonk.fun": 3,
    "LaunchLab": 14,
+   "stonk.fun": 3,
    "Bags": 0,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3420,8 +3420,8 @@
    "t": "2026-12-14T10:00:00Z",
    "pump.fun": 978,
    "Meteora DBC": 35,
-   "stonk.fun": 4,
    "LaunchLab": 13,
+   "stonk.fun": 4,
    "Bags": 0,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3430,8 +3430,8 @@
    "t": "2026-12-14T11:00:00Z",
    "pump.fun": 1493,
    "Meteora DBC": 27,
-   "stonk.fun": 6,
    "LaunchLab": 12,
+   "stonk.fun": 6,
    "Bags": 1,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3440,8 +3440,8 @@
    "t": "2026-12-14T12:00:00Z",
    "pump.fun": 1629,
    "Meteora DBC": 37,
-   "stonk.fun": 1,
    "LaunchLab": 10,
+   "stonk.fun": 1,
    "Bags": 4,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3450,8 +3450,8 @@
    "t": "2026-12-14T13:00:00Z",
    "pump.fun": 1722,
    "Meteora DBC": 43,
-   "stonk.fun": 3,
    "LaunchLab": 15,
+   "stonk.fun": 3,
    "Bags": 5,
    "letsbonk.fun": 1,
    "Other": 0
@@ -3460,8 +3460,8 @@
    "t": "2026-12-14T14:00:00Z",
    "pump.fun": 1819,
    "Meteora DBC": 40,
-   "stonk.fun": 12,
    "LaunchLab": 38,
+   "stonk.fun": 12,
    "Bags": 7,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3470,8 +3470,8 @@
    "t": "2026-12-14T15:00:00Z",
    "pump.fun": 2017,
    "Meteora DBC": 38,
-   "stonk.fun": 9,
    "LaunchLab": 24,
+   "stonk.fun": 9,
    "Bags": 23,
    "letsbonk.fun": 0,
    "Other": 0
@@ -3480,10 +3480,20 @@
    "t": "2026-12-14T16:00:00Z",
    "pump.fun": 2265,
    "Meteora DBC": 55,
-   "stonk.fun": 76,
    "LaunchLab": 46,
+   "stonk.fun": 76,
    "Bags": 11,
    "letsbonk.fun": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-14T17:00:00Z",
+   "pump.fun": 2609,
+   "Meteora DBC": 54,
+   "LaunchLab": 47,
+   "stonk.fun": 26,
+   "Bags": 11,
+   "letsbonk.fun": 8,
    "Other": 0
   }
  ]
