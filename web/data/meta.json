@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:06:05Z",
+ "generated_at": "2026-12-15T17:06:14Z",
  "obs_end": "2026-12-14",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,47 +21,47 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-15T16:00:13Z",
-  "pools_discovered": 770696,
-  "tokens_born_in_window": 717075,
-  "tokens_sampled": 21427,
+  "newest_pool_seen": "2026-12-15T17:00:00Z",
+  "pools_discovered": 773656,
+  "tokens_born_in_window": 719836,
+  "tokens_sampled": 21538,
   "tokens_with_lifecycle": 20441,
   "tokens_pre_cohort_excluded": 125,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 628628,
-    "sampled": 12677
+    "tokens": 631048,
+    "sampled": 12744
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 30746,
-    "sampled": 3046
+    "tokens": 30851,
+    "sampled": 3056
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 19767,
-    "sampled": 1990
+    "tokens": 19839,
+    "sampled": 2001
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 14811,
-    "sampled": 1412
+    "tokens": 14869,
+    "sampled": 1420
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 7156,
-    "sampled": 741
+    "tokens": 7213,
+    "sampled": 751
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 6711,
-    "sampled": 667
+    "tokens": 6726,
+    "sampled": 670
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 1924,
-    "sampled": 198
+    "tokens": 1937,
+    "sampled": 199
    },
    {
     "dex_id": "letsbonk-fun",
@@ -70,12 +70,12 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 1672,
-    "sampled": 167
+    "tokens": 1679,
+    "sampled": 168
    },
    {
     "dex_id": "orca",
-    "tokens": 1232,
+    "tokens": 1243,
     "sampled": 130
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "dex_id": "moonshot",
-    "tokens": 184,
+    "tokens": 185,
     "sampled": 15
    },
    {
@@ -120,7 +120,7 @@
    },
    {
     "dex_id": "pancakeswap-v3-solana",
-    "tokens": 3,
+    "tokens": 5,
     "sampled": 0
    },
    {
@@ -134,10 +134,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 1209,
-  "collector_late_arrivals": 91823,
+  "collector_runs": 1213,
+  "collector_late_arrivals": 91853,
   "last_run": {
-   "finished": "2026-12-15T16:03:08Z",
+   "finished": "2026-12-15T17:03:02Z",
    "mode": "incremental",
    "ok": true
   }
