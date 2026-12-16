@@ -46,25 +46,25 @@
  },
  "mortality": {
   "n": 9818,
-  "events": 6812,
+  "events": 8263,
   "insufficient": null,
   "s_at": {
-   "1": 0.014432,
+   "1": 0.012278,
    "7": null,
    "14": null,
    "30": null
   },
   "median_days": 1.0,
-  "max_followup_days": 6
+  "max_followup_days": 7
  },
  "by_launchpad": [
   {
    "label": "Bags",
    "n": 102,
-   "events": 72,
+   "events": 87,
    "insufficient": null,
    "s_at": {
-    "1": 0.013699,
+    "1": 0.011364,
     "7": null,
     "14": null,
     "30": null
@@ -74,10 +74,10 @@
   {
    "label": "LaunchLab",
    "n": 367,
-   "events": 219,
+   "events": 282,
    "insufficient": null,
    "s_at": {
-    "1": 0.022523,
+    "1": 0.017668,
     "7": null,
     "14": null,
     "30": null
@@ -87,10 +87,10 @@
   {
    "label": "Meteora",
    "n": 646,
-   "events": 424,
+   "events": 544,
    "insufficient": null,
    "s_at": {
-    "1": 0.00939,
+    "1": 0.007339,
     "7": null,
     "14": null,
     "30": null
@@ -100,10 +100,10 @@
   {
    "label": "Meteora DBC",
    "n": 855,
-   "events": 652,
+   "events": 735,
    "insufficient": null,
    "s_at": {
-    "1": 0.018209,
+    "1": 0.016173,
     "7": null,
     "14": null,
     "30": null
@@ -113,10 +113,10 @@
   {
    "label": "Orca",
    "n": 71,
-   "events": 51,
+   "events": 59,
    "insufficient": null,
    "s_at": {
-    "1": 0.09434,
+    "1": 0.081967,
     "7": null,
     "14": null,
     "30": null
@@ -126,7 +126,7 @@
   {
    "label": "Other",
    "n": 50,
-   "events": 46,
+   "events": 49,
    "insufficient": null,
    "s_at": {
     "1": 0.0,
@@ -139,10 +139,10 @@
   {
    "label": "PumpSwap",
    "n": 1421,
-   "events": 953,
+   "events": 1159,
    "insufficient": null,
    "s_at": {
-    "1": 0.033058,
+    "1": 0.027327,
     "7": null,
     "14": null,
     "30": null
@@ -152,10 +152,10 @@
   {
    "label": "Raydium",
    "n": 146,
-   "events": 95,
+   "events": 120,
    "insufficient": null,
    "s_at": {
-    "1": 0.238938,
+    "1": 0.205882,
     "7": null,
     "14": null,
     "30": null
@@ -173,10 +173,10 @@
   {
    "label": "pump.fun",
    "n": 5967,
-   "events": 4152,
+   "events": 5060,
    "insufficient": null,
    "s_at": {
-    "1": 0.012189,
+    "1": 0.010423,
     "7": null,
     "14": null,
     "30": null
@@ -186,7 +186,7 @@
   {
    "label": "stonk.fun",
    "n": 165,
-   "events": 121,
+   "events": 141,
    "insufficient": null,
    "s_at": {
     "1": 0.0,
@@ -200,7 +200,7 @@
  "changes": [
   "Day-1 mortality fell from 99% to 99%.",
   "Launch rate went from 41,553 to 44,478 tokens a day (+7%).",
-  "Biggest launchpad move: Orca, day-1 mortality 84% \u2192 91%."
+  "Biggest launchpad move: Orca, day-1 mortality 84% \u2192 92%."
  ],
- "markdown": "# halflife weekly: 2026-W50 (2026-12-07 to 2026-12-13)\n\n## The cohort\n\n- **311,344** tokens launched on Solana launchpads (168 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-08 19:00 UTC with 3,241 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,818 tokens, 6,812 confirmed deaths, up to 6 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 102 | 99% | n/a |\n| LaunchLab | 367 | 98% | n/a |\n| Meteora | 646 | 99% | n/a |\n| Meteora DBC | 855 | 98% | n/a |\n| Orca | 71 | 91% | n/a |\n| Other | 50 | 100% | n/a |\n| PumpSwap | 1,421 | 97% | n/a |\n| Raydium | 146 | 76% | n/a |\n| pump.fun | 5,967 | 99% | n/a |\n| stonk.fun | 165 | 100% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 99%.\n- Launch rate went from 41,553 to 44,478 tokens a day (+7%).\n- Biggest launchpad move: Orca, day-1 mortality 84% \u2192 91%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W50 (2026-12-07 to 2026-12-13)\n\n## The cohort\n\n- **311,344** tokens launched on Solana launchpads (168 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-08 19:00 UTC with 3,241 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,818 tokens, 8,263 confirmed deaths, up to 7 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 102 | 99% | n/a |\n| LaunchLab | 367 | 98% | n/a |\n| Meteora | 646 | 99% | n/a |\n| Meteora DBC | 855 | 98% | n/a |\n| Orca | 71 | 92% | n/a |\n| Other | 50 | 100% | n/a |\n| PumpSwap | 1,421 | 97% | n/a |\n| Raydium | 146 | 79% | n/a |\n| pump.fun | 5,967 | 99% | n/a |\n| stonk.fun | 165 | 100% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 99%.\n- Launch rate went from 41,553 to 44,478 tokens a day (+7%).\n- Biggest launchpad move: Orca, day-1 mortality 84% \u2192 92%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
