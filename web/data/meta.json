@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:05:58Z",
+ "generated_at": "2026-12-16T16:05:47Z",
  "obs_end": "2026-12-15",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,41 +21,41 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-16T15:00:23Z",
-  "pools_discovered": 827198,
-  "tokens_born_in_window": 769752,
-  "tokens_sampled": 23014,
+  "newest_pool_seen": "2026-12-16T16:00:27Z",
+  "pools_discovered": 829405,
+  "tokens_born_in_window": 771809,
+  "tokens_sampled": 23078,
   "tokens_with_lifecycle": 22166,
-  "tokens_pre_cohort_excluded": 131,
+  "tokens_pre_cohort_excluded": 132,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 674818,
-    "sampled": 13593
+    "tokens": 676596,
+    "sampled": 13626
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 32858,
-    "sampled": 3258
+    "tokens": 32935,
+    "sampled": 3266
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 21374,
-    "sampled": 2155
+    "tokens": 21451,
+    "sampled": 2167
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 16260,
-    "sampled": 1568
+    "tokens": 16317,
+    "sampled": 1573
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 7860,
-    "sampled": 822
+    "tokens": 7908,
+    "sampled": 827
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 6936,
+    "tokens": 6950,
     "sampled": 683
    },
    {
@@ -65,8 +65,8 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 1769,
-    "sampled": 176
+    "tokens": 1774,
+    "sampled": 177
    },
    {
     "dex_id": "letsbonk-fun",
@@ -75,7 +75,7 @@
    },
    {
     "dex_id": "orca",
-    "tokens": 1311,
+    "tokens": 1312,
     "sampled": 138
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 1301,
-  "collector_late_arrivals": 92283,
+  "collector_runs": 1305,
+  "collector_late_arrivals": 92300,
   "last_run": {
-   "finished": "2026-12-16T15:03:05Z",
+   "finished": "2026-12-16T16:03:12Z",
    "mode": "incremental",
    "ok": true
   }
