@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 102807,
-  "hours_covered": 49.0,
+  "tokens": 105086,
+  "hours_covered": 50.0,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 98073,
-    "share": 0.9539525518690362
+    "tokens": 100241,
+    "share": 0.9538949051253259
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 2400,
-    "share": 0.023344713881350492
+    "tokens": 2470,
+    "share": 0.02350455817140247
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 1455,
-    "share": 0.014152732790568735
+    "tokens": 1486,
+    "share": 0.014140798964657518
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 559,
-    "share": 0.005437372941531219
+    "tokens": 566,
+    "share": 0.005386064746969149
    },
    {
     "launchpad": "Bags",
-    "tokens": 291,
-    "share": 0.0028305465581137472
+    "tokens": 294,
+    "share": 0.0027977085434786747
    },
    {
     "launchpad": "letsbonk.fun",
     "tokens": 29,
-    "share": 0.0002820819593996518
+    "share": 0.00027596444816626383
    }
   ],
   "peak_hour": {
@@ -54,7 +54,7 @@
  },
  "by_launchpad": [],
  "changes": [
-  "Launch rate went from 44,478 to 50,354 tokens a day (+13%)."
+  "Launch rate went from 44,478 to 50,441 tokens a day (+13%)."
  ],
- "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **102,807** tokens launched on Solana launchpads (49 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- 3,238 tokens are being followed; none has a confirmed death yet (a death needs 3 full days of low volume).\n\n## What changed\n\n- Launch rate went from 44,478 to 50,354 tokens a day (+13%).\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **105,086** tokens launched on Solana launchpads (50 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- 3,238 tokens are being followed; none has a confirmed death yet (a death needs 3 full days of low volume).\n\n## What changed\n\n- Launch rate went from 44,478 to 50,441 tokens a day (+13%).\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
