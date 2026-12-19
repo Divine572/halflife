@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 289600,
-  "hours_covered": 138.1,
+  "tokens": 292227,
+  "hours_covered": 139.1,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 274358,
-    "share": 0.9473687845303868
+    "tokens": 276847,
+    "share": 0.9473696817884727
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 8447,
-    "share": 0.029167817679558013
+    "tokens": 8531,
+    "share": 0.029193058820711295
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 4001,
-    "share": 0.01381560773480663
+    "tokens": 4035,
+    "share": 0.013807759036639325
    },
    {
     "launchpad": "Bags",
-    "tokens": 1254,
-    "share": 0.004330110497237569
+    "tokens": 1265,
+    "share": 0.0043288265629117095
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 1220,
-    "share": 0.004212707182320442
+    "tokens": 1225,
+    "share": 0.004191946671594343
    },
    {
     "launchpad": "letsbonk.fun",
-    "tokens": 320,
-    "share": 0.0011049723756906078
+    "tokens": 324,
+    "share": 0.001108727119670667
    }
   ],
   "peak_hour": {
@@ -45,7 +45,7 @@
   }
  },
  "mortality": {
-  "n": 8105,
+  "n": 8106,
   "events": 3205,
   "insufficient": null,
   "s_at": {
@@ -112,7 +112,7 @@
   },
   {
    "label": "Orca",
-   "n": 48,
+   "n": 49,
    "events": 19,
    "insufficient": null,
    "s_at": {
@@ -194,8 +194,8 @@
  ],
  "changes": [
   "Day-1 mortality fell from 99% to 98%.",
-  "Launch rate went from 44,478 to 50,329 tokens a day (+13%).",
+  "Launch rate went from 44,478 to 50,420 tokens a day (+13%).",
   "Biggest launchpad move: stonk.fun, day-1 mortality 100% \u2192 95%."
  ],
- "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **289,600** tokens launched on Solana launchpads (138 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 8,105 tokens, 3,205 confirmed deaths, up to 4 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 97 | n/a | n/a |\n| LaunchLab | 392 | 96% | n/a |\n| Meteora | 668 | 99% | n/a |\n| Meteora DBC | 758 | 96% | n/a |\n| Orca | 48 | n/a | n/a |\n| PumpSwap | 1,079 | 95% | n/a |\n| Raydium | 77 | 79% | n/a |\n| pump.fun | 4,845 | 99% | n/a |\n| stonk.fun | 107 | 95% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 98%.\n- Launch rate went from 44,478 to 50,329 tokens a day (+13%).\n- Biggest launchpad move: stonk.fun, day-1 mortality 100% \u2192 95%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **292,227** tokens launched on Solana launchpads (139 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 8,106 tokens, 3,205 confirmed deaths, up to 4 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 97 | n/a | n/a |\n| LaunchLab | 392 | 96% | n/a |\n| Meteora | 668 | 99% | n/a |\n| Meteora DBC | 758 | 96% | n/a |\n| Orca | 49 | n/a | n/a |\n| PumpSwap | 1,079 | 95% | n/a |\n| Raydium | 77 | 79% | n/a |\n| pump.fun | 4,845 | 99% | n/a |\n| stonk.fun | 107 | 95% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 98%.\n- Launch rate went from 44,478 to 50,420 tokens a day (+13%).\n- Biggest launchpad move: stonk.fun, day-1 mortality 100% \u2192 95%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
