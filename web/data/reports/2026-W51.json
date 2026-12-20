@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 345330,
-  "hours_covered": 164.9,
+  "tokens": 348089,
+  "hours_covered": 165.9,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 327238,
-    "share": 0.9476095329105493
+    "tokens": 329814,
+    "share": 0.9474990591486661
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 10345,
-    "share": 0.02995685286537515
+    "tokens": 10430,
+    "share": 0.02996360126289541
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 4710,
-    "share": 0.013639127790808791
+    "tokens": 4790,
+    "share": 0.013760848518625983
    },
    {
     "launchpad": "Bags",
-    "tokens": 1365,
-    "share": 0.0039527408565719745
+    "tokens": 1374,
+    "share": 0.003947266360040105
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 1336,
-    "share": 0.0038687632120001157
+    "tokens": 1344,
+    "share": 0.003861081505017395
    },
    {
     "launchpad": "letsbonk.fun",
-    "tokens": 336,
-    "share": 0.0009729823646946399
+    "tokens": 337,
+    "share": 0.0009681432047551058
    }
   ],
   "peak_hour": {
@@ -194,8 +194,8 @@
  ],
  "changes": [
   "Day-1 mortality fell from 99% to 98%.",
-  "Launch rate went from 44,478 to 50,260 tokens a day (+13%).",
+  "Launch rate went from 44,478 to 50,356 tokens a day (+13%).",
   "Biggest launchpad move: Raydium, day-1 mortality 81% \u2192 75%."
  ],
- "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **345,330** tokens launched on Solana launchpads (165 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,684 tokens, 4,713 confirmed deaths, up to 5 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 125 | 94% | n/a |\n| LaunchLab | 450 | 96% | n/a |\n| Meteora | 777 | 100% | n/a |\n| Meteora DBC | 931 | 97% | n/a |\n| Orca | 54 | 91% | n/a |\n| PumpSwap | 1,312 | 96% | n/a |\n| Raydium | 90 | 75% | n/a |\n| pump.fun | 5,780 | 99% | n/a |\n| stonk.fun | 123 | 96% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 98%.\n- Launch rate went from 44,478 to 50,260 tokens a day (+13%).\n- Biggest launchpad move: Raydium, day-1 mortality 81% \u2192 75%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W51 (2026-12-14 to 2026-12-20)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **348,089** tokens launched on Solana launchpads (166 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-15 02:00 UTC with 4,604 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 9,684 tokens, 4,713 confirmed deaths, up to 5 days of follow-up.\n- Dead by day 1: **98%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| Bags | 125 | 94% | n/a |\n| LaunchLab | 450 | 96% | n/a |\n| Meteora | 777 | 100% | n/a |\n| Meteora DBC | 931 | 97% | n/a |\n| Orca | 54 | 91% | n/a |\n| PumpSwap | 1,312 | 96% | n/a |\n| Raydium | 90 | 75% | n/a |\n| pump.fun | 5,780 | 99% | n/a |\n| stonk.fun | 123 | 96% | n/a |\n\n## What changed\n\n- Day-1 mortality fell from 99% to 98%.\n- Launch rate went from 44,478 to 50,356 tokens a day (+13%).\n- Biggest launchpad move: Raydium, day-1 mortality 81% \u2192 75%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
