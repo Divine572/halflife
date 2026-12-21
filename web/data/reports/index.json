@@ -1,11 +1,19 @@
 [
  {
+  "week": "2026-W52",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "complete": false,
+  "tokens": 445,
+  "followed": 0
+ },
+ {
   "week": "2026-W51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "complete": false,
-  "tokens": 350498,
-  "followed": 9684
+  "complete": true,
+  "tokens": 353122,
+  "followed": 11150
  },
  {
   "week": "2026-W50",
