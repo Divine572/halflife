@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T00:29:45Z",
+ "generated_at": "2026-12-22T01:06:13Z",
  "obs_end": "2026-12-21",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,56 +21,56 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-22T00:02:52Z",
-  "pools_discovered": 1144004,
-  "tokens_born_in_window": 1065267,
-  "tokens_sampled": 31696,
-  "tokens_with_lifecycle": 31689,
+  "newest_pool_seen": "2026-12-22T01:01:07Z",
+  "pools_discovered": 1147162,
+  "tokens_born_in_window": 1068289,
+  "tokens_sampled": 31766,
+  "tokens_with_lifecycle": 31693,
   "tokens_pre_cohort_excluded": 144,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 935862,
-    "sampled": 18776
+    "tokens": 938690,
+    "sampled": 18830
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 44211,
-    "sampled": 4345
+    "tokens": 44264,
+    "sampled": 4349
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 30473,
-    "sampled": 3111
+    "tokens": 30524,
+    "sampled": 3115
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 22345,
-    "sampled": 2203
+    "tokens": 22375,
+    "sampled": 2205
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 11895,
-    "sampled": 1257
+    "tokens": 11927,
+    "sampled": 1261
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 7814,
-    "sampled": 771
+    "tokens": 7819,
+    "sampled": 772
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 3279,
+    "tokens": 3288,
     "sampled": 336
    },
    {
     "dex_id": "raydium",
-    "tokens": 2298,
-    "sampled": 230
+    "tokens": 2305,
+    "sampled": 231
    },
    {
     "dex_id": "letsbonk-fun",
-    "tokens": 2048,
+    "tokens": 2049,
     "sampled": 208
    },
    {
@@ -80,7 +80,7 @@
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 1236,
+    "tokens": 1238,
     "sampled": 125
    },
    {
@@ -95,7 +95,7 @@
    },
    {
     "dex_id": "moonshot",
-    "tokens": 250,
+    "tokens": 254,
     "sampled": 22
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 1815,
-  "collector_late_arrivals": 94826,
+  "collector_runs": 1819,
+  "collector_late_arrivals": 94850,
   "last_run": {
-   "finished": "2026-12-21T23:51:57Z",
+   "finished": "2026-12-22T01:05:58Z",
    "mode": "incremental",
    "ok": true
   }
