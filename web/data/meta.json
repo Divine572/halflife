@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:05:47Z",
+ "generated_at": "2026-12-25T07:06:04Z",
  "obs_end": "2026-12-24",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,52 +21,52 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-25T06:02:33Z",
-  "pools_discovered": 1364895,
-  "tokens_born_in_window": 1269330,
-  "tokens_sampled": 37549,
+  "newest_pool_seen": "2026-12-25T07:02:30Z",
+  "pools_discovered": 1367303,
+  "tokens_born_in_window": 1271624,
+  "tokens_sampled": 37619,
   "tokens_with_lifecycle": 37102,
   "tokens_pre_cohort_excluded": 160,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1116774,
-    "sampled": 22350
+    "tokens": 1118835,
+    "sampled": 22393
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 52175,
-    "sampled": 5127
+    "tokens": 52299,
+    "sampled": 5140
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 35376,
-    "sampled": 3558
+    "tokens": 35427,
+    "sampled": 3565
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 26014,
-    "sampled": 2569
+    "tokens": 26045,
+    "sampled": 2572
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 15992,
-    "sampled": 1686
+    "tokens": 16005,
+    "sampled": 1688
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 8806,
-    "sampled": 870
+    "tokens": 8808,
+    "sampled": 871
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 3793,
+    "tokens": 3797,
     "sampled": 383
    },
    {
     "dex_id": "raydium",
-    "tokens": 2545,
-    "sampled": 261
+    "tokens": 2549,
+    "sampled": 262
    },
    {
     "dex_id": "letsbonk-fun",
@@ -75,7 +75,7 @@
    },
    {
     "dex_id": "orca",
-    "tokens": 2081,
+    "tokens": 2083,
     "sampled": 210
    },
    {
@@ -85,7 +85,7 @@
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 1111,
+    "tokens": 1112,
     "sampled": 100
    },
    {
@@ -105,7 +105,7 @@
    },
    {
     "dex_id": "meteora-dlmm-pro",
-    "tokens": 97,
+    "tokens": 98,
     "sampled": 1
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2127,
-  "collector_late_arrivals": 95856,
+  "collector_runs": 2131,
+  "collector_late_arrivals": 95871,
   "last_run": {
-   "finished": "2026-12-25T06:02:54Z",
+   "finished": "2026-12-25T07:02:54Z",
    "mode": "incremental",
    "ok": true
   }
