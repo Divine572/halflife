@@ -1,9 +1,9 @@
 {
  "from": "2026-11-30T09:00:00Z",
- "to": "2026-12-25T10:00:00Z",
- "hours_covered": 601,
- "tokens": 1190297,
- "tokens_per_day": 47533,
+ "to": "2026-12-25T11:00:00Z",
+ "hours_covered": 602,
+ "tokens": 1192804,
+ "tokens_per_day": 47554,
  "groups": [
   "pump.fun",
   "Meteora DBC",
@@ -16,22 +16,22 @@
  "launchpads": [
   {
    "launchpad": "pump.fun",
-   "tokens": 1123972,
+   "tokens": 1126396,
    "share": 0.9443
   },
   {
    "launchpad": "Meteora DBC",
-   "tokens": 35560,
+   "tokens": 35624,
    "share": 0.0299
   },
   {
    "launchpad": "LaunchLab",
-   "tokens": 16029,
+   "tokens": 16045,
    "share": 0.0135
   },
   {
    "launchpad": "stonk.fun",
-   "tokens": 8819,
+   "tokens": 8822,
    "share": 0.0074
   },
   {
@@ -6054,6 +6054,16 @@
    "stonk.fun": 8,
    "Bags": 0,
    "letsbonk.fun": 1,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-25T10:00:00Z",
+   "pump.fun": 2424,
+   "Meteora DBC": 64,
+   "LaunchLab": 16,
+   "stonk.fun": 3,
+   "Bags": 0,
+   "letsbonk.fun": 0,
    "Other": 0
   }
  ]
