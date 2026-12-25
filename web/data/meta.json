@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:05:51Z",
+ "generated_at": "2026-12-25T15:05:52Z",
  "obs_end": "2026-12-24",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,71 +21,71 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-25T14:02:14Z",
-  "pools_discovered": 1384349,
-  "tokens_born_in_window": 1287561,
-  "tokens_sampled": 38093,
+  "newest_pool_seen": "2026-12-25T15:02:26Z",
+  "pools_discovered": 1386899,
+  "tokens_born_in_window": 1289950,
+  "tokens_sampled": 38166,
   "tokens_with_lifecycle": 37102,
   "tokens_pre_cohort_excluded": 160,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1133011,
-    "sampled": 22694
+    "tokens": 1135077,
+    "sampled": 22733
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 53157,
-    "sampled": 5225
+    "tokens": 53297,
+    "sampled": 5243
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 35795,
-    "sampled": 3601
+    "tokens": 35856,
+    "sampled": 3608
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 26356,
-    "sampled": 2605
+    "tokens": 26410,
+    "sampled": 2611
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 16091,
-    "sampled": 1694
+    "tokens": 16123,
+    "sampled": 1695
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 8826,
+    "tokens": 8828,
     "sampled": 873
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 3800,
-    "sampled": 383
+    "tokens": 3804,
+    "sampled": 384
    },
    {
     "dex_id": "raydium",
-    "tokens": 2573,
-    "sampled": 264
-   },
-   {
-    "dex_id": "letsbonk-fun",
-    "tokens": 2122,
-    "sampled": 214
+    "tokens": 2578,
+    "sampled": 265
    },
    {
     "dex_id": "orca",
-    "tokens": 2121,
+    "tokens": 2133,
     "sampled": 211
    },
    {
+    "dex_id": "letsbonk-fun",
+    "tokens": 2123,
+    "sampled": 214
+   },
+   {
     "dex_id": "raydium-clmm",
-    "tokens": 1434,
+    "tokens": 1438,
     "sampled": 149
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 1144,
+    "tokens": 1152,
     "sampled": 106
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2159,
-  "collector_late_arrivals": 95938,
+  "collector_runs": 2163,
+  "collector_late_arrivals": 95948,
   "last_run": {
-   "finished": "2026-12-25T14:02:54Z",
+   "finished": "2026-12-25T15:02:55Z",
    "mode": "incremental",
    "ok": true
   }
