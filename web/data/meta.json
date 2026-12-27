@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T05:05:48Z",
+ "generated_at": "2026-12-27T06:05:48Z",
  "obs_end": "2026-12-26",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,61 +21,61 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-27T05:00:17Z",
-  "pools_discovered": 1492030,
-  "tokens_born_in_window": 1388350,
-  "tokens_sampled": 41151,
+  "newest_pool_seen": "2026-12-27T06:00:25Z",
+  "pools_discovered": 1494269,
+  "tokens_born_in_window": 1390427,
+  "tokens_sampled": 41212,
   "tokens_with_lifecycle": 40771,
   "tokens_pre_cohort_excluded": 164,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1220290,
-    "sampled": 24404
+    "tokens": 1222021,
+    "sampled": 24433
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 57937,
-    "sampled": 5722
+    "tokens": 58095,
+    "sampled": 5737
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 37952,
-    "sampled": 3806
+    "tokens": 38008,
+    "sampled": 3808
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 28250,
-    "sampled": 2780
+    "tokens": 28293,
+    "sampled": 2786
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 17820,
-    "sampled": 1886
+    "tokens": 17834,
+    "sampled": 1887
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 8982,
+    "tokens": 8987,
     "sampled": 886
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 3985,
+    "tokens": 3989,
     "sampled": 406
    },
    {
     "dex_id": "fluxbeam",
-    "tokens": 3244,
-    "sampled": 312
+    "tokens": 3300,
+    "sampled": 320
    },
    {
     "dex_id": "raydium",
-    "tokens": 2740,
+    "tokens": 2745,
     "sampled": 274
    },
    {
     "dex_id": "orca",
-    "tokens": 2308,
+    "tokens": 2313,
     "sampled": 225
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2315,
-  "collector_late_arrivals": 96602,
+  "collector_runs": 2319,
+  "collector_late_arrivals": 96609,
   "last_run": {
-   "finished": "2026-12-27T05:00:49Z",
+   "finished": "2026-12-27T06:00:50Z",
    "mode": "incremental",
    "ok": true
   }
