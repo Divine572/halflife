@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:05:54Z",
+ "generated_at": "2026-12-28T10:05:53Z",
  "obs_end": "2026-12-27",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,46 +21,46 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-28T09:00:22Z",
-  "pools_discovered": 1563427,
-  "tokens_born_in_window": 1453896,
-  "tokens_sampled": 43190,
+  "newest_pool_seen": "2026-12-28T10:00:24Z",
+  "pools_discovered": 1565846,
+  "tokens_born_in_window": 1456118,
+  "tokens_sampled": 43252,
   "tokens_with_lifecycle": 42584,
   "tokens_pre_cohort_excluded": 167,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1276966,
-    "sampled": 25564
+    "tokens": 1278962,
+    "sampled": 25601
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 61108,
-    "sampled": 6057
+    "tokens": 61209,
+    "sampled": 6067
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 39558,
-    "sampled": 3951
+    "tokens": 39622,
+    "sampled": 3959
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 29617,
-    "sampled": 2914
+    "tokens": 29657,
+    "sampled": 2920
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 19189,
+    "tokens": 19200,
     "sampled": 2009
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 9702,
-    "sampled": 961
+    "tokens": 9705,
+    "sampled": 962
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 4092,
+    "tokens": 4093,
     "sampled": 421
    },
    {
@@ -70,12 +70,12 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 2850,
+    "tokens": 2852,
     "sampled": 283
    },
    {
     "dex_id": "orca",
-    "tokens": 2387,
+    "tokens": 2389,
     "sampled": 228
    },
    {
@@ -85,7 +85,7 @@
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 1558,
+    "tokens": 1560,
     "sampled": 162
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2427,
-  "collector_late_arrivals": 97171,
+  "collector_runs": 2431,
+  "collector_late_arrivals": 97184,
   "last_run": {
-   "finished": "2026-12-28T09:00:48Z",
+   "finished": "2026-12-28T10:00:51Z",
    "mode": "incremental",
    "ok": true
   }
