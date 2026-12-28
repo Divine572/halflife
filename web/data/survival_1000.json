@@ -1,9 +1,9 @@
 {
  "death_volume_usd": 1000,
- "n": 42583,
+ "n": 42584,
  "overall": {
   "label": "All tokens",
-  "n": 42583,
+  "n": 42584,
   "events": 37045,
   "max_followup_days": 27,
   "s_at": {
@@ -19,7 +19,7 @@
     "s": 1.0,
     "lo": 1.0,
     "hi": 1.0,
-    "at_risk": 42583,
+    "at_risk": 42584,
     "deaths": 0
    },
    {
@@ -99,7 +99,7 @@
    {
     "t": 0,
     "h": 0.0,
-    "at_risk": 42583,
+    "at_risk": 42584,
     "deaths": 0
    },
    {
@@ -470,7 +470,7 @@
   },
   {
    "label": "stonk.fun",
-   "n": 937,
+   "n": 938,
    "events": 866,
    "max_followup_days": 7,
    "s_at": {
@@ -486,7 +486,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 937,
+     "at_risk": 938,
      "deaths": 0
     },
     {
@@ -502,7 +502,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 937,
+     "at_risk": 938,
      "deaths": 0
     },
     {
@@ -1059,7 +1059,7 @@
   },
   {
    "label": "2026-12-21",
-   "n": 12493,
+   "n": 12494,
    "events": 6975,
    "max_followup_days": 6,
    "s_at": {
@@ -1075,7 +1075,7 @@
      "s": 1.0,
      "lo": 1.0,
      "hi": 1.0,
-     "at_risk": 12493,
+     "at_risk": 12494,
      "deaths": 0
     },
     {
@@ -1099,7 +1099,7 @@
     {
      "t": 0,
      "h": 0.0,
-     "at_risk": 12493,
+     "at_risk": 12494,
      "deaths": 0
     },
     {
