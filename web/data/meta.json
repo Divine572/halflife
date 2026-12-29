@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:29:06Z",
+ "generated_at": "2026-12-29T18:43:24Z",
  "obs_end": "2026-12-28",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -139,12 +139,12 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2488,
+  "collector_runs": 2489,
   "collector_late_arrivals": 97533,
   "last_run": {
-   "finished": "2026-12-29T00:24:17Z",
+   "finished": "2026-12-29T09:32:40Z",
    "mode": "incremental",
-   "ok": true
+   "ok": false
   }
  },
  "attribution": {
