@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-28T23:06:19Z",
- "obs_end": "2026-12-27",
+ "generated_at": "2026-12-29T09:29:06Z",
+ "obs_end": "2026-12-28",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
   "death_volume_usd": 1000.0,
@@ -21,47 +21,47 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2026-12-28T23:00:27Z",
-  "pools_discovered": 1602477,
-  "tokens_born_in_window": 1489826,
-  "tokens_sampled": 44299,
-  "tokens_with_lifecycle": 42584,
+  "newest_pool_seen": "2026-12-29T00:15:27Z",
+  "pools_discovered": 1606285,
+  "tokens_born_in_window": 1493390,
+  "tokens_sampled": 44413,
+  "tokens_with_lifecycle": 44391,
   "tokens_pre_cohort_excluded": 168,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1308165,
-    "sampled": 26227
+    "tokens": 1311373,
+    "sampled": 26305
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 62899,
-    "sampled": 6224
+    "tokens": 63034,
+    "sampled": 6236
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 40616,
-    "sampled": 4058
+    "tokens": 40675,
+    "sampled": 4066
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 30416,
-    "sampled": 2977
+    "tokens": 30468,
+    "sampled": 2980
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 19932,
-    "sampled": 2082
+    "tokens": 20001,
+    "sampled": 2089
    },
    {
     "dex_id": "stonkfun",
-    "tokens": 9842,
-    "sampled": 976
+    "tokens": 9864,
+    "sampled": 979
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 4127,
-    "sampled": 426
+    "tokens": 4134,
+    "sampled": 428
    },
    {
     "dex_id": "fluxbeam",
@@ -70,8 +70,8 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 2926,
-    "sampled": 291
+    "tokens": 2934,
+    "sampled": 292
    },
    {
     "dex_id": "orca",
@@ -80,12 +80,12 @@
    },
    {
     "dex_id": "letsbonk-fun",
-    "tokens": 2189,
+    "tokens": 2191,
     "sampled": 222
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 1589,
+    "tokens": 1591,
     "sampled": 164
    },
    {
@@ -139,10 +139,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2483,
-  "collector_late_arrivals": 97497,
+  "collector_runs": 2488,
+  "collector_late_arrivals": 97533,
   "last_run": {
-   "finished": "2026-12-28T23:01:01Z",
+   "finished": "2026-12-29T00:24:17Z",
    "mode": "incremental",
    "ok": true
   }
