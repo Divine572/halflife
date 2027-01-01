@@ -1,9 +1,9 @@
 {
  "from": "2026-11-30T09:00:00Z",
- "to": "2026-12-29T00:00:00Z",
- "hours_covered": 687,
- "tokens": 1386958,
- "tokens_per_day": 48453,
+ "to": "2027-01-01T00:00:00Z",
+ "hours_covered": 759,
+ "tokens": 1392887,
+ "tokens_per_day": 44044,
  "groups": [
   "pump.fun",
   "Meteora DBC",
@@ -16,27 +16,27 @@
  "launchpads": [
   {
    "launchpad": "pump.fun",
-   "tokens": 1310139,
-   "share": 0.9446
+   "tokens": 1315887,
+   "share": 0.9447
   },
   {
    "launchpad": "Meteora DBC",
-   "tokens": 40651,
+   "tokens": 40743,
    "share": 0.0293
   },
   {
    "launchpad": "LaunchLab",
-   "tokens": 19985,
+   "tokens": 20048,
    "share": 0.0144
   },
   {
    "launchpad": "stonk.fun",
-   "tokens": 9862,
+   "tokens": 9883,
    "share": 0.0071
   },
   {
    "launchpad": "Bags",
-   "tokens": 4130,
+   "tokens": 4135,
    "share": 0.003
   },
   {
@@ -6914,6 +6914,36 @@
    "stonk.fun": 21,
    "Bags": 5,
    "letsbonk.fun": 2,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-29T00:00:00Z",
+   "pump.fun": 616,
+   "Meteora DBC": 10,
+   "LaunchLab": 14,
+   "stonk.fun": 1,
+   "Bags": 2,
+   "letsbonk.fun": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-31T22:00:00Z",
+   "pump.fun": 2502,
+   "Meteora DBC": 41,
+   "LaunchLab": 21,
+   "stonk.fun": 12,
+   "Bags": 1,
+   "letsbonk.fun": 0,
+   "Other": 0
+  },
+  {
+   "t": "2026-12-31T23:00:00Z",
+   "pump.fun": 2630,
+   "Meteora DBC": 41,
+   "LaunchLab": 28,
+   "stonk.fun": 8,
+   "Bags": 2,
+   "letsbonk.fun": 0,
    "Other": 0
   }
  ]
