@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T07:06:12Z",
+ "generated_at": "2027-01-01T08:06:01Z",
  "obs_end": "2026-12-31",
  "definitions": {
   "birth": "pool_created_at of the token's first Solana pool",
@@ -21,37 +21,37 @@
  },
  "collection": {
   "cohort_start": "2026-11-30T07:31:25Z",
-  "newest_pool_seen": "2027-01-01T06:56:02Z",
-  "pools_discovered": 1809216,
-  "tokens_born_in_window": 1683191,
-  "tokens_sampled": 49603,
+  "newest_pool_seen": "2027-01-01T07:56:05Z",
+  "pools_discovered": 1811348,
+  "tokens_born_in_window": 1685090,
+  "tokens_sampled": 49655,
   "tokens_with_lifecycle": 49164,
   "tokens_pre_cohort_excluded": 174,
   "first_pool_dex_counts": [
    {
     "dex_id": "pump-fun",
-    "tokens": 1483861,
-    "sampled": 29748
+    "tokens": 1485609,
+    "sampled": 29784
    },
    {
     "dex_id": "pumpswap",
-    "tokens": 70511,
-    "sampled": 6958
+    "tokens": 70608,
+    "sampled": 6966
    },
    {
     "dex_id": "meteora-dbc",
-    "tokens": 43600,
-    "sampled": 4365
+    "tokens": 43628,
+    "sampled": 4370
    },
    {
     "dex_id": "meteora-damm-v2",
-    "tokens": 32974,
-    "sampled": 3248
+    "tokens": 32993,
+    "sampled": 3250
    },
    {
     "dex_id": "raydium-launchlab",
-    "tokens": 22628,
-    "sampled": 2352
+    "tokens": 22631,
+    "sampled": 2353
    },
    {
     "dex_id": "stonkfun",
@@ -60,7 +60,7 @@
    },
    {
     "dex_id": "bags-fm",
-    "tokens": 4424,
+    "tokens": 4425,
     "sampled": 460
    },
    {
@@ -70,7 +70,7 @@
    },
    {
     "dex_id": "raydium",
-    "tokens": 3194,
+    "tokens": 3195,
     "sampled": 316
    },
    {
@@ -85,7 +85,7 @@
    },
    {
     "dex_id": "raydium-clmm",
-    "tokens": 1797,
+    "tokens": 1799,
     "sampled": 189
    },
    {
@@ -149,10 +149,10 @@
     "sampled": 0
    }
   ],
-  "collector_runs": 2610,
-  "collector_late_arrivals": 97697,
+  "collector_runs": 2614,
+  "collector_late_arrivals": 97717,
   "last_run": {
-   "finished": "2027-01-01T06:56:32Z",
+   "finished": "2027-01-01T07:56:31Z",
    "mode": "incremental",
    "ok": true
   }
