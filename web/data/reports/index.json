@@ -4,8 +4,8 @@
   "from": "2026-12-28",
   "to": "2027-01-03",
   "complete": false,
-  "tokens": 73042,
-  "followed": 1829
+  "tokens": 91378,
+  "followed": 2224
  },
  {
   "week": "2026-W52",
@@ -13,7 +13,7 @@
   "to": "2026-12-27",
   "complete": true,
   "tokens": 393174,
-  "followed": 9900
+  "followed": 12494
  },
  {
   "week": "2026-W51",
@@ -21,7 +21,7 @@
   "to": "2026-12-20",
   "complete": true,
   "tokens": 353122,
-  "followed": 11147
+  "followed": 11162
  },
  {
   "week": "2026-W50",
@@ -29,7 +29,7 @@
   "to": "2026-12-13",
   "complete": true,
   "tokens": 311344,
-  "followed": 9808
+  "followed": 9818
  },
  {
   "week": "2026-W49",
@@ -37,6 +37,6 @@
   "to": "2026-12-06",
   "complete": true,
   "tokens": 276326,
-  "followed": 9107
+  "followed": 9110
  }
 ]
