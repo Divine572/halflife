@@ -4,8 +4,8 @@
   "from": "2026-12-28",
   "to": "2027-01-03",
   "complete": false,
-  "tokens": 91378,
-  "followed": 2224
+  "tokens": 107668,
+  "followed": 2642
  },
  {
   "week": "2026-W52",
@@ -37,6 +37,6 @@
   "to": "2026-12-06",
   "complete": true,
   "tokens": 276326,
-  "followed": 9110
+  "followed": 9109
  }
 ]

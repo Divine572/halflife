@@ -5,38 +5,38 @@
  "complete": false,
  "death_volume_usd": 1000.0,
  "census": {
-  "tokens": 91378,
+  "tokens": 107668,
   "hours_covered": 96.4,
   "launchpads": [
    {
     "launchpad": "pump.fun",
-    "tokens": 86942,
-    "share": 0.9514543982140121
+    "tokens": 102811,
+    "share": 0.9548891035405135
    },
    {
     "launchpad": "Meteora DBC",
-    "tokens": 2098,
-    "share": 0.022959574514653417
+    "tokens": 2333,
+    "share": 0.021668462310064272
    },
    {
     "launchpad": "LaunchLab",
-    "tokens": 1692,
-    "share": 0.018516491934601326
+    "tokens": 1822,
+    "share": 0.016922391053980756
    },
    {
     "launchpad": "stonk.fun",
-    "tokens": 495,
-    "share": 0.005417058810654643
+    "tokens": 532,
+    "share": 0.004941115280306127
    },
    {
     "launchpad": "Bags",
-    "tokens": 128,
-    "share": 0.001400774803563221
+    "tokens": 144,
+    "share": 0.0013374447375264704
    },
    {
     "launchpad": "letsbonk.fun",
-    "tokens": 23,
-    "share": 0.00025170172251526627
+    "tokens": 26,
+    "share": 0.000241483077608946
    }
   ],
   "peak_hour": {
@@ -45,7 +45,7 @@
   }
  },
  "mortality": {
-  "n": 2224,
+  "n": 2642,
   "events": 1788,
   "insufficient": null,
   "s_at": {
@@ -60,7 +60,7 @@
  "by_launchpad": [
   {
    "label": "Bags",
-   "n": 18,
+   "n": 20,
    "events": 14,
    "insufficient": true,
    "s_at": null,
@@ -68,7 +68,7 @@
   },
   {
    "label": "LaunchLab",
-   "n": 146,
+   "n": 169,
    "events": 111,
    "insufficient": null,
    "s_at": {
@@ -94,7 +94,7 @@
   },
   {
    "label": "Meteora DBC",
-   "n": 179,
+   "n": 209,
    "events": 154,
    "insufficient": null,
    "s_at": {
@@ -144,7 +144,7 @@
   },
   {
    "label": "letsbonk.fun",
-   "n": 1,
+   "n": 2,
    "events": 1,
    "insufficient": true,
    "s_at": null,
@@ -152,7 +152,7 @@
   },
   {
    "label": "pump.fun",
-   "n": 1420,
+   "n": 1777,
    "events": 1067,
    "insufficient": null,
    "s_at": {
@@ -165,7 +165,7 @@
   },
   {
    "label": "stonk.fun",
-   "n": 50,
+   "n": 55,
    "events": 41,
    "insufficient": null,
    "s_at": {
@@ -179,8 +179,8 @@
  ],
  "changes": [
   "Day-1 mortality rose from 99% to 99%.",
-  "Launch rate went from 56,168 to 22,750 tokens a day (-59%).",
+  "Launch rate went from 56,168 to 26,805 tokens a day (-52%).",
   "Biggest launchpad move: stonk.fun, day-1 mortality 97% \u2192 100%."
  ],
- "markdown": "# halflife weekly: 2026-W53 (2026-12-28 to 2027-01-03)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **91,378** tokens launched on Solana launchpads (96 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-31 17:00 UTC with 3,447 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 2,224 tokens, 1,788 confirmed deaths, up to 3 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| LaunchLab | 146 | 98% | n/a |\n| Meteora | 108 | 98% | n/a |\n| Meteora DBC | 179 | 99% | n/a |\n| PumpSwap | 274 | 99% | n/a |\n| pump.fun | 1,420 | 99% | n/a |\n| stonk.fun | 50 | 100% | n/a |\n\n## What changed\n\n- Day-1 mortality rose from 99% to 99%.\n- Launch rate went from 56,168 to 22,750 tokens a day (-59%).\n- Biggest launchpad move: stonk.fun, day-1 mortality 97% \u2192 100%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
+ "markdown": "# halflife weekly: 2026-W53 (2026-12-28 to 2027-01-03)\n\n_Week in progress: numbers will change._\n\n## The cohort\n\n- **107,668** tokens launched on Solana launchpads (96 hours observed).\n- pump.fun launched 95% of them.\n- Busiest hour: 2026-12-31 17:00 UTC with 3,447 launches.\n\n## Mortality (death = daily volume under $1,000 for 3 days)\n\n- Followed sample: 2,642 tokens, 1,788 confirmed deaths, up to 3 days of follow-up.\n- Dead by day 1: **99%**.\n- Median lifespan: 1.0 days.\n\n| Launchpad | Followed | Dead by day 1 | Dead by day 7 |\n|---|---:|---:|---:|\n| LaunchLab | 169 | 98% | n/a |\n| Meteora | 108 | 98% | n/a |\n| Meteora DBC | 209 | 99% | n/a |\n| PumpSwap | 274 | 99% | n/a |\n| pump.fun | 1,777 | 99% | n/a |\n| stonk.fun | 55 | 100% | n/a |\n\n## What changed\n\n- Day-1 mortality rose from 99% to 99%.\n- Launch rate went from 56,168 to 26,805 tokens a day (-52%).\n- Biggest launchpad move: stonk.fun, day-1 mortality 97% \u2192 100%.\n\n---\nSurvival estimates are Kaplan-Meier, censoring-aware and weighted for sampling. Data from CoinGecko (https://www.coingecko.com/en/api)."
 }
